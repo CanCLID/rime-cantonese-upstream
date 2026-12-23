@@ -161,6 +161,7 @@ char,jyutping
 一丁友,jat1 ding1 jau2
 一上一落,jat1 soeng5 jat1 lok6
 一下,jat1 haa5
+一下下,jat1 haa5 haa5
 一下兒,jat1 haa5 ji4
 一下子,jat1 haa5 zi2
 一世,jat1 sai3
@@ -909,6 +910,7 @@ char,jyutping
 丁麪,ding1 min6
 七七八八,cat1 cat1 baat3 baat3
 七上八下,cat1 soeng5 baat3 haa5
+七下,cat1 haa5
 七下七下,cat1 haa5 cat1 haa5
 七仔,cat1 zai2
 七個一皮,cat1 go3 jat1 pei4
@@ -1013,6 +1015,7 @@ char,jyutping
 三七廿一,saam1 cat1 jaa6 jat1
 三七開,saam1 cat1 hoi1
 三三四,saam1 saam1 sei3
+三下,saam1 haa5
 三下五落二,saam1 haa5 ng5 lok6 ji6
 三不五時,saam1 bat1 ng5 si4
 三不知,saam1 bat1 zi1
@@ -1682,7 +1685,6 @@ char,jyutping
 下旬,haa6 ceon4
 下星期返,haa6 sing1 kei4 faan1
 下晏,haa6 aan3
-下晏,haa6 ngaan3
 下晝,haa6 zau3
 下晝西斜,haa6 zau3 sai1 ce4
 下榻,haa6 taap3
@@ -3671,6 +3673,7 @@ char,jyutping
 了結,liu5 git3
 了若指掌,liu5 joek6 zi2 zoeng2
 了解,liu5 gaai2
+了解下,liu5 gaai2 haa5
 了鼻屎,liu1 bei6 si2
 予人口實,jyu5 jan4 hau2 sat6
 予以,jyu5 ji5
@@ -3945,6 +3948,7 @@ char,jyutping
 互通性,wu6 tung1 sing3
 互通有無,wu6 tung1 jau5 mou4
 五一勞動節,ng5 jat1 lou4 dung6 zit3
+五下,ng5 haa5
 五二三,ng5 ji6 saam1
 五五波,ng5 ng5 bo1
 五人墓碑記,ng5 jan4 mou6 bei1 gei3
@@ -4202,6 +4206,7 @@ char,jyutping
 亡魂,mong4 wan4
 亢奮,kong3 fan5
 亢直,kong3 zik6
+交下,gaau1 haa5
 交予,gaau1 jyu5
 交人,gaau1 jan4
 交代,gaau1 doi6
@@ -4334,6 +4339,7 @@ char,jyutping
 亨利五世,hang1 lei6 ng5 sai3
 亨通,hang1 tung1
 享受,hoeng2 sau6
+享受下,hoeng2 sau6 haa5
 享國,hoeng2 gwok3
 享年,hoeng2 nin4
 享有,hoeng2 jau5
@@ -4816,6 +4822,7 @@ char,jyutping
 介懷,gaai3 waai4
 介殼,gaai3 hok3
 介紹,gaai3 siu6
+介紹下,gaai3 siu6 haa5
 介紹信,gaai3 siu6 seon3
 介紹錯,gaai3 siu6 co3
 介繫詞,gaai3 hai6 ci4
@@ -5184,6 +5191,7 @@ char,jyutping
 仿諷,fong2 fung3
 仿造,fong2 zou6
 企一齊,kei5 jat1 cai4
+企下,kei5 haa5
 企人旁,kei5 jan2 pong4
 企人邊,kei5 jan2 bin1
 企人邊,kei5 jan4 bin1
@@ -5305,6 +5313,7 @@ char,jyutping
 休庭,jau1 ting4
 休得,jau1 dak1
 休息,jau1 sik1
+休息下,jau1 sik1 haa5
 休息喎,jau1 sik1 wo3
 休惜,jau1 sik1
 休想,jau1 soeng2
@@ -5365,6 +5374,7 @@ char,jyutping
 伯理璽天德,baak3 lei5 saai2 tin1 dak1
 伯賽大,baak3 coi3 daai6
 伯顏,baak3 ngaan4
+估下,gu2 haa5
 估估下,gu2 gu2 haa5
 估值,gu2 zik6
 估價,gu2 gaa3
@@ -5397,6 +5407,7 @@ char,jyutping
 伶牙俐齒,ling4 ngaa4 lei6 ci2
 伸一伸,san1 jat1 san1
 伸一腳,san1 jat1 goek3
+伸下,san1 haa5
 伸出,san1 ceot1
 伸展,san1 zin2
 伸展臺,san1 zin2 toi4
@@ -6808,6 +6819,7 @@ char,jyutping
 倚重,ji2 zung6
 倚靠,ji2 kaau3
 借一借,ze3 jat1 ze3
+借下,ze3 haa5
 借代,ze3 doi6
 借以,ze3 ji5
 借作,ze3 zok3
@@ -7075,6 +7087,7 @@ char,jyutping
 偏鬆,pin1 sung1
 偕同,gaai1 tung4
 做七,zou6 cat1
+做下,zou6 haa5
 做世界,zou6 sai3 gaai3
 做主,zou6 zyu2
 做乜,zou6 mat1
@@ -7090,6 +7103,7 @@ char,jyutping
 做個好學生,zou6 go3 hou3 hok6 saang1
 做假,zou6 gaa2
 做假數,zou6 gaa2 sou3
+做做下,zou6 zou6 haa5
 做價,zou6 gaa3
 做先生,zou6 sin1 saang1
 做公德,zou6 gung1 dak1
@@ -7197,6 +7211,7 @@ char,jyutping
 做齣好戲睇,zou6 ceot1 hou2 hei3 tai2
 做龜公,zou6 gwai1 gung1
 做𪃏,zou6 mui2
+停下,ting4 haa5
 停低,ting4 dai1
 停低腳,ting4 dai1 goek3
 停俸,ting4 fung2
@@ -7336,6 +7351,7 @@ char,jyutping
 偶聯反應,ngau5 lyun4 faan2 jing3
 偶蹄類,ngau5 tai4 leoi6
 偶遇,ngau5 jyu6
+偷下,tau1 haa5
 偷偷,tau1 tau1
 偷偷地,tau1 tau1 dei2
 偷偷摸摸,tau1 tau1 mo1 mo1
@@ -7721,6 +7737,7 @@ char,jyutping
 傻話,so4 waa2
 傻豬,so4 zyu1
 傻閪閪,so4 hai1 hai1
+傾下,king1 haa5
 傾下傾下,king1 haa5 king1 haa5
 傾下咯,king1 haa5 lok3
 傾下囉,king1 haa5 lo1
@@ -7730,6 +7747,7 @@ char,jyutping
 傾偈,king1 gai2
 傾偈仔,king1 gai2 zai2
 傾側,king1 zak1
+傾傾下,king1 king1 haa5
 傾兩句,king1 loeng5 geoi3
 傾兩句偈,king1 loeng5 geoi3 gai2
 傾力,king1 lik6
@@ -7990,6 +8008,7 @@ char,jyutping
 優閒,jau1 haan4
 優雅,jau1 ngaa5
 優點,jau1 dim2
+儲下,cyu5 haa5
 儲位,cyu5 wai6
 儲值,cyu5 zik6
 儲值卡,cyu5 zik6 kaat1
@@ -8906,6 +8925,7 @@ char,jyutping
 全體大譁,cyun4 tai2 daai6 waa1
 全麻,cyun4 maa4
 全黨全軍,cyun4 dong2 cyun4 gwan1
+兩三下,loeng5 saam1 haa5
 兩三個鐘,loeng5 saam1 go3 zung1
 兩下,loeng5 haa5
 兩下子,loeng5 haa5 zi2
@@ -9025,6 +9045,7 @@ char,jyutping
 兩點裏,loeng5 dim2 leoi5
 兩黨制,loeng5 dong2 zai3
 八一建軍節,baat3 jat1 gin3 gwan1 zit3
+八下,baat3 haa5
 八仔機,baat3 zai2 gei1
 八仙,baat3 sin1
 八仙岭,baat3 sin1 leng5
@@ -9040,6 +9061,7 @@ char,jyutping
 八十丈,baat3 sap6 zoeng6
 八十天環遊地球,baat3 sap6 tin1 waan4 jau4 dei6 kau4
 八卦,baat3 gwaa3
+八卦下,baat3 gwaa3 haa5
 八卦公,baat3 gwaa3 gung1
 八卦妹,baat3 gwaa3 mui1
 八卦婆,baat3 gwaa3 po2
@@ -9345,6 +9367,7 @@ char,jyutping
 公館,gung1 gun2
 六一兒童節,luk6 jat1 ji4 tung4 zit3
 六七文,luk6 cat1 man4
+六下,luk6 haa5
 六九,luk6 gau2
 六二五事變,luk6 ji6 ng5 si6 bin3
 六八九,luk6 baat3 gau2
@@ -9980,6 +10003,7 @@ char,jyutping
 冷鐘,laang1 zung1
 冷門,laang5 mun2
 冷靜,laang5 zing6
+冷靜下,laang5 zing6 haa5
 冷靜期,laang5 zing6 kei4
 冷面,laang5 min6
 冷颼颼,laang5 sau1 sau1
@@ -10487,6 +10511,7 @@ char,jyutping
 刃紋,jan6 man4
 分一杯羹,fan1 jat1 bui1 gang1
 分享,fan1 hoeng2
+分享下,fan1 hoeng2 haa5
 分付,fan1 fu6
 分佈,fan1 bou3
 分佈式拒絕服務,fan1 bou3 sik1 keoi5 zyut6 fuk6 mou6
@@ -10564,6 +10589,7 @@ char,jyutping
 分期,fan1 kei4
 分期越長,fan1 kei4 jyut6 zoeng4
 分析,fan1 sik1
+分析下,fan1 sik1 haa5
 分析器,fan1 sik1 hei3
 分析型,fan1 sik1 jing4
 分析師,fan1 sik1 si1
@@ -11092,6 +11118,7 @@ char,jyutping
 制裁,zai3 coi4
 制訂,zai3 ding6
 制錢,zai3 cin4
+刷下,caat3 haa5
 刷入,caat3 jap6
 刷出火花,caat3 ceot1 fo2 faa1
 刷卡,caat3 kaat1
@@ -11400,6 +11427,7 @@ char,jyutping
 剛沖涼,gong1 cung1 loeng4
 剛纔,gong1 coi4
 剛返到,gong1 faan1 dou3
+剝下,mok1 haa5
 剝光衫褲,mok1 gwong1 saam1 fu3
 剝光豬,mok1 gwong1 zyu1
 剝削,mok1 soek3
@@ -11433,6 +11461,7 @@ char,jyutping
 剩餘定理,sing6 jyu4 ding6 lei5
 剩餘放射性,sing6 jyu4 fong3 se6 sing3
 剩餘輻射,sing6 jyu4 fuk1 se6
+剪下,zin2 haa5
 剪低,zin2 dai1
 剪刀,zin2 dou1
 剪刀差,zin2 dou1 caa1
@@ -11763,6 +11792,7 @@ char,jyutping
 功課表,gung1 fo3 biu2
 加一,gaa1 jat1
 加上,gaa1 soeng5
+加下,gaa1 haa5
 加不加,gaa1 bat1 gaa1
 加以,gaa1 ji5
 加侖,gaa1 leon2
@@ -12647,6 +12677,7 @@ char,jyutping
 十三恐懼症,sap6 saam1 hung2 geoi6 zing3
 十三時,sap6 saam1 si4
 十三點,sap6 saam1 dim2
+十下,sap6 haa5
 十下十下,sap6 haa5 sap6 haa5
 十世,sap6 sai3
 十九,sap1 gau1
@@ -13681,7 +13712,6 @@ char,jyutping
 去污,heoi3 wu1
 去淡水,heoi3 daam6 seoi2
 去溜,heoi3 lau6
-去溜,heoi3 leu5
 去溼,heoi3 sap1
 去溼茶,heoi3 sap1 caa4
 去片,heoi3 pin2
@@ -13737,6 +13767,7 @@ char,jyutping
 參看,caam1 hon3
 參禪,caam1 sim4
 參考,caam1 haau2
+參考下,caam1 haau2 haa5
 參考室,caam1 haau2 sat1
 參考手冊,caam1 haau2 sau2 caak3
 參考文獻,caam1 haau2 man4 hin3
@@ -13985,6 +14016,7 @@ char,jyutping
 反目,faan2 muk6
 反目成仇,faan2 muk6 sing4 sau4
 反省,faan2 sing2
+反省下,faan2 sing2 haa5
 反瞓,faan2 fan3
 反知識,faan2 zi1 sik1
 反社會行爲,faan2 se5 wui2 hang4 wai4
@@ -14062,7 +14094,6 @@ char,jyutping
 叔公,suk1 gung1
 叔叔,suk1 suk1
 叔姪縮窒,suk1 zat6 suk1 zat6
-叔婆,sok1 po4
 叔婆,suk1 po4
 叔嫂,suk1 sou2
 叔母,suk1 mou5
@@ -14595,6 +14626,7 @@ char,jyutping
 只需,zi2 seoi1
 只需要,zi2 seoi1 jiu3
 只須,zi2 seoi1
+叫下,giu3 haa5
 叫住先,giu3 zyu6 sin1
 叫佢,giu3 keoi5
 叫做,giu3 zou6
@@ -15490,7 +15522,6 @@ char,jyutping
 吔𡲢,jaak3 ke1
 吖啶,aa1 ding6
 吖嗪,aa1 ceon4
-吖嗱,aa1 laa4
 吖嗱,aa1 naa4
 吖嘛,aa1 maa3
 吖笨,aa1 ban6
@@ -15693,6 +15724,7 @@ char,jyutping
 吸食,kap1 sik6
 吸食毒品,kap1 sik6 duk6 ban2
 吹一輪水,ceoi1 jat1 leon4 seoi2
+吹下,ceoi1 haa5
 吹下吹下,ceoi1 haa5 ceoi1 haa5
 吹乒乓,ceoi1 bing1 bam1
 吹到脹,ceoi1 dou2 zoeng3
@@ -15774,6 +15806,7 @@ char,jyutping
 呂望,leoi5 mong6
 呂祖,leoi5 zou2
 呂覽,leoi5 laam5
+呃下,ngaak1 haa5
 呃人,ngaak1 jan4
 呃人呃物,aak1 jan4 aak1 mat6
 呃人喎,ngaak1 jan4 wo3
@@ -15863,6 +15896,8 @@ char,jyutping
 呢一牌,ni1 jat1 paai2
 呢一鋪,ni1 jat1 pou1
 呢一陣,nei1 jat1 zan2
+呢下,nei1 haa5
+呢下,ni1 haa5
 呢世仔,le1 sai3 zai2
 呢便,ni1 bin6
 呢個,ni1 go3
@@ -16024,6 +16059,7 @@ char,jyutping
 呷呷,haap3 haap3
 呷醋,haap3 cou3
 呷鋪,haap3 pou3
+呻下,san3 haa5
 呻吟,san1 jam4
 呻病,san3 beng6
 呻窮,san3 kung6
@@ -16368,6 +16404,7 @@ char,jyutping
 咫尺,zi2 cek3
 咫尺天涯,zi2 cek3 tin1 ngaai4
 咬一啖,ngaau5 jat1 daam6
+咬下,ngaau5 haa5
 咬住,ngaau5 zyu6
 咬兜,ngaau5 dau1
 咬兜,ngaau5 dou1
@@ -16875,12 +16912,14 @@ char,jyutping
 唯美印象,wai4 mei5 jan3 zoeng6
 唯象,wai4 zoeng6
 唯象理論,wai4 zoeng6 lei5 leon6
+唱下,coeng3 haa5
 唱作,coeng3 zok3
 唱功,coeng3 gung1
 唱反調,coeng3 faan2 diu6
 唱口,coeng3 hau2
 唱名,coeng3 ming4
 唱和,coeng3 wo6
+唱唱下,coeng3 coeng3 haa5
 唱商,coeng3 soeng1
 唱大戲,coeng3 daai6 hei3
 唱好,coeng3 hou2
@@ -17010,6 +17049,8 @@ char,jyutping
 啊吓,aa3 haa2
 啊哥,aa3 go1
 啊嘛,aa6 maa5
+問一下,man6 jat1 haa5
+問下,man6 haa5
 問下人,man6 haa5 jan4
 問下先,man6 haa5 sin1
 問下啫,man6 haa5 ze1
@@ -17341,6 +17382,7 @@ char,jyutping
 喉鉗,hau4 kim2
 喉鏡,hau4 geng3
 喉鳴,hau4 ming4
+喊下,haam3 haa5
 喊停,haam3 ting4
 喊出嚟,haam3 ceot1 lai4
 喊到豬頭,haam3 dou3 zyu1 tau4
@@ -17750,10 +17792,12 @@ char,jyutping
 喼紙,gip1 zi2
 喼親條脷,gep1 can1 tiu4 lei6
 喼頓,gip1 deon6
+嗅下,cau3 haa5
 嗅覺,cau3 gok3
 嗉囊,sou3 nong4
 嗊吥,gung3 bat1
 嗌一場交,aai3 jat1 coeng4 gaau1
+嗌下,aai3 haa5
 嗌交,aai3 gaau1
 嗌你,aai3 nei5
 嗌來嗌去,aai3 loi4 aai3 heoi3
@@ -17837,6 +17881,7 @@ char,jyutping
 嗰一個,go2 jat1 go3
 嗰一晚,go2 jat1 maan5
 嗰一頁,go2 jat1 jip6
+嗰下,go2 haa5
 嗰個,go2 go3
 嗰個,go3 go3
 嗰個網址,go2 go3 mong5 zi2
@@ -18001,6 +18046,7 @@ char,jyutping
 嘜頭,mak1 tau4
 嘞嘞聲,laak1 laak1 seng1
 嘞噃,la3 bo3
+嘟下,dyut1 haa5
 嘟咭,dou1 kaat1
 嘟嘟噥噥,dou1 dou1 nung4 nung4
 嘟嘟車,dou1 dou1 ce1
@@ -18211,6 +18257,7 @@ char,jyutping
 噯酸,oi2 syun1
 噱噱聲,goek4 goek2 seng1
 噱頭,coek3 tau4
+噴下,pan3 haa5
 噴嚏,pan3 tai3
 噴嚏劑,pan3 tai3 zai1
 噴墨式,pan3 mak6 sik1
@@ -18252,6 +18299,7 @@ char,jyutping
 噼噼,pet1 pet1
 嚇一跳,haak3 jat1 tiu3
 嚇一驚,haak3 jat1 geng1
+嚇下,haak3 haa5
 嚇乜,haak3 mat1
 嚇到傻晒,haak3 dou3 so4 saai3
 嚇到標尿,haak3 dou3 biu1 niu6
@@ -18408,6 +18456,7 @@ char,jyutping
 四一二慘案,sei3 jat1 ji6 caam2 on3
 四七,sei3 cat1
 四三八,sei3 saam1 baat3
+四下,sei3 haa5
 四世同堂,sei3 sai3 tung4 tong4
 四両撥千斤,sei3 loeng2 but6 cin1 gan1
 四乙基鉛中毒,sei3 jyut3 gei1 jyun4 zung3 duk6
@@ -18583,6 +18632,7 @@ char,jyutping
 四驅車,sei3 keoi1 ce1
 四體,sei3 tai2
 囝囝,zai4 zai2
+回下,wui4 haa5
 回佣,wui4 jung2
 回來,wui4 loi4
 回來中,wui4 loi4 zung1
@@ -19059,6 +19109,7 @@ char,jyutping
 國際體操聯合會,gwok3 zai3 tai2 cou1 lyun4 hap6 wui2
 國難,gwok3 naan6
 國音,gwok3 jam1
+圍下,wai4 haa5
 圍兜,wai4 dau1
 圍內,wai4 noi2
 圍到實,wai4 dou3 sat6
@@ -19615,6 +19666,8 @@ char,jyutping
 坎肩,ham2 gin1
 坎頭埋牆,ham2 tau2 maai4 coeng5
 坐一望二,zo6 jat1 mong6 ji6
+坐下,co5 haa5
+坐下,co5 haa6
 坐下先,co5 haa2 sin1
 坐不住,co5 bat1 zyu6
 坐不垂堂,zo6 bat1 seoi4 tong4
@@ -19631,6 +19684,7 @@ char,jyutping
 坐喫享福,zo6 hek3 hoeng2 fuk1
 坐地,zo6 dei6
 坐地起價,zo6 dei6 hei2 gaa3
+坐坐下,co5 co5 haa5
 坐墊,zo6 zin3
 坐多陣吖,co5 do1 zan6 a1
 坐夜,co5 je2
@@ -22937,6 +22991,7 @@ char,jyutping
 夷門,ji4 mun4
 夾一份,gaap3 jat1 fan6
 夾七夾八,gaap3 cat1 gaap3 baat3
+夾下,gaap3 haa5
 夾份,gaap3 fan2
 夾份送禮,gaap3 fan2 sung3 lai5
 夾住,gaap3 zyu6
@@ -23379,7 +23434,6 @@ char,jyutping
 奶咀,naai5 zeoi2
 奶咀糖,naai5 zeoi2 tong2
 奶啡,naai5 fe1
-奶嘢,laai2 je5
 奶嘢,naai5 je5
 奶嘴,naai5 zeoi2
 奶嘴糖,naai5 zeoi2 tong2
@@ -23483,6 +23537,7 @@ char,jyutping
 好到極,hou2 dou3 gik6
 好削,hou2 soek3
 好力,hou2 lik6
+好勁下,hou2 ging6 haa5
 好勇鬥狠,hou3 jung5 dau3 han2
 好動,hou3 dung6
 好勝,hou3 sing3
@@ -23583,6 +23638,7 @@ char,jyutping
 好得滯,hou2 dak1 zai6
 好心,hou2 sam1
 好心機,hou2 sam1 gei1
+好忙下,hou2 mong4 haa5
 好快凍,hou2 faai3 dung3
 好快瞓,hou2 faai3 fan3
 好快返,hou2 faai3 faan1
@@ -23657,6 +23713,7 @@ char,jyutping
 好玩,hou2 wun6
 好男不與女鬥,hou2 naam4 bat1 jyu5 neoi5 dau3
 好當家,hou2 dong1 gaa1
+好痛下,hou2 tung3 haa5
 好痛𠺢嘛,hou2 tung3 gaa1 maa3
 好白淨,hou2 baak6 zeng6
 好盞,hou2 zaan2
@@ -23745,6 +23802,7 @@ char,jyutping
 好難爲,hou2 naan4 wai2
 好難解釋,hou2 naan4 gaai2 sik1
 好靜,hou2 zing6
+好靜下,hou2 zing6 haa5
 好面善,hou2 min6 sin6
 好頭好尾,hou2 tau4 hou2 mei5
 好頭暈,hou2 tau4 wan4
@@ -23875,7 +23933,6 @@ char,jyutping
 妖邪,jiu2 ce4
 妖魔,jiu2 mo1
 妖魔化,jiu2 mo1 faa3
-妗婆,kam5 bo4
 妗婆,kam5 po4
 妗母,kam5 mou2
 妙不可言,miu6 bat1 ho2 jin4
@@ -24189,7 +24246,6 @@ char,jyutping
 娓娓動聽,mei5 mei5 dung6 teng1
 娓娓而談,mei5 mei5 ji4 taam4
 娓娓道來,mei5 mei5 dou6 loi4
-娘丙,loeng1 bing2
 娘丙,noeng1 bing2
 娘娘,noeng4 noeng4
 娘娘廟,noeng4 noeng4 miu2
@@ -24807,6 +24863,7 @@ char,jyutping
 孵卵,fu1 leon2
 孵小雞,fu1 siu2 gai1
 孵育,fu1 juk6
+學下,hok6 haa5
 學下人哋,hok6 haa5 jan4 dei6
 學人,hok6 jan4
 學以致用,hok6 ji5 zi3 jung6
@@ -25401,6 +25458,7 @@ char,jyutping
 宣揚,syun1 joeng4
 宣武門,syun1 mou5 mun4
 宣泄,syun1 sit3
+宣洩下,syun1 sit3 haa5
 宣漢,syun1 hon3
 宣示,syun1 si6
 宣稱,syun1 cing1
@@ -26061,6 +26119,7 @@ char,jyutping
 審酌,sam2 zoek3
 審閱,sam2 jyut6
 審音,sam2 jam1
+寫下,se2 haa5
 寫代碼,se2 doi6 maa5
 寫低,se2 dai1
 寫作,se2 zok3
@@ -26478,6 +26537,7 @@ char,jyutping
 尋釁滋事罪,cam4 jan6 zi1 si6 zeoi6
 尋香,cam4 hoeng1
 對上,deoi3 soeng6
+對下,deoi3 haa5
 對不上,deoi3 bat1 soeng5
 對不起,deoi3 bat1 hei2
 對事不對人,deoi3 si6 bat1 deoi3 jan4
@@ -27079,6 +27139,7 @@ char,jyutping
 尤甚,jau4 sam6
 尤自可,jau4 zi6 ho2
 尤詬,jau4 gau3
+就下,zau6 haa5
 就中意,zau6 zung1 ji3
 就事論事,zau6 si6 leon6 si6
 就以爲,zau6 ji5 wai4
@@ -27506,7 +27567,6 @@ char,jyutping
 屙鎖鏈,o1 so2 lin2
 屙餲尿,o1 aat3 niu6
 屙馬蹄屎,o1 maa5 tai4 si2
-屙𡲢,ngo1 ke1
 屙𡲢,o1 ke1
 屠場,tou4 coeng4
 屠夫,tou4 fu1
@@ -28636,6 +28696,7 @@ char,jyutping
 幡然改圖,faan1 jin4 goi2 tou4
 幡竿燈籠,faan1 gon1 dang1 lung4
 幣值,bai6 zik6
+幫下,bong1 haa5
 幫下眼,bong1 haa2 ngaan5
 幫主,bong1 zyu2
 幫兇,bong1 hung1
@@ -28813,6 +28874,7 @@ char,jyutping
 平行宇宙,ping4 hang4 jyu5 zau6
 平行時空,ping4 hang4 si4 hung1
 平衡,ping4 hang4
+平衡下,ping4 hang4 haa5
 平衡態,ping4 hang4 taai3
 平衡木,ping4 hang4 muk6
 平裝本,ping4 zong1 bun2
@@ -28953,6 +29015,7 @@ char,jyutping
 幻彩,waan6 coi2
 幻影,waan6 jing2
 幻想,waan6 soeng2
+幻想下,waan6 soeng2 haa5
 幻想鄉,waan6 soeng2 hoeng1
 幻景,waan6 ging2
 幻滅,waan6 mit6
@@ -29014,6 +29077,7 @@ char,jyutping
 幽默,jau1 mak6
 幽默感,jau1 mak6 gam2
 幾丁質,gei2 ding1 zat1
+幾下,gei2 haa5
 幾乎,gei1 fu4
 幾乎話要,gei1 fu4 waa6 jiu3
 幾乖仔,gei2 gwaai1 zai2
@@ -29031,6 +29095,7 @@ char,jyutping
 幾冧,gei2 lam1
 幾勁下,gei2 ging6 haa5
 幾勁啊,gei2 ging6 aa3
+幾十下,gei2 sap6 haa5
 幾十百,gei2 sap6 baak3
 幾千天,gei2 cin1 tin1
 幾咁,gei2 gam3
@@ -29055,6 +29120,7 @@ char,jyutping
 幾多點鐘,gei2 do1 dim2 zung1
 幾夠,gei2 gau3
 幾大,gei2 daai2
+幾大下,gei2 daai6 haa5
 幾大抓實,gei2 daai2 zaau2 sat6
 幾大都,gei2 daai2 dou1
 幾大都要,gei2 daai6 dou1 jiu3
@@ -29127,6 +29193,7 @@ char,jyutping
 幾靚喔,gei2 leng3 ak1
 幾靚女,gei2 leng3 neoi5
 幾餅,gei2 beng2
+幾高下,gei2 gou1 haa5
 幾鬼,gei2 gwai2
 幾鬼馬,gei2 gwai2 maa5
 幾點,gei2 dim2
@@ -29885,6 +29952,7 @@ char,jyutping
 強鹼,koeng4 gaan2
 彆嘴,bit3 zeoi2
 彆扭,bit3 nau2
+彈下,taan4 haa5
 彈丸之地,daan6 jyun2 zi1 dei6
 彈冠相慶,daan6 gun3 soeng1 hing3
 彈出嚟,daan6 ceot1 lai4
@@ -29908,6 +29976,7 @@ char,jyutping
 彈弓手,daan6 gung1 sau2
 彈弓指,daan6 gung1 zi2
 彈弓牀,daan6 gung1 cong4
+彈彈下,taan4 taan4 haa5
 彈性,daan6 sing3
 彈性模量,daan6 sing3 mou4 loeng6
 彈指之間,taan4 zi2 zi1 gaan1
@@ -30066,6 +30135,7 @@ char,jyutping
 彰彰,zoeng1 zoeng1
 彰武,zoeng1 mou5
 彰顯,zoeng1 hin2
+影下,jing2 haa5
 影像,jing2 zoeng6
 影像會議,jing2 zoeng6 wui6 ji5
 影像檔,jing2 zoeng6 dong2
@@ -30848,7 +30918,6 @@ char,jyutping
 心息,sam1 sik1
 心悅誠服,sam1 jyut6 sing4 fuk6
 心悒,sam1 jap1
-心悒,sam1 ngap1
 心悸,sam1 gwai3
 心情,sam1 cing4
 心想事成,sam1 soeng2 si6 sing4
@@ -31059,6 +31128,7 @@ char,jyutping
 忌服,gei6 fuk6
 忌諱,gei6 wai5
 忌辰,gei6 san4
+忍下,jan2 haa5
 忍下手,jan2 haa6 sau2
 忍不住,jan2 bat1 zyu6
 忍不住手,jan2 bat1 zyu6 sau2
@@ -31082,6 +31152,7 @@ char,jyutping
 忍者,jan2 ze2
 忍者神龜,jan2 ze2 san4 gwai1
 忍耐,jan2 noi6
+忍耐下,jan2 noi6 haa5
 忍讓,jan2 joeng6
 忍辱偷生,jan2 juk6 tau1 sang1
 忍辱含垢,jan2 juk6 ham4 gau3
@@ -31719,6 +31790,7 @@ char,jyutping
 恭候光臨,gung1 hau6 gwong1 lam4
 恭候大駕,gung1 hau6 daai6 gaa3
 恭喜,gung1 hei2
+恭喜下,gung1 hei2 haa5
 恭喜晒喎,gung1 hei2 saai3 wo3
 恭喜發財,gung1 hei2 faat3 coi4
 恭惟,gung1 wai4
@@ -32012,7 +32084,6 @@ char,jyutping
 惡亨亨,ngok3 hang1 hang1
 惡作,ngok3 zok3
 惡作劇,ok3 zok3 kek6
-惡做,ngok3 zou6
 惡做,ok3 zou6
 惡兆,ok3 siu6
 惡創,ok3 cong3
@@ -32066,7 +32137,6 @@ char,jyutping
 惡狠狠,ok3 han2 han2
 惡疾,ok3 zat6
 惡癖,ok3 pik1
-惡瞓,ngok3 fan3
 惡瞓,ok3 fan3
 惡神,ok3 san4
 惡習,ok3 zaap6
@@ -32088,8 +32158,7 @@ char,jyutping
 惡骾,ok3 kang2
 惡鬥,ok3 dau3
 惡魔,ok3 mo1
-惡鯁,ngok3 kang2
-惡鯁,wu1 gang2
+惡鯁,ok3 kang2
 惡𠽤,ok3 kik1
 惦念,dim3 nim6
 惦掛,dim3 gwaa3
@@ -32359,6 +32428,7 @@ char,jyutping
 感動,gam2 dung6
 感化,gam2 faa3
 感受,gam2 sau6
+感受下,gam2 sau6 haa5
 感召,gam2 ziu6
 感同身受,gam2 tung4 san1 sau6
 感喟,gam2 wai2
@@ -33534,7 +33604,6 @@ char,jyutping
 手唧車,sau2 zik1 ce1
 手喐喐,sau2 juk1 juk1
 手坳,sau2 aau3
-手坳,sau2 ngaau3
 手多,sau2 do1
 手多多,sau2 do1 do1
 手天使,sau2 tin1 si5
@@ -34412,6 +34481,7 @@ char,jyutping
 扤腳,ngan3 goek3
 扤身扤勢,ngan3 san1 ngan3 sai3
 扤高腳,ngan3 gou1 goek3
+扭下,nau2 haa5
 扭偈,nau2 gai2
 扭動,nau2 dung6
 扭喐,nau2 juk1
@@ -34449,6 +34519,7 @@ char,jyutping
 扭轉,nau2 zyun2
 扭過龍門,nau2 gwo3 lung4 mun4
 扮上菜,baan6 soeng6 coi3
+扮下,baan6 haa5
 扮串,baan6 cyun3
 扮傻,baan6 so4
 扮傻扮懵,baan6 so4 baan6 mung2
@@ -34542,6 +34613,7 @@ char,jyutping
 扳道員,paan1 dou6 jyun4
 扳雞,maan1 gai1
 扳龍附鳳,paan1 lung4 fu6 fung6
+扶下,fu4 haa5
 扶乩,fu4 gei1
 扶助,fu4 zo6
 扶危,fu4 ngai4
@@ -34701,6 +34773,7 @@ char,jyutping
 技術規範,gei6 seot6 kwai1 faan6
 技驚四座,gei6 ging1 sei3 zo6
 抃掌,bin6 zoeng2
+抄下,caau1 haa5
 抄件,caau1 gin2
 抄低,caau1 dai1
 抄出嚟,caau1 ceot1 lai4
@@ -34893,6 +34966,7 @@ char,jyutping
 投降書,tau4 hong4 syu1
 投靠,tau4 kaau3
 投鼠忌器,tau4 syu2 gei6 hei3
+抖下,tau2 haa5
 抖大氣,tau2 daai6 hei3
 抖完暑,tau2 jyun4 syu2
 抖擻,dau2 sau2
@@ -35037,6 +35111,7 @@ char,jyutping
 披風,pei1 fung1
 披麻帶孝,pei1 maa4 daai3 haau3
 披麻戴孝,pei1 maa4 daai3 haau3
+抱下,pou5 haa5
 抱不平,pou5 bat1 ping4
 抱佛腳,pou5 fat6 goek3
 抱子金蘭,pou5 zi2 gam1 laan4
@@ -35110,6 +35185,7 @@ char,jyutping
 抵錢,dai2 cin2
 抵食,dai2 sik6
 抹一額汗,maat3 jat1 ngaak6 hon6
+抹下,maat3 haa5
 抹下汗,maat3 haa5 hon4
 抹不下臉,mut3 bat1 haa6 lim5
 抹不掉,mut6 bat1 diu6
@@ -35146,6 +35222,7 @@ char,jyutping
 押韻,aap3 wan5
 押韻,aat3 wan5
 押高褲腳,jaap3 gou1 fu3 goek3
+抽下,cau1 haa5
 抽中,cau1 zung3
 抽佣,cau1 jung2
 抽動症,cau1 dung6 zing3
@@ -35234,6 +35311,7 @@ char,jyutping
 拄着,zyu2 zoek6
 担担擡擡,daam1 daam1 toi4 toi4
 担竿,daam3 gon1
+拆下,caak3 haa5
 拆伙,caak3 fo2
 拆卸,caak3 se3
 拆售,caak3 sau6
@@ -35295,6 +35373,7 @@ char,jyutping
 拉丁語系,laai1 ding1 jyu5 hai6
 拉丁風情,laai1 ding1 fung1 cing4
 拉上補下,laai1 soeng6 bou2 haa6
+拉下,laai1 haa5
 拉交情,laai1 gaau1 cing4
 拉人,laai1 jan4
 拉人封艇,laai1 jan4 fung1 teng5
@@ -35435,6 +35514,8 @@ char,jyutping
 拌嘴鬥舌,bun6 zeoi2 dau3 sit3
 拌蒜,bun6 syun3
 拌麪,bun6 min6
+拍一下,paak3 jat1 haa5
+拍下,paak3 haa5
 拍住上,paak3 zyu6 soeng5
 拍劇,paak3 kek6
 拍卡,paak3 kaat1
@@ -35563,6 +35644,7 @@ char,jyutping
 拔除,bat6 ceoi4
 拔頂,bat6 deng2
 拖一拖,to1 jat1 to1
+拖下,to1 haa5
 拖下拖下,to1 haa5 to1 haa5
 拖人下水,to1 jan4 haa6 seoi2
 拖住手仔,to1 zyu6 sau2 zai2
@@ -35647,14 +35729,12 @@ char,jyutping
 拗柴,aau2 caai4
 拗橫,aau2 waang4
 拗氣,aau3 hei3
-拗氣,ngaau3 hei3
 拗直,ngaau5 zik6
 拗胡婆,aau1 wu1 po1
 拗胡婆,ngaau1 wu1 po2
 拗腰,ngaau2 jiu1
 拗蔗鬚,aau2 ze3 sou1
 拗薑,aau2 goeng1
-拗薑,ngaau2 goeng1
 拗軨,aau2 ling4
 拗軨,aau4 ling4
 拗陷,aau3 haam6
@@ -35704,6 +35784,7 @@ char,jyutping
 招兵買馬,ziu1 bing1 maai5 maa5
 招募,ziu1 mou6
 招呼,ziu1 fu1
+招呼下,ziu1 fu1 haa5
 招喚,ziu1 wun6
 招安,ziu1 on1
 招式,ziu1 sik1
@@ -35763,6 +35844,7 @@ char,jyutping
 招風惹草,ziu1 fung1 je5 cou2
 招風耳,ziu1 fung1 ji5
 招魂,ziu1 wan4
+拜下,baai3 haa5
 拜下神,baai3 haa5 san1
 拜五臟廟,baai3 ng5 zong6 miu2
 拜五臟神,baai3 ng5 zong6 saan4
@@ -36057,6 +36139,7 @@ char,jyutping
 指鹿作馬,zi2 luk6 zok3 maa5
 指鹿爲馬,zi2 luk6 wai4 maa5
 指點,zi2 dim2
+指點下,zi2 dim2 haa5
 指點江山,zi2 dim2 gong1 saan1
 指點迷津,zi2 dim2 mai4 zeon1
 挈挈,kit3 kit3
@@ -36102,6 +36185,7 @@ char,jyutping
 挐掕,naa1 lang3
 挑三揀四,tiu1 saam1 gaan2 sei3
 挑三窩四,tiu1 saam1 wo1 sei3
+挑下,tiu1 haa5
 挑刺,tiu1 ci3
 挑剔,tiu1 tik1
 挑動,tiu1 dung6
@@ -36111,6 +36195,7 @@ char,jyutping
 挑大樑,tiu1 daai6 loeng4
 挑弄,tiu1 lung6
 挑戰,tiu1 zin3
+挑戰下,tiu1 zin3 haa5
 挑拔,tiu1 bat6
 挑揀,tiu1 gaan2
 挑撥,tiu1 but6
@@ -36473,8 +36558,9 @@ char,jyutping
 掀騰,hin1 tang4
 掁眼,caang4 ngaan5
 掁雞,caang4 gai1
+掂一下,dim6 jat1 haa5
+掂下,dim6 haa5
 掂啊,dim6 aa3
-掂晒,dim1 saai3
 掂晒,dim6 saai3
 掂當,dim6 dong3
 掂筆甩,dim6 bat1 lat1
@@ -36482,6 +36568,7 @@ char,jyutping
 掂過條蔗,dim6 gwo3 tiu4 ze3
 掂過碌蔗,dim6 gwo3 luk1 ze3
 掂量,dim1 loeng6
+掃下,sou3 haa5
 掃地,sou3 dei6
 掃地出門,sou3 dei6 ceot1 mun4
 掃埋嚟,sou3 maai4 lei4
@@ -36613,6 +36700,7 @@ char,jyutping
 掏糞,tou4 fan3
 掐着指頭,haap3 zoek6 zi2 tau4
 掐算,haap3 syun3
+排下,paai4 haa5
 排件,paai4 gin2
 排位,paai4 wai2
 排便,paai4 bin6
@@ -36706,7 +36794,6 @@ char,jyutping
 掗字數,ngaa6 zi6 sou3
 掗定,ngaa6 deng6
 掗手掗腳,ngaa6 sau2 ngaa6 goek3
-掗拃,aa6 zaa6
 掗拃,ngaa6 zaa6
 掗掗拃拃,ngaa6 ngaa6 zaa6 zaa6
 掗碇,ngaa6 deng6
@@ -36838,6 +36925,7 @@ char,jyutping
 採青,coi2 ceng1
 採風,coi2 fung1
 採食,coi2 sik6
+探下,taam3 haa5
 探勘者,taam3 ham3 ze2
 探口氣,taam3 hau2 hei3
 探口風,taam3 hau2 fung1
@@ -36998,8 +37086,10 @@ char,jyutping
 推三推四,teoi1 saam1 teoi1 sei3
 推三阻四,teoi1 saam1 zo2 sei3
 推上報,teoi1 soeng5 bou3
+推下,teoi1 haa5
 推人落井,teoi1 jan4 lok6 zeng2
 推介,teoi1 gaai3
+推介下,teoi1 gaai3 haa5
 推估,teoi1 gu2
 推住,teoi1 zyu6
 推倒,teoi1 dou2
@@ -37137,6 +37227,7 @@ char,jyutping
 掹除,mang1 ceoi4
 掹雞,maan1 gai1
 掹雞豆皮,mang1 gai1 dau6 pei4
+揀下,gaan2 haa5
 揀下揀下,gaan2 haa5 gaan2 haa5
 揀中,gaan2 zung1
 揀佛燒香,gaan2 fat6 siu1 hoeng1
@@ -37179,6 +37270,8 @@ char,jyutping
 描繪,miu4 kui2
 描述,miu4 seot6
 描述主義,miu4 seot6 zyu2 ji6
+提一下,tai4 jat1 haa5
+提下,tai4 haa5
 提了個醒,tai4 liu5 go3 sing2
 提交,tai4 gaau1
 提供,tai4 gung1
@@ -37260,6 +37353,7 @@ char,jyutping
 提高效益,tai4 gou1 haau6 jik1
 提點,tai4 dim2
 插上進攻,caap3 soeng5 zeon3 gung1
+插下,caap3 haa5
 插不上手,caap3 bat1 soeng5 sau2
 插入因子,caap3 jap6 jan1 zi2
 插口,caap3 hau2
@@ -37335,6 +37429,8 @@ char,jyutping
 揚長避短,joeng4 coeng4 bei6 dyun2
 揚開,joeng4 hoi1
 揚鞭,joeng4 bin1
+換一下,wun6 jat1 haa5
+換下,wun6 haa5
 換來換,wun6 loi4 wun6
 換取,wun6 ceoi2
 換句話說,wun6 geoi3 waa6 syut3
@@ -37373,8 +37469,8 @@ char,jyutping
 揞密鑼鼓,am2 mat6 lo4 gu2
 揞眼法,am2 ngaan5 faat3
 揞脈,am2 mak6
-揞脈,ngam2 mak6
 揠苗助長,aat3 miu4 zo6 zoeng2
+握下,aak1 haa5
 握住,aak1 zyu6
 握別,aak1 bit6
 握力,aak1 lik6
@@ -37634,6 +37730,7 @@ char,jyutping
 搓皮,caa1 pei2
 搓魚蛋,caai1 jyu4 daan2
 搔首,sou1 sau2
+搖下,jiu4 haa5
 搖下搖下,jiu4 haa5 jiu4 haa5
 搖了搖,jiu4 liu5 jiu4
 搖來晃去,jiu4 loi4 fong2 heoi3
@@ -37642,6 +37739,7 @@ char,jyutping
 搖憾,jiu4 ham6
 搖控,jiu4 hung3
 搖搖,jiu4 jiu2
+搖搖下,jiu4 jiu4 haa5
 搖搖岌,jiu4 jiu4 ngap6
 搖搖岌岌,jiu4 jiu4 ngap6 ngap6
 搖搖晃晃,jiu4 jiu4 fong2 fong2
@@ -37683,6 +37781,7 @@ char,jyutping
 搗鬼,dou2 gwai2
 搗鼓,dou2 gu2
 搛菜,gim1 coi3
+搜下,sau2 haa5
 搜出,sau2 ceot1
 搜刮,sau2 gwaat3
 搜勻晒,sau2 wan4 saai3
@@ -37711,6 +37810,7 @@ char,jyutping
 搜集,sau2 zaap6
 搞一搞,gaau2 jat1 gaau2
 搞三搞四,gaau2 saam1 gaau2 sei3
+搞下,gaau2 haa5
 搞不定,gaau2 bat1 ding6
 搞不掂,gaau2 bat1 dim6
 搞亂,gaau2 lyun6
@@ -37742,6 +37842,7 @@ char,jyutping
 搞掂了,gaau2 dim6 liu5
 搞掂埋,gaau2 dim6 maai4
 搞掂未,gaau2 dim6 mei6
+搞搞下,gaau2 gaau2 haa5
 搞搞陣,gaau2 gaau2 zan6
 搞搞震,gaau2 gaau2 zan3
 搞是搞非,gaau2 si6 gaau2 fei1
@@ -37781,6 +37882,7 @@ char,jyutping
 搦過嚟,nik1 gwo3 lai4
 搪瓷,tong4 ci4
 搪突,tong4 dat6
+搬下,bun1 haa5
 搬位,bun1 wai6
 搬兵,bun1 bing1
 搬動,bun1 dung6
@@ -37809,6 +37911,7 @@ char,jyutping
 搭上,daap3 soeng5
 搭上搭,daap3 soeng6 daap3
 搭上身,daap3 soeng6 san1
+搭下,daap3 haa5
 搭乘,daap3 sing4
 搭伙,daap3 fo2
 搭伴,daap3 bun6
@@ -37902,6 +38005,7 @@ char,jyutping
 搴旗,hin1 kei4
 搴起,kin2 hei2
 搵丁,wan2 ding1
+搵下,wan2 haa5
 搵世界,wan2 sai3 gaai3
 搵人出氣,wan2 jan4 ceot1 hei3
 搵人老襯,wan2 jan4 lou5 can3
@@ -38147,6 +38251,7 @@ char,jyutping
 摷一輪,caau3 jat1 leon4
 摷嘢,caau3 je5
 摷返,caau3 faan1
+摸下,mo2 haa5
 摸不着,mo2 bat1 zoek6
 摸了摸,mo2 liu5 mo2
 摸住,mo2 zyu6
@@ -38289,6 +38394,7 @@ char,jyutping
 撍出嚟,cim4 ceot1 lai4
 撍豬毛,cim4 zyu1 mou4
 撏出嚟,cim4 ceot1 lai4
+撐下,caang1 haa5
 撐共,caang1 gung6
 撐到恆,caang3 dou3 hang4
 撐場,caang3 coeng4
@@ -38445,6 +38551,7 @@ char,jyutping
 撤退,cit3 teoi3
 撤銷,cit3 siu1
 撤離,cit3 lei4
+撥下,but6 haa5
 撥亂反正,but6 lyun6 faan2 zing3
 撥個輪,but6 go3 leon2
 撥冗,but6 jung2
@@ -38759,6 +38866,7 @@ char,jyutping
 擔幡買水,daam1 faan1 maai5 seoi2
 擔張凳嚟,daam1 zoeng1 dang3 lai4
 擔心,daam1 sam1
+擔心下,daam1 sam1 haa5
 擔憂,daam1 jau1
 擔懮,daam1 jau1
 擔戴,daam1 daai3
@@ -38847,6 +38955,7 @@ char,jyutping
 擠迫,zai1 bik1
 擠逼,zai1 bik1
 擠過,zai1 gwo3
+擡下,toi4 haa5
 擡嘢,toi4 je5
 擡手,toi4 sau2
 擡棺材,toi4 gun1 coi4
@@ -38867,6 +38976,7 @@ char,jyutping
 擢髮難數,zok6 faat3 naan4 sou3
 擤甩邊髀,sang3 lat1 bin1 bei2
 擤鼻涕,sang3 bei6 tai3
+擦下,caat3 haa5
 擦亮眼睛,caat3 loeng6 ngaan5 zing1
 擦傷,caat3 soeng1
 擦嘢,caat3 je5
@@ -38986,6 +39096,7 @@ char,jyutping
 擸眼,laap3 ngaan5
 擸網頂,laap3 mong5 deng2
 擺上檯,baai2 soeng5 toi2
+擺下,baai2 haa5
 擺事實,baai2 si6 sat6
 擺佈,baai2 bou3
 擺位,baai2 wai2
@@ -39225,6 +39336,7 @@ char,jyutping
 攤黃菜,taan1 wong4 coi3
 攪一攪,gaau2 jat1 gaau2
 攪三攪四,gaau2 saam1 gaau2 sei3
+攪下,gaau2 haa5
 攪亂檔,gaau2 lyun6 dong3
 攪事,gaau2 si6
 攪什麼,gaau2 sam6 mo1
@@ -39275,6 +39387,7 @@ char,jyutping
 攪風攪雨,gaau2 fung1 gaau2 jyu5
 攪鬼,gaau2 gwai2
 攬上身,laam2 soeng5 san1
+攬下,laam2 haa5
 攬住死,laam2 zyu6 sei2
 攬到實晒,laam2 dou3 sat6 saai3
 攬在,laam5 zoi6
@@ -39309,6 +39422,7 @@ char,jyutping
 支承,zi1 sing4
 支招,zi1 ziu1
 支持,zi1 ci4
+支持下,zi1 ci4 haa5
 支持支持,zi1 ci4 zi1 ci4
 支持者,zi1 ci4 ze2
 支援,zi1 wun4
@@ -39350,6 +39464,7 @@ char,jyutping
 攰到死,gui6 dou3 sei2
 攰死,gui6 sei2
 攰癩癩,gui6 laai4 laai4
+收下,sau1 haa5
 收付,sau1 fu6
 收件,sau1 gin2
 收件匣,sau1 gin2 haap6
@@ -39510,6 +39625,7 @@ char,jyutping
 收錄機,sau1 luk6 gei1
 收錢,sau1 cin2
 收集,sau1 zaap6
+收集下,sau1 zaap6 haa5
 收韁,sau1 goeng1
 收音,sau1 jam1
 收音機,sau1 jam1 gei1
@@ -39743,6 +39859,7 @@ char,jyutping
 放馬過嚟,fong3 maa5 gwo3 lai4
 放馬鋪,fong3 maa5 pou3
 放鬆,fong3 sung1
+放鬆下,fong3 sung1 haa5
 放鬆管制,fong3 sung1 gun2 zai3
 放鴿子,fong3 gaap3 zi2
 政事,zing3 si6
@@ -39880,6 +39997,7 @@ char,jyutping
 敏捷,man5 zit3
 敏捷,man5 zit6
 敏銳,man5 jeoi6
+救下,gau3 haa5
 救世主,gau3 sai3 zyu2
 救主,gau3 zyu2
 救亡,gau3 mong4
@@ -39983,6 +40101,7 @@ char,jyutping
 敘談,zeoi6 taam4
 敘述,zeoi6 seot6
 敘述性,zeoi6 seot6 sing3
+教下,gaau3 haa5
 教主,gaau3 zyu2
 教仔,gaau3 zai2
 教儀,gaau3 ji4
@@ -40244,6 +40363,7 @@ char,jyutping
 敲門,haau1 mun4
 敲門磚,haau1 mun4 zyun1
 敲骨吸髓,haau1 gwat1 kap1 seoi5
+整下,zing2 haa5
 整下整下,zing2 haa5 zing2 haa5
 整世,zing2 sai3
 整並,zing2 bing6
@@ -40355,6 +40475,7 @@ char,jyutping
 敷貼,fu1 tip3
 數一數二,sou2 jat1 sou2 ji6
 數三聲,sou2 saam1 seng1
+數下,sou2 haa5
 數不上,sou2 bat1 soeng5
 數不盡,sou2 bat1 zeon6
 數不着,sou2 bat1 zoek6
@@ -42190,6 +42311,7 @@ char,jyutping
 暑期班,syu2 kei4 baan1
 暑溫,syu2 wan1
 暑瘟,syu2 wan1
+暖下,nyun5 haa5
 暖包,nyun5 baau1
 暖和,nyun5 wo4
 暖墊,nyun5 zin1
@@ -42502,6 +42624,7 @@ char,jyutping
 更換,gang1 wun6
 更改,gang1 goi2
 更新,gang1 san1
+更新下,gang1 san1 haa5
 更替,gang1 tai3
 更次,gaang1 ci3
 更正,gang1 zing3
@@ -42785,7 +42908,6 @@ char,jyutping
 月琴,jyut6 kam4
 月盲症,jyut6 maang4 zing3
 月相,jyut6 soeng3
-月相,jyut6 soeng6
 月相變化,jyut6 soeng3 bin3 faa3
 月票,jyut6 piu3
 月結單,jyut6 git3 daan1
@@ -43279,6 +43401,7 @@ char,jyutping
 望見,mong6 gin3
 望診,mong6 can2
 望謨,mong6 mou4
+望過下,mong6 gwo3 haa5
 望過來,mong6 gwo3 loi4
 望遠瞄準鏡,mong6 jyun5 miu4 zeon2 geng3
 望遠鏡,mong6 jyun5 geng3
@@ -44226,6 +44349,8 @@ char,jyutping
 柚青,jau2 ceng1
 柜筒,gwai6 tung2
 柞水,zok6 seoi2
+查一下,caa4 jat1 haa5
+查下,caa4 haa5
 查冊,caa4 caak3
 查出,caa4 ceot1
 查加斯病,caa4 gaa1 si1 beng6
@@ -44313,7 +44438,6 @@ char,jyutping
 柳葉眉,lau5 jip6 mei4
 柳記,lau5 gei3
 柳雷鳥,lau5 leoi4 niu5
-柳骨,lau4 gwat1
 柳骨,lau5 gwat1
 柳體,lau5 tai2
 柳鶯,lau5 ang1
@@ -45829,6 +45953,7 @@ char,jyutping
 檢舉人,gim2 geoi2 jan4
 檢視,gim2 si6
 檢討,gim2 tou2
+檢討下,gim2 tou2 haa5
 檢證程序,gim2 zing3 cing4 zeoi6
 檢錄,gim2 luk6
 檢錯,gim2 co3
@@ -45992,6 +46117,7 @@ char,jyutping
 欣欣向榮,jan1 jan1 hoeng3 wing4
 欣然,jan1 jin4
 欣賞,jan1 soeng2
+欣賞下,jan1 soeng2 haa5
 欲仙欲死,juk6 sin1 juk6 sei2
 欲取姑與,juk6 ceoi2 gu1 jyu5
 欲哭無淚,juk6 huk1 mou4 leoi6
@@ -46265,7 +46391,6 @@ char,jyutping
 正日,zing3 jat2
 正是,zing3 si6
 正晒,zeng3 saai3
-正晒,zing1 saai3
 正書,zing3 syu1
 正月,zing1 jyut6
 正月初二,zing1 jyut6 co1 ji6
@@ -47038,6 +47163,7 @@ char,jyutping
 母音調和,mou5 jam1 tiu4 wo4
 母題,mou5 tai4
 母體,mou5 tai2
+每一下,mui5 jat1 haa5
 每一晚,mui5 jat1 maan5
 每一朝,mui5 jat1 ziu1
 每下愈況,mui5 haa6 jyu6 fong3
@@ -47086,6 +47212,7 @@ char,jyutping
 毒資,duk6 zi1
 毒辣,duk6 laat6
 毒龍鑽,duk6 lung4 zyun3
+比下,bei2 haa5
 比亞迪汽車,bei2 aa3 dik6 hei3 ce1
 比例,bei2 lai6
 比例中項,bei2 lai6 zung1 hong6
@@ -47128,6 +47255,7 @@ char,jyutping
 比賽,bei2 coi3
 比起,bei2 hei2
 比較,bei2 gaau3
+比較下,bei2 gaau3 haa5
 比較分析,bei2 gaau3 fan1 sik1
 比較級,bei2 gaau3 kap1
 比較而言,bei2 gaau3 ji4 jin4
@@ -47887,6 +48015,7 @@ char,jyutping
 永貞內禪,wing5 zing1 noi6 sin6
 永貞革新,wing5 zing1 gaak3 san1
 永遠,wing5 jyun5
+氹下,tam5 haa5
 氹人,tam3 jan4
 氹人歡喜,tam3 jan4 fun1 hei2
 氹仔,tam5 zai2
@@ -47906,6 +48035,7 @@ char,jyutping
 汁執,zap1 zap1
 汁液,zap1 jik6
 汁都撈埋,zap1 dou1 lou1 maai4
+求下,kau4 haa5
 求之不得,kau4 zi1 bat1 dak1
 求之過急,kau4 zi1 gwo3 gap1
 求仁得仁,kau4 jan4 dak1 jan4
@@ -49059,6 +49189,7 @@ char,jyutping
 洋酒,joeng4 zau2
 洋鬼,joeng4 gwai2
 洋鬼子,joeng4 gwai2 zi2
+洗下,sai2 haa5
 洗個面,sai2 go3 min6
 洗冤,sai2 jyun1
 洗冤集錄,sai2 jyun1 zaap6 luk6
@@ -49783,7 +49914,6 @@ char,jyutping
 消失,siu1 sat1
 消弭,siu1 mei5
 消彌,siu1 mei4
-消彌,siu1 mei5
 消息,siu1 sik1
 消息個數,siu1 sik1 go3 sou3
 消息表,siu1 sik1 biu2
@@ -50486,6 +50616,7 @@ char,jyutping
 渙渙,wun6 wun6
 渙然,wun6 jin4
 渙然冰釋,wun6 jin4 bing1 sik1
+減下,gaam2 haa5
 減低,gaam2 dai1
 減低速度,gaam2 dai1 cuk1 dou6
 減俸,gaam2 fung2
@@ -50666,6 +50797,7 @@ char,jyutping
 渴慕,hot3 mou6
 渴望,hot3 mong6
 渴求,hot3 kau4
+游下,jau4 haa5
 游乾水,jau4 gon1 seoi2
 游埠,jau4 fau6
 游客止步,jau4 haak3 zi2 bou6
@@ -50808,6 +50940,7 @@ char,jyutping
 源點地址,jyun4 dim2 dei6 zi2
 準保,zeon2 bou2
 準備,zeon2 bei6
+準備下,zeon2 bei6 haa5
 準備定,zeon2 bei6 ding6
 準則,zeon2 zak1
 準噶爾翼龍,zeon2 gaa1 ji5 jik6 lung4
@@ -50839,6 +50972,7 @@ char,jyutping
 溜邊,lau6 bin1
 溜開,liu1 hoi1
 溜鬚拍馬,lau6 sou1 paak3 maa5
+溝下,kau1 haa5
 溝亂,kau1 lyun6
 溝仔,kau1 zai2
 溝勻曬,kau1 wan4 saai3
@@ -50875,6 +51009,7 @@ char,jyutping
 溪澗,kai1 gaan3
 溪蟹,kai1 haai5
 溪錢,kai1 cin4
+溫下,wan1 haa5
 溫乎,wan1 fu1
 溫仔,wan1 zai2
 溫切斯特,wan1 cit3 si1 dak6
@@ -52246,6 +52381,7 @@ char,jyutping
 炎酷,jim4 huk6
 炒一丁,caau2 jat1 ding1
 炒一鑊熟,caau2 jat1 wok6 suk6
+炒下,caau2 haa5
 炒作,caau2 zok3
 炒價,caau2 gaa3
 炒冷飯,caau2 laang5 faan6
@@ -53110,6 +53246,7 @@ char,jyutping
 煤粉,mui4 fan2
 煥然一新,wun6 jin4 jat1 san1
 煦仁孑義,heoi2 jan4 kit3 ji6
+照下,ziu3 haa5
 照亮,ziu3 loeng6
 照住,ziu3 zyu6
 照住鼻哥去,ziu3 zyu6 bei6 go1 heoi3
@@ -53724,6 +53861,7 @@ char,jyutping
 燻蒸劑,fan1 zing1 zai1
 爆㿭,baau3 caak3
 爆㿭膏,baau3 caak3 gou1
+爆下,baau3 haa5
 爆偈,baau3 gai2
 爆冷,baau3 laang5
 爆冷格,baau3 laang5 gaak3
@@ -53917,6 +54055,7 @@ char,jyutping
 爪機,zaau2 gei1
 爪牙,zaau2 ngaa4
 爪部,zaau2 bou6
+爬下,paa4 haa5
 爬山,paa4 saan1
 爬山涉水,paa4 saan1 sip3 seoi2
 爬山虎,paa4 saan1 fu2
@@ -54097,6 +54236,7 @@ char,jyutping
 爹地,de1 di4
 爹地媽咪,de1 di4 maa1 mi4
 爺爺,je4 je2
+爽下,song2 haa5
 爽不爽,song2 bat1 song2
 爽亮,song2 loeng6
 爽健,song2 gin6
@@ -54425,7 +54565,6 @@ char,jyutping
 牛記笠記,ngau4 gei3 lap1 gei3
 牛軋糖,ngau4 zaat3 tong2
 牛軛,ngau4 aak1
-牛軛,ngau4 ngaak6
 牛輾,ngau4 zin2
 牛過田,ngau4 gwo3 tin4
 牛郎,ngau4 long4
@@ -55017,7 +55156,6 @@ char,jyutping
 猜呈尋,caai1 ceng4 cam4
 猜呈尋,caai1 cing4 cam4
 猜呈沉,caai1 cing4 cam4
-猜嘢,caa1 je5
 猜嘢,caai1 je5
 猜圖,caai1 tou4
 猜得透,caai1 dak1 tau3
@@ -55406,6 +55544,7 @@ char,jyutping
 玎玲,ding1 ling4
 玎璫,ding1 dong1
 玩上手,waan2 soeng5 sau2
+玩下,waan2 haa5
 玩下人先,waan2 haa5 jan4 sin1
 玩下手,waan2 haa5 sau2
 玩下玩下,waan2 haa5 waan2 haa5
@@ -55734,6 +55873,7 @@ char,jyutping
 琅琅上口,long4 long4 soeng5 hau2
 琅琊榜,long4 je4 bong2
 琅璫入獄,long4 dong1 jap6 juk6
+理下,lei5 haa5
 理事,lei5 si6
 理住先,lei5 zyu6 sin1
 理化因素,lei5 faa3 jan1 sou3
@@ -56463,6 +56603,7 @@ char,jyutping
 產鉗,caan2 kim4
 産品,caan2 ban2
 甦醒,sou1 sing2
+用下,jung6 haa5
 用不着,jung6 bat1 zoek6
 用人唯親,jung6 jan4 wai4 can1
 用人經費,jung6 jan4 ging1 fai3
@@ -56776,6 +56917,7 @@ char,jyutping
 甾醇,zoi1 seon4
 畀㗎,bei2 gaa3
 畀三盒飯,bei2 saam1 hap6 faan6
+畀下,bei2 haa5
 畀下面,bei2 haa5 min2
 畀人問起,bei2 jan4 man6 hei2
 畀人考起,bei2 jan4 haau2 hei2
@@ -56890,6 +57032,7 @@ char,jyutping
 留心,lau4 sam1
 留念,lau4 nim6
 留意,lau4 ji3
+留意下,lau4 ji3 haa5
 留戀,lau4 lyun2
 留晒喺,lau4 saai3 hai2
 留步,lau4 bou6
@@ -57017,6 +57160,7 @@ char,jyutping
 番鴨,faan1 aap2
 番鴨,faan1 aap3
 番麥,faan1 mak6
+畫下,waak6 haa5
 畫作,waa2 zok3
 畫像,waa2 zoeng6
 畫功,waa2 gung1
@@ -57522,15 +57666,12 @@ char,jyutping
 痾拔甩,o1 bat6 lat1
 痾殊殊,o1 syu4 syu2
 痾爛屎,o1 laan6 si2
-痾肚,ngo1 tou5
 痾肚,o1 tou5
 痾臭臭,o1 cau3 cau3
-痾茄,ngo1 ke1
 痾茄,o1 ke1
 痾蛋,o1 daan2
 痾遏尿,o1 at1 niu6
 痾鎖鏈,o1 so2 lin2
-痾𡲢,ngo1 ke1
 痾𡲢,o1 ke1
 瘀傷,jyu2 soeng1
 瘀晒,jyu2 saai3
@@ -58652,6 +58793,7 @@ char,jyutping
 盈虧自負,jing4 kwai1 zi6 fu6
 盈警,jing4 ging2
 盈餘,jing4 jyu4
+益下,jik1 haa5
 益佢,jik1 keoi5
 益健,jik1 gin6
 益力多,jik1 lik6 do1
@@ -58733,7 +58875,6 @@ char,jyutping
 盟員,mang4 jyun4
 盟國,mang4 gwok3
 盟塞,mang4 sak1
-盟塞,mang4 sik1
 盟弟,mang4 dai6
 盟晒,mang4 saai3
 盟書,mang4 syu1
@@ -59795,6 +59936,7 @@ char,jyutping
 睇就睇,tai2 zau6 tai2
 睇差一皮,tai2 caa1 jat1 pei4
 睇差少少,tai2 caa1 siu2 siu2
+睇得下,tai2 dak1 haa5
 睇得出,tai2 dak1 ceot1
 睇得化,tai2 dak1 faa3
 睇得好重,tai2 dak1 hou2 cung5
@@ -59836,6 +59978,7 @@ char,jyutping
 睇症,tai2 zing3
 睇白,tai2 baak3
 睇相,tai2 soeng3
+睇睇下,tai2 tai2 haa5
 睇短信,tai2 dyun2 seon3
 睇破,tai2 po3
 睇穿,tai2 cyun1
@@ -60003,6 +60146,7 @@ char,jyutping
 瞓着,fan3 zoek6
 瞓着未,fan3 zoek6 mei6
 瞓着眼,fan3 zoek6 ngaan5
+瞓瞓下,fan3 fan3 haa5
 瞓耐啲,fan3 noi6 di1
 瞓腍晒,fan3 nam4 saai3
 瞓街,fan3 gaai1
@@ -60102,6 +60246,7 @@ char,jyutping
 矢志,ci2 zi3
 矢志不渝,ci2 zi3 bat1 jyu4
 矢志不移,ci2 zi3 bat1 ji4
+知下,zi1 haa5
 知不知,zi1 bat1 zi1
 知之甚微,zi1 zi1 sam6 mei4
 知人善任,zi1 jan4 sin6 jam6
@@ -60477,6 +60622,7 @@ char,jyutping
 研磨材料,jin4 mo4 coi4 liu2
 研磨盤,jin4 mo4 pun4
 研究,jin4 gau3
+研究下,jin4 gau3 haa5
 研究反應堆,jin4 gau3 faan2 jing3 deoi1
 研究所,jin4 gau3 so2
 研究生,jin4 gau3 sang1
@@ -60744,6 +60890,7 @@ char,jyutping
 碌柚,luk1 jau2
 碌死老鼠,luk1 sei2 lou5 syu2
 碌熟,luk1 suk6
+碌碌下,luk1 luk1 haa5
 碌碌半生,luk1 luk1 bun3 sang1
 碌竹,luk1 zuk1
 碌結,luk1 git6
@@ -60811,7 +60958,6 @@ char,jyutping
 碟頭飯,dip6 tau2 faan6
 碟飯,dip6 faan6
 碧咸,bik1 haam4
-碧咸,bik1 ham4
 碧池,bik1 ci4
 碧波,bik1 bo1
 碧海青天,bik1 hoi2 cing1 tin1
@@ -60828,6 +60974,7 @@ char,jyutping
 碩果累累,sek6 gwo2 leoi4 leoi4
 碩麗,sek6 lai6
 碰上,pung3 soeng5
+碰下,pung3 haa5
 碰倒,pung3 dou2
 碰到和尚,pung3 dou2 wo4 soeng2
 碰到困難,pung3 dou3 kwan3 naan4
@@ -60937,6 +61084,7 @@ char,jyutping
 磁鐵,ci4 tit3
 磁頭,ci4 tau2
 磁體,ci4 tai2
+磅下,bong6 haa5
 磅友,bong6 jau2
 磅尺,bong6 cek3
 磅水,bong6 seoi2
@@ -60957,6 +61105,7 @@ char,jyutping
 磚窯,zyun1 jiu4
 磚紅土,zyun1 hung4 tou2
 磚頭,zyun1 tau4
+磨下,mo4 haa5
 磨不開,mo4 bat1 hoi1
 磨刀,mo4 dou1
 磨刀石,mo4 dou1 sek6
@@ -61943,6 +62092,7 @@ char,jyutping
 秩序美,dit6 zeoi6 mei5
 秩然不紊,dit6 jin4 bat1 man6
 秸稈,gaai1 gon2
+移下,ji4 haa5
 移交,ji4 gaau1
 移位,ji4 wai2
 移借,ji4 ze3
@@ -62997,6 +63147,7 @@ char,jyutping
 笪落嚟,daat3 lok6 lai4
 笪落牀,daat3 lok6 cong4
 第一,dai6 jat1
+第一下,dai6 jat1 haa5
 第一二個,dai6 jat1 ji6 go3
 第一例,dai6 jat1 lai6
 第一個包,dai6 jat1 go3 baau1
@@ -63024,6 +63175,7 @@ char,jyutping
 第世,dai6 sai3
 第九,dai6 gau2
 第二,dai6 ji6
+第二下,dai6 ji6 haa5
 第二世界,dai6 ji6 sai3 gaai3
 第二人稱,dai6 ji6 jan4 cing1
 第二列,dai6 ji6 lit6
@@ -63111,7 +63263,9 @@ char,jyutping
 筆跡,bat1 zik1
 筆順,bat1 seon6
 筆飯,bat1 faan6
+等一下,dang2 jat1 haa5
 等一會兒,dang2 jat1 wui6 ji4
+等下,dang2 haa5
 等下先,dang2 haa5 sin1
 等下先知,dang2 haa5 sin1 zi1
 等份,dang2 fan6
@@ -63231,6 +63385,7 @@ char,jyutping
 箍頸,ku1 geng2
 箍頸黨,ku1 geng2 dong2
 箍麻,ku1 maa4
+算下,syun3 haa5
 算不得,syun3 bat1 dak1
 算了,syun3 liu5
 算你,syun3 nei5
@@ -63499,6 +63654,7 @@ char,jyutping
 簷篷,jim4 pung4
 簷蛇,jim4 se2
 簸箕,bo3 gei1
+簽下,cim1 haa5
 簽保,cim1 bou2
 簽出,cim1 ceot1
 簽到,cim1 dou3
@@ -63976,7 +64132,6 @@ char,jyutping
 精𥌮,zeng1 lek1
 粿條,gwai3 diu1
 糅合,jau4 hap6
-糉子,zung1 zi2
 糉子,zung2 zi2
 糉子,zung3 zi2
 糊仔,wu2 zai2
@@ -64383,9 +64538,7 @@ char,jyutping
 紅鬚綠眼,hung4 sou1 luk6 ngaan5
 紅鬚軍師,hung4 sou1 gwan1 si1
 紅魔鬼,hung4 mo1 gwai2
-紅鮋,hung1 jau2
 紅鮋,hung4 jau2
-紅鮪,hung1 jau2
 紅鮪,hung4 fui2
 紅鰹,hung4 gin1
 紅鱲,hung4 laap6
@@ -65745,6 +65898,7 @@ char,jyutping
 緬甸,min5 din6
 緬甸語,min5 din6 jyu5
 緯度,wai5 dou6
+練下,lin6 haa5
 練仙,lin6 sin1
 練兵,lin6 bing1
 練功,lin6 gung1
@@ -65792,6 +65946,7 @@ char,jyutping
 縫針跡,fung4 zam1 zik1
 縫隙,fung4 gwik1
 縫隙,fung4 kwik1
+縮下,suk1 haa5
 縮入,suk1 jap6
 縮印,suk1 jan3
 縮印本,suk1 jan3 bun2
@@ -66249,10 +66404,8 @@ char,jyutping
 罕見,hon2 gin3
 罧人堆,lam6 jan4 deoi1
 罨汁,ap1 zap1
-罨汁,ngap1 zap1
 罨爛,jim2 laan6
 罨耷,ap1 dap1
-罨耷,ngap1 dap1
 罩籬,zaau3 lei1
 罩衣,zaau3 ji1
 罩衫,zaau3 saam1
@@ -67194,6 +67347,7 @@ char,jyutping
 老鼠跌落天平,lou5 syu2 dit3 lok6 tin1 ping4
 老齧齧,lou5 ngat6 ngat6
 老齧齧,lou5 ngek6 ngek6
+考下,haau2 haa5
 考其原因,haau2 kei4 jyun4 jan1
 考勤簿,haau2 kan4 bou2
 考區,haau2 keoi1
@@ -67208,6 +67362,7 @@ char,jyutping
 考察船,haau2 caat3 syun4
 考師傅,haau2 si1 fu2
 考慮,haau2 leoi6
+考慮下,haau2 leoi6 haa5
 考據,haau2 geoi3
 考查,haau2 caa4
 考柯佬,haau2 o1 lou2
@@ -67545,6 +67700,7 @@ char,jyutping
 聘禮,ping3 lai5
 聘請,ping3 cing2
 聘金,ping3 gam1
+聚下,zeoi6 haa5
 聚伙,zeoi6 fo2
 聚光太陽能,zeoi6 gwong1 taai3 joeng4 nang4
 聚友,zeoi6 jau5
@@ -67589,6 +67745,7 @@ char,jyutping
 聚齊,zeoi6 cai4
 聞一知十,man4 jat1 zi1 sap6
 聞上去,man4 soeng5 heoi3
+聞下,man4 haa5
 聞人,man6 jan4
 聞出,man4 ceot1
 聞到,man4 dou2
@@ -67767,6 +67924,7 @@ char,jyutping
 職責,zik1 zaak3
 職銜,zik1 haam4
 聽㗎,teng1 gaa3
+聽下,teng1 haa5
 聽下聽下,teng1 haa5 teng1 haa5
 聽不進去,ting1 bat1 zeon3 heoi3
 聽之任之,ting3 zi1 jam6 zi1
@@ -69052,9 +69210,7 @@ char,jyutping
 臉兒,lim5 ji4
 臉厚,lim5 hau5
 臉孔,lim5 hung2
-臉孔,lim6 hung2
 臉容,lim5 jung4
-臉容,min6 jung4
 臉書,lim5 syu1
 臉皮厚,lim5 pei4 hau5
 臉皮薄,lim5 pei4 bok6
@@ -69592,7 +69748,6 @@ char,jyutping
 臭閪,cau3 hai1
 臭青,cau3 ceng1
 臭飛,cau3 fei1
-臭鼬,cau3 jau4
 臭鼬,cau3 jau6
 臭𣫒𣫒,cau3 hang1 hang1
 臭𪒬,cau3 nong1
@@ -70737,7 +70892,6 @@ char,jyutping
 茗茶,ming5 caa4
 茘景,lai6 ging2
 茨仔,ci4 zai2
-茨仔,syu4 zai2
 茨實,ci4 sat6
 茨菰,ci4 gu1
 茫崖,mong4 ngaai4
@@ -71127,7 +71281,6 @@ char,jyutping
 菜頭,coi3 tau4
 菜頭菜尾,coi3 tau4 coi3 mei5
 菜餔,coi3 bou1
-菜餔,coi3 pou2
 菜餚,coi3 ngaau4
 菜館,coi3 gun2
 菜香不愁巷仔深,coi3 hoeng1 bat1 sau4 hong6 zai2 sam1
@@ -72981,7 +73134,6 @@ char,jyutping
 蟠據,pun4 geoi3
 蟠根錯節,pun4 gan1 co3 zit3
 蟠石,pun4 sek6
-蟠踞,faan1 geoi3
 蟠踞,pun4 geoi3
 蟠龍裏,pun4 lung4 leoi5
 蟣子,gei1 zi2
@@ -73267,6 +73419,7 @@ char,jyutping
 衆說不一,zung3 syut3 bat1 jat1
 衆說紛揉,zung3 syut3 fan1 jau4
 衆議員,zung3 ji5 jyun4
+行下,haang4 haa5
 行下企下,haang4 haa5 kei5 haa5
 行下唞下,haang4 haa5 tau2 haa5
 行下睇下,haang4 haa5 tai2 haa5
@@ -73394,6 +73547,7 @@ char,jyutping
 行落來,hang4 lok6 lai4
 行蠱惑,haang4 gu2 waak6
 行行,hong4 hong4
+行行下,haang4 haang4 haa5
 行行企企,haang4 haang4 kei5 kei5
 行街,haang4 gaai1
 行街紙,haang4 gaai1 zi2
@@ -73691,7 +73845,6 @@ char,jyutping
 表面活化劑,biu2 min6 wut6 faa3 zai1
 表面活性劑,biu2 min6 wut6 sing3 zai1
 表面現象,biu2 min6 jin6 zoeng6
-衩裙,caa1 kwan4
 衩裙,caa3 kwan4
 衫刷,saam1 caat2
 衫夾,saam1 gep2
@@ -73925,6 +74078,7 @@ char,jyutping
 裙褂,kwan4 kwaa2
 裙褲,kwan4 fu3
 補上,bou2 soeng5
+補下,bou2 haa5
 補位,bou2 wai2
 補修,bou2 sau1
 補倉,bou2 cong1
@@ -74015,6 +74169,7 @@ char,jyutping
 補鞋匠,bou2 haai4 zoeng6
 補飛,bou2 fei1
 補𤶸,bou2 naa1
+裝下,zong1 haa5
 裝不了,zong1 bat1 liu5
 裝不裝,zong1 bat1 zong1
 裝作,zong1 zok3
@@ -74061,7 +74216,6 @@ char,jyutping
 裝設,zong1 cit3
 裝身,zong1 san1
 裝載量,zong1 zoi3 loeng6
-裝逼,zong1 bi1
 裝逼,zong1 bik1
 裝過,zong1 gwo3
 裝配線,zong1 pui3 sin3
@@ -74221,7 +74375,6 @@ char,jyutping
 褪後,tan3 hau6
 褪步,tan3 bou6
 褪腸頭,tan3 coeng4 tau4
-褪舦,tan3 taai3
 褪舦,tan3 taai5
 褪色,teoi3 sik1
 褪車,tan3 ce1
@@ -74515,6 +74668,7 @@ char,jyutping
 要顧身體,jiu3 gu3 san1 tai2
 要麼,jiu3 mo1
 要點,jiu3 dim2
+覆下,fuk1 haa5
 覆卓,fuk1 coek3
 覆咗,fuk1 zo2
 覆寫,fuk1 se2
@@ -74562,7 +74716,6 @@ char,jyutping
 覈廢物,hat6 fai3 mat6
 覈彈,hat6 daan2
 覈心,hat6 sam1
-覈心,wat6 sam1
 覈戰斗部,hat6 zin3 dau2 bou6
 覈戰爭,hat6 zin3 zang1
 覈推進,hat6 teoi1 zeon3
@@ -74615,6 +74768,7 @@ char,jyutping
 覈驗,hat6 jim6
 覈鹼基,hat6 gaan2 gei1
 覈黃素,hat6 wong4 sou3
+見下,gin3 haa5
 見下面,gin3 haa5 min6
 見亮,gin3 loeng6
 見人就鬧,gin3 jan4 zau6 naau6
@@ -74677,6 +74831,7 @@ char,jyutping
 見諸行動,gin3 zyu1 hang4 dung6
 見證,gin3 zing3
 見識,gin3 sik1
+見識下,gin3 sik1 haa5
 見識淺,gin3 sik1 cin2
 見財化水,gin3 coi4 faa3 seoi2
 見財起意,gin3 coi4 hei2 ji3
@@ -74966,6 +75121,7 @@ char,jyutping
 觔斗雲,gan1 dau2 wan4
 觜宿,zi1 sau3
 觜蠵,zi1 kwai4
+解下,gaai2 haa5
 解乏,gaai2 fat6
 解像力,gaai2 zoeng6 lik6
 解像度,gaai2 zoeng6 dou6
@@ -75038,6 +75194,7 @@ char,jyutping
 解酲,gaai2 cing4
 解酸藥,gaai2 syun1 joek6
 解釋,gaai2 sik1
+解釋下,gaai2 sik1 haa5
 解釋器,gaai2 sik1 hei3
 解釦,gaai2 kau3
 解鈴繫鈴,gaai2 ling4 hai6 ling4
@@ -75175,6 +75332,7 @@ char,jyutping
 訃告,fu6 gou3
 訃聞,fu6 man4
 計上心來,gai3 soeng5 sam1 loi4
+計下,gai3 haa5
 計下度下,gai3 haa5 dok6 haa5
 計下條數,gai3 haa5 tiu4 sou3
 計仔,gai2 zai2
@@ -75265,6 +75423,7 @@ char,jyutping
 討海,tou2 hoi2
 討米,tou2 mai5
 討論,tou2 leon6
+討論下,tou2 leon6 haa5
 討論區,tou2 leon6 keoi1
 討論室,tou2 leon6 sat1
 討論決定,tou2 leon4 kyut3 ding6
@@ -75312,6 +75471,7 @@ char,jyutping
 託賴,tok3 laai6
 託辦,tok3 baan6
 託辭,tok3 ci4
+記下,gei3 haa5
 記事,gei3 si6
 記事簿,gei3 si6 bou2
 記仇,gei3 sau4
@@ -75511,6 +75671,7 @@ char,jyutping
 詔旨,ziu3 zi2
 詔示,ziu3 si6
 詔諭,ziu3 jyu6
+評下,ping4 haa5
 評介,ping4 gaai3
 評估,ping4 gu2
 評價,ping4 gaa3
@@ -75596,6 +75757,8 @@ char,jyutping
 詢根問底,seon1 gan1 man6 dai2
 詢盤,seon1 pun4
 詣門,ngai6 mun4
+試一下,si3 jat1 haa5
+試下,si3 haa5
 試下先,si3 haa5 sin1
 試下咯,si3 haa5 lok3
 試下唔好搵,si3 haa5 m4 hou2 wan2
@@ -75636,6 +75799,7 @@ char,jyutping
 試衣間,si3 ji1 gaan1
 試表,si3 biu2
 試裙,si3 kwan4
+試諗下,si3 nam2 haa5
 試身,si3 san1
 試身室,si3 san1 sat1
 試返,si3 faan2
@@ -76031,6 +76195,7 @@ char,jyutping
 誼父,ji6 fu6
 調一調,tiu4 jat1 tiu4
 調三窩四,tiu4 saam1 wo1 sei3
+調下,tiu4 haa5
 調任,diu6 jam6
 調休,diu6 jau1
 調位,diu6 wai2
@@ -76143,6 +76308,7 @@ char,jyutping
 談鋒,taam4 fung1
 諉過,wai2 gwo3
 諉過於人,wai2 gwo3 jyu1 jan4
+請下,ceng2 haa5
 請人,ceng2 jan4
 請人飲茶,ceng2 jan4 jam2 caa4
 請仙,ceng2 sin1
@@ -76159,6 +76325,7 @@ char,jyutping
 請命,cing2 ming6
 請問,ceng2 man6
 請問,cing2 man6
+請問下,cing2 man6 haa5
 請喝水,ceng2 hot3 seoi2
 請喝茶,ceng2 hot3 caa4
 請喫宵夜,cing2 hek3 siu1 je2
@@ -76176,6 +76343,7 @@ char,jyutping
 請提意見,cing2 tai4 ji3 gin3
 請援,cing2 wun4
 請教,cing2 gaau3
+請教下,cing2 gaau3 haa5
 請早,cing2 zou2
 請春茗,ceng2 ceon1 ming5
 請柬,ceng2 gaan2
@@ -76229,6 +76397,7 @@ char,jyutping
 論述,leon6 seot6
 論長道短,leon6 coeng4 dou6 dyun2
 論點,leon6 dim2
+諗下,nam2 haa5
 諗住,nam2 zyu6
 諗掂,nam2 dim6
 諗法,nam2 faat3
@@ -76236,6 +76405,7 @@ char,jyutping
 諗緊,nam2 gan2
 諗翻,nam2 faan1
 諗落,nam2 lok6
+諗諗下,nam2 nam2 haa5
 諗起,nam2 hei2
 諗起,nam2 hei3
 諗返,nam2 faan1
@@ -76563,6 +76733,7 @@ char,jyutping
 譏諷,gei1 fung3
 譖氣,cam3 hei3
 譖醉,cam3 zeoi3
+識下,sik1 haa5
 識下人,sik1 haa6 jan4
 識人,sik1 jan4
 識做,sik1 zou6
@@ -76758,6 +76929,7 @@ char,jyutping
 護齒方法,wu6 ci2 fong1 faat3
 譽港灣,jyu6 gong2 waan1
 譽爲,jyu6 wai4
+讀下,duk6 haa5
 讀下書,duk6 haa5 syu1
 讀乜,duk6 mat1
 讀勝,duk6 sing3
@@ -76795,6 +76967,7 @@ char,jyutping
 讀音錯誤,duk6 jam1 co3 ng6
 讀頭,duk6 tau4
 讀默,duk6 mak6
+變下,bin3 haa5
 變做,bin3 zou6
 變傻,bin3 so4
 變分原理,bin3 fan1 jyun4 lei5
@@ -76904,6 +77077,7 @@ char,jyutping
 讕𥌮,laan2 lek1
 讖言,cam3 jin4
 讖語,cam3 jyu5
+讚下,zaan3 haa5
 讚不絕口,zaan3 bat1 zyut6 hau2
 讚嘆,zaan3 taan3
 讚揚,zaan3 joeng4
@@ -77648,6 +77822,7 @@ char,jyutping
 費解,fai3 gaai2
 費𨳊事,fai3 gau1 si6
 貼上,tip3 soeng5
+貼下,tip3 haa5
 貼中,tip1 zung1
 貼仔,tip3 zai2
 貼住,tip3 zyu6
@@ -77868,6 +78043,7 @@ char,jyutping
 賢能,jin4 nang4
 賢良,jin4 loeng4
 賢良淑德,jin4 loeng4 suk6 dak1
+賣下,maai6 haa5
 賣人情,maai6 jan4 cing4
 賣仔莫摸頭,maai6 zai2 mok6 mo2 tau4
 賣傻,maai6 so4
@@ -78004,6 +78180,7 @@ char,jyutping
 賬號,zoeng3 hou6
 賬表,zoeng3 biu2
 賬面,zoeng3 min2
+賭下,dou2 haa5
 賭仔,dou2 zai2
 賭債,dou2 zaai3
 賭具,dou2 geoi6
@@ -78230,6 +78407,7 @@ char,jyutping
 赫赫有名,haak1 haak1 jau5 ming4
 赭石,ze2 sek6
 赭紅尾鴝,ze2 hung4 mei5 keoi4
+走下,zau2 haa5
 走下坡,zau2 haa6 bo1
 走丟,zau2 diu1
 走人,zau2 jan4
@@ -78688,6 +78866,7 @@ char,jyutping
 趑車轉,ci1 ce1 zyun3
 趔趄,lit6 ce3
 趕上,gon2 soeng5
+趕下,gon2 haa5
 趕不了,gon2 bat1 liu5
 趕住,gon2 zyu6
 趕住投胎,gon2 zyu6 tau4 toi1
@@ -78851,6 +79030,7 @@ char,jyutping
 跎炮,to4 paau3
 跎鐵,to4 tit3
 跏趺,gaa1 fu1
+跑下,paau2 haa5
 跑下步,paau2 haa5 bou6
 跑啦,paau2 laa1
 跑壘,paau2 leoi5
@@ -78896,6 +79076,7 @@ char,jyutping
 距老豆,keoi5 lou5 dau6
 距離,keoi5 lei4
 距離感,keoi5 lei4 gam2
+跟下,gan1 haa5
 跟下眼,gan1 haa5 ngaan5
 跟住,gan1 zyu6
 跟佬,gan1 lou2
@@ -79010,6 +79191,7 @@ char,jyutping
 路障,lou6 zoeng3
 路面,lou6 min2
 跳一隻腳,tiu3 jat1 zek3 goek3
+跳下,tiu3 haa5
 跳下跳下,tiu3 haa5 tiu3 haa5
 跳井,tiu3 zeng2
 跳傘,tiu3 saan3
@@ -79120,6 +79302,7 @@ char,jyutping
 踟躇,ci4 cyu4
 踟躕,ci4 cyu4
 踟躕不前,ci4 cyu4 bat1 cin4
+踢下,tek3 haa5
 踢住腳,tek3 zyu6 goek3
 踢保,tek3 bou2
 踢入會,tek3 jap6 wui2
@@ -79144,6 +79327,7 @@ char,jyutping
 踥蹀,cip3 dip6
 踩三輪,caai2 saam1 leon4
 踩上門,caai2 soeng5 mun2
+踩下,caai2 haa5
 踩低人,caai2 dai1 jan4
 踩低人哋,caai2 dai1 jan4 dei6
 踩低踩臺,caai2 dai1 caai2 toi4
@@ -79799,6 +79983,7 @@ char,jyutping
 輕騎兵,hing1 ke4 bing1
 輕鬆,heng1 sung1
 輕鬆,hing1 sung1
+輕鬆下,hing1 sung1 haa5
 輛數,loeng6 sou3
 輜重,zi1 cung5
 輝格黨人,fai1 gaak3 dong2 jan4
@@ -79814,6 +79999,7 @@ char,jyutping
 輦運,lin5 wan6
 輩份,bui3 fan6
 輩分,bui3 fan6
+輪下,leon4 haa5
 輪任,leon4 jam6
 輪住,leon4 zyu6
 輪住值班,leon4 zyu6 zik6 baan1
@@ -79934,6 +80120,7 @@ char,jyutping
 轆轆轉,luk1 luk1 zyun3
 轇轕,gaau1 got3
 轉一趟,zyun3 jat1 tong3
+轉下,zyun2 haa5
 轉下眼,zyun2 haa5 ngaan2
 轉下眼,zyun2 haa5 ngaan5
 轉下眼,zyun3 haa5 ngaan5
@@ -80351,6 +80538,7 @@ char,jyutping
 近鄉情怯,gan6 hoeng1 cing4 hip3
 近體詩,gan6 tai2 si1
 近點,kan5 dim2
+返下,faan1 haa5
 返五日工,faan1 ng5 jat6 gung1
 返企,faan1 kei2
 返來,faan1 lai4
@@ -80491,6 +80679,7 @@ char,jyutping
 迷鳥,mai4 niu5
 迸流,bing3 lau4
 追上,zeoi1 soeng5
+追下,zeoi1 haa5
 追亡逐北,zeoi1 mong4 zuk6 bak1
 追仔,zeoi1 zai2
 追住嚟,zeoi1 zyu6 lai4
@@ -80626,6 +80815,7 @@ char,jyutping
 退飛,teoi3 fei1
 退黑激素,teoi3 hak1 gik1 sou3
 送上門,sung3 soeng5 mun2
+送下,sung3 haa5
 送人情,sung3 jan4 cing4
 送信,sung3 seon3
 送信人,sung3 seon3 jan4
@@ -80790,9 +80980,11 @@ char,jyutping
 透過,tau3 gwo3
 透鏡,tau3 geng3
 透露,tau3 lou6
+透露下,tau3 lou6 haa5
 透風,tau3 fung1
 透骨,tau3 gwat1
 逐一,zuk6 jat1
+逐下,zuk6 haa5
 逐個,zuk6 go3
 逐出,zuk6 ceot1
 逐列,zuk6 lit6
@@ -81523,6 +81715,7 @@ char,jyutping
 過一棟,gwo3 jat1 dung6
 過三爆四,gwo3 saam1 baau3 sei3
 過三關,gwo3 saam1 gwaan1
+過下,gwo3 haa5
 過下癮,gwo3 haa2 jan5
 過世,gwo3 sai3
 過主,gwo3 zyu2
@@ -81944,6 +82137,7 @@ char,jyutping
 遭逢,zou1 fung4
 遭遇,zou1 jyu6
 遭難,zou1 naan6
+遮下,ze1 haa5
 遮仔會,ze1 zai2 wui2
 遮仔會,ze1 zai2 wui6
 遮光,ze1 gwong1
@@ -82012,6 +82206,7 @@ char,jyutping
 遷都,cin1 dou1
 遷離,cin1 lei4
 遷飛,cin1 fei1
+選下,syun2 haa5
 選修,syun2 sau1
 選修課,syun2 sau1 fo3
 選區,syun2 keoi1
@@ -82107,6 +82302,7 @@ char,jyutping
 遼西,liu4 sai1
 遼金,liu4 gam1
 遼闊,liu4 fut3
+避下,bei6 haa5
 避世,bei6 sai3
 避世絕俗,bei6 sai3 zyut6 zuk6
 避債,bei6 zaai3
@@ -82804,6 +83000,7 @@ char,jyutping
 醋酸乙酯,cou3 syun1 jyut3 zi2
 醋酸纖維,cou3 syun1 cim1 wai4
 醍醐灌頂,tai4 wu4 gun3 deng2
+醒下,seng2 haa5
 醒世恆言,sing2 sai3 hang4 jin4
 醒你,sing2 nei5
 醒喔,sing2 ak1
@@ -83123,7 +83320,6 @@ char,jyutping
 野外,je5 ngoi6
 野外放養,je5 ngoi6 fong3 joeng5
 野天鵝,je5 tin1 ngo4
-野女,je4 neoi2
 野女,je5 neoi2
 野徑,je5 ging3
 野心,je5 sam1
@@ -83871,6 +84067,7 @@ char,jyutping
 錦鯉,gam2 lei5
 錨鏈,maau4 lin2
 錫一啖,sek3 jat1 daam6
+錫下,sek3 haa5
 錫伯族,sek3 baak3 zuk6
 錫住荷包,sek3 zyu6 ho4 baau1
 錫住身,sek3 zyu6 san1
@@ -83929,7 +84126,6 @@ char,jyutping
 錶的,biu1 dik1
 錶肉,biu1 juk2
 錶菂,biu1 dik1
-錶蓋,biu1 doi2
 錶蓋,biu1 goi3
 錶袋,biu1 doi2
 錶鏈,biu1 lin2
@@ -84589,6 +84785,7 @@ char,jyutping
 閂舖,saan1 pou3
 閂鋪,saan1 pou3
 閂門,saan1 mun4
+閃下,sim2 haa5
 閃亮,sim2 loeng6
 閃人,sim2 jan4
 閃令令,sim2 ling3 ling3
@@ -84628,6 +84825,7 @@ char,jyutping
 閃鑠,sim2 soek3
 閃長岩,sim2 coeng4 ngaam4
 閃閃,sim2 sim2
+閃閃下,sim2 sim2 haa5
 閃閃令,sim2 sim2 ling3
 閃閃呤,sim2 sim2 ling3
 閃閃炩,sim2 sim2 ling3
@@ -84671,6 +84869,7 @@ char,jyutping
 開三位茶,hoi1 saam1 wai2 caa4
 開三日會,hoi1 saam1 jat6 wui2
 開三次方,hoi1 saam1 ci3 fong1
+開下,hoi1 haa5
 開仗,hoi1 zoeng3
 開伙,hoi1 fo2
 開伙爨,hoi1 fo2 cyun3
@@ -84777,6 +84976,7 @@ char,jyutping
 開庭,hoi1 ting4
 開張,hoi1 zoeng1
 開心,hoi1 sam1
+開心下,hoi1 sam1 haa5
 開心果,hoi1 sam1 gwo2
 開心見誠,hoi1 sam1 gin3 sing4
 開懷,hoi1 waai4
@@ -85192,6 +85392,7 @@ char,jyutping
 闖關,cong2 gwaan1
 闖關者,cong2 gwaan1 ze2
 關上,gwaan1 soeng5
+關下,gwaan1 haa5
 關中地區,gwaan1 zung1 dei6 keoi1
 關乎,gwaan1 fu4
 關事,gwaan1 si6
@@ -85218,6 +85419,7 @@ char,jyutping
 關店歇業,gwaan1 dim3 hit3 jip6
 關廟鄉,gwaan1 miu6 hoeng1
 關心,gwaan1 sam1
+關心下,gwaan1 sam1 haa5
 關心別人,gwaan1 sam1 bit6 jan4
 關愛座,gwaan1 oi3 zo6
 關懷,gwaan1 waai4
@@ -85758,6 +85960,7 @@ char,jyutping
 除錶,ceoi4 biu1
 除霜,ceoi4 soeng1
 除非,ceoi4 fei1
+陪下,pui4 haa5
 陪伴,pui4 bun6
 陪侍,pui4 si6
 陪同,pui4 tung4
@@ -87488,6 +87691,7 @@ char,jyutping
 需求層次理論,seoi1 kau4 cang4 ci3 lei5 leon6
 需要,seoi1 jiu3
 需要服務,seoi1 jiu3 fuk6 mou6
+震下,zan3 haa5
 震下震下,zan3 haa5 zan3 haa5
 震倉,zan3 cong1
 震動,zan3 dung6
@@ -87522,6 +87726,7 @@ char,jyutping
 震蛋,zan3 daan2
 震覺,zan3 gok3
 震過貓王,zan3 gwo3 maau1 wong4
+震震下,zan3 zan3 haa5
 震震貢,zan3 zan3 gung3
 震音,zan3 jam1
 震響,zan3 hoeng2
@@ -87833,6 +88038,7 @@ char,jyutping
 靛色,din6 sik1
 靛藍色,din6 laam4 sik1
 靛青,din6 ceng1
+靜下,zing6 haa5
 靜候佳音,zing6 hau6 gaai1 jam1
 靜力平衡,zing6 lik6 ping4 hang4
 靜坐,zing6 zo6
@@ -88290,6 +88496,7 @@ char,jyutping
 韻語,wan5 jyu5
 韻調,wan5 diu6
 韻頭,wan5 tau4
+響下,hoeng2 haa5
 響亮,hoeng2 loeng6
 響口,hoeng2 hau2
 響咹,hoeng2 on1
@@ -88318,6 +88525,8 @@ char,jyutping
 頁蒿,jip6 hou1
 頁面,jip6 min2
 頁首,jip6 sau2
+頂一下,ding2 jat1 haa5
+頂下,ding2 haa5
 頂下肚,ding2 haa5 tou5
 頂住,ding2 zyu6
 頂住個雞頭,ding2 zyu6 go3 gai1 tau4
@@ -89202,6 +89411,7 @@ char,jyutping
 飆高,biu1 gou1
 飆高音,biu1 gou1 jam1
 飛上枝頭變鳳凰,fei1 soeng5 zi1 tau4 bin3 fung6 wong4
+飛下,fei1 haa5
 飛仔,fei1 zai2
 飛仔飛女,fei1 zai2 fei1 neoi2
 飛來橫禍,fei1 loi4 waang4 wo6
@@ -89333,6 +89543,7 @@ char,jyutping
 飛鼠,fei1 syu2
 飛𨋢,fei1 lip1
 食三六,sik6 saam1 luk6
+食下,sik6 haa5
 食不充饑,sik6 bat1 cung1 gei1
 食不果腹,sik6 bat1 gwo2 fuk1
 食不知味,sik6 bat1 zi1 mei6
@@ -89631,6 +89842,7 @@ char,jyutping
 飯館,faan6 gun2
 飯香菜美,faan6 hoeng1 coi3 mei5
 飯黏,faan6 nim1
+飲下,jam2 haa5
 飲傻仔水,jam2 so4 zai2 seoi2
 飲到㷫,jam2 dou3 hing3
 飲到湯,jam2 dou2 tong1
@@ -89802,6 +90014,7 @@ char,jyutping
 養癰貽患,joeng5 jung1 ji4 waan6
 養眼,joeng5 ngaan5
 養精蓄銳,joeng5 zeng1 cuk1 jeoi6
+養精蓄銳,joeng5 zing1 cuk1 jeoi6
 養老,joeng5 lou5
 養老送終,joeng5 lou5 sung3 zung1
 養聲,joeng5 seng1
@@ -91231,7 +91444,6 @@ char,jyutping
 髮蠟,faat3 laap6
 髮辮,faat3 bin1
 髮針,faat3 zam1
-髮釵,faat3 caa1
 髮釵,faat3 caai1
 髮際線,faat3 zai3 sin3
 髯口,jim4 hau2
@@ -91241,7 +91453,9 @@ char,jyutping
 髹顏色,jau4 ngaan4 sik1
 鬃毛,zung1 mou4
 鬆㬹,sung1 zaang1
+鬆一下,sung1 jat1 haa5
 鬆一口氣,sung1 jat1 hau2 hei3
+鬆下,sung1 haa5
 鬆人,sung1 jan4
 鬆佊佊,sung1 pe5 pe5
 鬆動,sung1 dung6
@@ -91358,6 +91572,7 @@ char,jyutping
 鬥黃,dau3 wong4
 鬥龍船,dau3 lung4 syun4
 鬥𥌮,dau3 lek1
+鬧下,naau6 haa5
 鬧中取靜,naau6 zung1 ceoi2 zing6
 鬧事,naau6 si6
 鬧事者,naau6 si6 ze2
@@ -91577,7 +91792,6 @@ char,jyutping
 魚水情,jyu4 seoi2 cing4
 魚汛期,jyu4 seon3 kei4
 魚沉雁杳,jyu4 cam4 ngaan6 miu5
-魚泡,jyu4 bok1
 魚泡,jyu4 pok1
 魚滑,jyu4 waat2
 魚漂,jyu4 piu1
@@ -91652,7 +91866,6 @@ char,jyutping
 魚鱗片,jyu4 leon4 pin3
 魚鱗癬,jyu4 leon4 sin2
 魚龍混雜,jyu4 lung4 wan6 zaap6
-魚𦢊,jyu4 bok1
 魚𦢊,jyu4 pok1
 魟魚,hung4 jyu4
 魣魚,jyu4 jyu4
@@ -91839,6 +92052,8 @@ char,jyutping
 鳩合,gau1 hap6
 鳩嗚,gau1 wu1
 鳩噏,gau1 ap1
+鳩噏下,gau1 ap1 haa5
+鳩噏下,gau1 ngap1 haa5
 鳩就,gau1 zau6
 鳩屎,gau1 si2
 鳩山由紀夫,gau1 saan1 jau4 gei2 fu1
@@ -92960,6 +93175,7 @@ char,jyutping
 黝黑,jau2 hak1
 點㗎,dim2 gaa3
 點三八,dim2 saam1 baat3
+點下,dim2 haa5
 點下贊,dim2 haa5 zaan3
 點不知,dim2 bat1 zi1
 點估倒,dim2 gu2 dou3
@@ -93454,10 +93670,8 @@ char,jyutping
 𠵾𠵾,waak1 waak1
 𠵿牌,pe1 paai2
 𠸎㨢,naa1 nang3
-𠸎埋,laa1 maai4
 𠸎埋,naa1 maai4
 𠸎家,naa1 gaa1
-𠸎耕,laa1 gaang1
 𠸎耕,naa1 gaang1
 𠸎脷,laa2 lei6
 𠸎褦,naa1 nang3
@@ -93612,7 +93826,6 @@ char,jyutping
 𥹉𥹉令,nap6 nap6 ling3
 𦂗帶,sok3 daai2
 𦂗緊荷包,sok3 gan2 ho4 baau1
-𦜖䐱,aa6 zaa6
 𦜖䐱,ngaa6 zaa6
 𦜖埞,ngaa6 deng6
 𦧲口水,loe1 hau2 seoi2
