@@ -1,3 +1,4 @@
+from collections import defaultdict
 import jyutping
 import re
 import sys
@@ -93,6 +94,32 @@ for filename in iglob('*.csv'):
                     print(f'[{i:04}] \033[91m  ERROR: [{filename}:{line_num}] Invalid jyutping "{roman}": {word}, "{romans}"\033[0m', file=sys.stderr)
                     has_error = True
                     i += 1
+
+char_pron_ranks = defaultdict(list)
+with open('char.csv', encoding='utf-8') as f:
+    next(f)
+    for line_num, line in enumerate(f, 2):
+        parts = line.rstrip('\n').split(',')
+        if len(parts) < 3:
+            print(f'[{i:04}] \033[91m  ERROR: [char.csv:{line_num}] Malformed line: {line.rstrip()}\033[0m', file=sys.stderr)
+            has_error = True
+            i += 1
+            continue
+        ch, jp, rank = parts[0], parts[1], parts[2]
+        if rank not in ('預設', '常用', '罕見', '棄用'):
+            print(f'[{i:04}] \033[91m  ERROR: [char.csv:{line_num}] Invalid pron_rank "{rank}" for {ch} ({jp})\033[0m', file=sys.stderr)
+            has_error = True
+            i += 1
+        char_pron_ranks[ch].append((line_num, jp, rank))
+
+for ch, entries in char_pron_ranks.items():
+    defaults = [jp for _, jp, r in entries if r == '預設']
+    non_deprecated = [jp for _, jp, r in entries if r != '棄用']
+    if non_deprecated and len(defaults) != 1:
+        first_line = entries[0][0]
+        print(f'[{i:04}] \033[91m  ERROR: [char.csv:{first_line}] Character "{ch}" must have exactly 1 預設 reading (found {len(defaults)}: {defaults})\033[0m', file=sys.stderr)
+        has_error = True
+        i += 1
 
 if has_error:
     sys.exit(1)

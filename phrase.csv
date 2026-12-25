@@ -388,6 +388,8 @@ char,jyutping
 上一次當，學一次乖,soeng5 jat1 ci3 dong3 hok6 jat1 ci3 gwaai1
 上下五千年,soeng6 haa6 ng5 cin1 nin4
 上五寸下五寸,soeng6 ng5 cyun3 haa6 ng5 cyun3
+上個星期,soeng6 go3 sing1 kei4
+上個禮拜,soeng6 go3 lai5 baai3
 上兩個,soeng6 loeng5 go3
 上到去,soeng6 dou3 heoi3
 上到網,soeng6 dou3 mong5
@@ -425,6 +427,8 @@ char,jyutping
 下一張,haa6 jat1 zoeng1
 下一條,haa6 jat1 tiu4
 下一段,haa6 jat1 dyun6
+下個星期,haa6 go3 sing1 kei4
+下個禮拜,haa6 go3 lai5 baai3
 下數,haa5 sou3
 下星期啦,haa6 sing1 kei4 la1
 下晝五點,haa6 zau3 ng5 dim2
@@ -846,6 +850,7 @@ char,jyutping
 仆街啦,puk1 gaai1 laa1
 仆開啦,puk1 hoi1 laa1
 仇人相見，分外眼紅,sau4 jan4 soeng1 gin3 fan6 ngoi6 ngaan5 hung4
+今個禮拜,gam1 go3 lai5 baai3
 今天天氣很好,gam1 tin1 tin1 hei3 han2 hou2
 今天的我打倒昨天的我,gam1 tin1 dik1 ngo5 daa2 dou2 zok3 tin1 dik1 ngo5
 今年年初,gam1 nin4 nin4 co1
@@ -1253,6 +1258,7 @@ char,jyutping
 你唔係去,nei5 m4 hai6 heoi3
 你唔係去咗,nei5 m4 hai6 heoi3 zo2
 你唔係呀嘛,nei5 m4 hai6 aa3 maa5
+你唔係好,nei5 m4 hai6 hou2
 你唔信,nei5 m4 seon3
 你唔出聲,nei5 m4 ceot1 seng1
 你唔去,nei5 m4 heoi3
@@ -1280,7 +1286,6 @@ char,jyutping
 你唔瞭解,nei5 m4 liu5 gaai2
 你唔知,nei5 m4 zi1
 你唔米,nei5 m4 mai5
-你唔繫好,nei5 m4 hai6 hou2
 你唔要,nei5 m4 jiu3
 你唔要就畀我啦,nei5 m4 jiu3 zau6 bei2 ngo5 laa1
 你唔覺咩,nei5 m4 gok3 me1
@@ -1531,7 +1536,6 @@ char,jyutping
 你給電話,nei5 kap1 din6 waa2
 你老子,nei5 lou4 zi2
 你老屎,nei5 lou5 si2
-你老板,nei5 lou5 baan2
 你老母,nei5 lou5 mou2
 你老母唔襟屌,nei5 lou5 mou2 m4 kam1 diu2
 你老母屎忽,nei5 lou5 mou2 si2 fat1
@@ -1931,7 +1935,7 @@ char,jyutping
 係唔係㗎,hai6 m4 hai6 gaa2
 係唔係呢,hai6 m4 hai6 le1
 係唔係啊,hai6 m4 hai6 aa3
-係唔係好使,hai6 m4 hai6 hou3 sai2
+係唔係好使,hai6 m4 hai6 hou2 sai2
 係唔係我,hai6 m4 hai6 ngo5
 係唔係我唔,hai6 m4 hai6 ngo5 m4
 係唔係玩,hai6 m4 hai6 waan4
@@ -2159,6 +2163,7 @@ char,jyutping
 傻豬嚟㗎,so4 zyu1 lai4 gaa3
 傻豬嚟嘅,so4 zyu1 lai4 ge3
 傻豬豬,so4 zyu1 zyu1
+傾下偈,king1 haa5 gai2
 傾偈機械人,king1 gai2 gei1 haai6 jan4
 傾傾先喇,king1 king1 sin1 laa3
 傾唔埋,king1 m4 maai4
@@ -4828,6 +4833,7 @@ char,jyutping
 唔黐家,m4 ci1 gaa1
 唔𠸎耕,m4 laa1 gaang1
 唔𪐀經,m4 naa1 gaang1
+唞下氣,tau2 haa5 hei3
 唧都唔笑,zek1 dou1 m4 siu3
 唧都唔笑,zit1 dou1 m4 siu3
 唯一嘅,wai4 jat1 ge3
@@ -5417,6 +5423,7 @@ char,jyutping
 坐穩釣魚船,zo6 wan2 diu3 jyu4 syun4
 坐車咁迫,co5 ce1 gam3 bik1
 坐這山望那山，一事無成,zo6 ze2 saan1 mong6 naa5 saan1 jat1 si6 mou4 sing4
+坦白講,taan2 baak6 gong2
 垂直和短距起落飛機,seoi4 zik6 wo4 dyun2 keoi5 hei2 lok6 fei1 gei1
 垃圾嘢,laap6 saap3 je5
 垃集嘢,laap6 zaap6 je5
@@ -5785,7 +5792,7 @@ char,jyutping
 好佬唔怕爛佬爛佬怕潑婦,hou2 lou2 m4 paa3 laan6 lou2 laan6 lou2 paa3 put3 fu5
 好佬怕爛佬,hou2 lou2 paa3 laan6 lou2
 好佬怕爛佬，爛佬怕潑婦,hou2 lou2 paa3 laan6 lou2 laan6 lou2 paa3 put3 fu5
-好使得,hou3 sai2 dak1
+好使得,hou2 sai2 dak1
 好做唔做,hou2 zou6 m4 zou6
 好冇去,hou2 mou2 heoi3
 好冇品,hou2 mou5 ban2
@@ -5866,7 +5873,7 @@ char,jyutping
 好天曬落雨淋,hou2 tin1 saai3 lok6 jyu5 lam4
 好天瓜，落雨麻,hou2 tin1 gwaa1 lok6 jyu5 maa4
 好失禮,hou2 sat1 lai5
-好奇怪,hou3 kei4 gwaai3
+好奇怪,hou2 kei4 gwaai3
 好女仔,hou2 neoi5 zai2
 好女兩頭瞞,hou2 neoi2 loeng5 tau4 mun4
 好女兩頭瞞，唔好女兩頭搬,hou2 neoi2 loeng5 tau4 mun4 m4 hou2 neoi2 loeng5 tau4 bun1
@@ -6174,7 +6181,7 @@ char,jyutping
 實在頂唔順,sat6 zoi6 ding2 m4 seon6
 實得㗎喇,sat6 dak1 gaa3 laa3
 實情係,sat6 cing2 hai6
-實情繫佢,sat6 cing2 hai6 keoi5
+實情係佢,sat6 cing2 hai6 keoi5
 實死冇生,sat6 sei2 mou5 saang1
 實穩冇錯,sat6 wan2 mou5 co3
 實踐是檢驗真理的唯一標準,sat6 cin5 si6 gim2 jim6 zan1 lei5 dik1 wai4 jat1 biu1 zeon2
@@ -7519,6 +7526,7 @@ char,jyutping
 截數,zit6 sou3
 戰無不勝，攻無不克,zin3 mou4 bat1 sing3 gung1 mou4 bat1 hak1
 戰無不勝，攻無不取,zin3 mou4 bat1 sing3 gung1 mou4 bat1 ceoi2
+戴口罩,daai3 hau2 zaau3
 戴唔落,daai3 m4 lok6
 戴有色眼鏡,daai3 jau5 sik1 ngaan5 geng2
 所以佢,so2 ji5 keoi5
@@ -7937,9 +7945,12 @@ char,jyutping
 搭唔搭,daap3 m4 daap3
 搭唔搭車,daap3 m4 daap3 ce1
 搭唔搭𨋢,daap3 m4 daap3 lip1
+搭地鐵,daap3 dei6 tit3
 搭車罷啦,daap3 ce1 baa2 laa1
 搭通天地線,daap3 tung1 tin1 dei6 sin3
 搭電梯,daap3 din6 tai1
+搭飛機,daap3 fei1 gei1
+搭高鐵,daap3 gou1 tit3
 搵乜嘢,wan2 mat1 je5
 搵仔,wan2 zai2
 搵你去,wan2 nei5 heoi3
@@ -8040,6 +8051,7 @@ char,jyutping
 撩火棍唔掉得轉頭,liu2 fo2 gwan3 m4 diu6 dak1 zyun3 tau4
 撩返出嚟,liu1 faan1 ceot1 lai4
 撲街啊,pok3 gaai1 aa3
+撳錯掣,gam6 co3 zai3
 撻著,taat1 zoek6
 撼穿個頭,ham2 cyun1 go3 tau4
 撿到籃裏就是菜,gim2 dou3 laam4 lei5 zau6 si6 coi3
@@ -8620,6 +8632,7 @@ char,jyutping
 有啲唔妥,jau5 di1 m4 to2
 有啲嘢,jau5 di1 je5
 有啲噉嘅事,jau5 di1 gam2 ge3 si6
+有啲奇怪,jau5 di1 kei4 gwaai3
 有啲掗拃,jau5 di1 ngaa6 zaa6
 有啲渣嗱,jau5 di1 zaa1 laa4
 有啲澀,jau5 di1 gip3
@@ -8652,6 +8665,7 @@ char,jyutping
 有定冇,jau5 ding2 mou5
 有寶咩,jau5 bou2 me1
 有小小,jau5 siu2 siu2
+有少少,jau5 siu2 siu2
 有就有啦,jau5 zau6 jau5 laa1
 有尺莫量人短，有口要講人長,jau5 cek3 mok6 loeng4 jan4 dyun2 jau5 hau2 jiu3 gong2 jan4 coeng4
 有師兄,jau5 si1 hing1
@@ -9181,6 +9195,7 @@ char,jyutping
 泥菩薩過江,nai4 pou4 saat3 gwo3 gong1
 泥菩薩過江，自身難保,nai4 pou4 saat3 gwo3 gong1 zi6 san1 naan4 bou2
 泰恩河畔紐卡素,taai3 jan1 ho4 bun6 nau5 kaa1 sou3
+洗乾淨,sai2 gon1 zeng6
 洗咗,sai2 zo2
 洗咗啲衫,sai2 zo2 di1 saam1
 洗完頭,sai2 jyun4 tau4
@@ -9335,7 +9350,6 @@ char,jyutping
 炒咗一鑊,caau2 zo2 jat1 wok3
 炒啲粒粒,caau2 di1 nap1 nap1
 炒燶咗,caau2 nung1 zo2
-炒老板魷魚,caau2 lou5 baan2 jau4 jyu2
 炒老細魷魚,caau2 lou5 sai3 jau4 jyu2
 炮火嘅洗禮,paau3 fo2 ge3 sai2 lai5
 炮製佢,paau3 zai3 keoi5
@@ -11531,6 +11545,7 @@ char,jyutping
 諗歸邊,nam2 gwai1 bin1
 諗死計,nam2 sei2 gai2
 諗深一層,nam2 sam1 jat1 cang4
+諗清楚,nam2 cing1 co2
 諗爛心肝,nam2 laan6 sam1 gon1
 諗真啲,nam2 zan1 di1
 諗緊乜,nam2 gan2 mat1
@@ -12351,7 +12366,6 @@ char,jyutping
 都瞓唔着,dou1 fan3 m4 zoek6
 都知啦,dou1 zi1 laa1
 都算啦,dou1 syun3 la1
-都繫喺度,dou1 hai6 hai2 dou6
 都要識,dou1 jiu3 sik1
 都話你,dou1 waa6 nei5
 都話係咯,dou1 waa6 hai6 lok3
@@ -12706,6 +12720,7 @@ char,jyutping
 靚女啊,leng3 neoi2 aa3
 靚女啦,leng3 neoi2 laa1
 非一般,fei1 jat1 bun1
+非常好,fei1 soeng4 hou2
 非我族類,fei1 ngo5 zuk6 leoi6
 靠山喫山，靠水喫水,kaau3 saan1 hek3 saan1 kaau3 seoi2 hek3 seoi2
 靠得住，豬乸都會上樹,kaau3 dak1 zyu6 zyu1 naa2 dou1 wui5 soeng5 syu6
