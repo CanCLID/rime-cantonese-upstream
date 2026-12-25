@@ -1,6 +1,30 @@
 [粵語](README.md)
 
-# rime-cantonese Upstream Word List
+<p align="center">
+  <a href="https://canclid.org/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/canclid-lockup-horizontal-on-dark.svg"/>
+      <source media="(prefers-color-scheme: light)" srcset="./assets/canclid-lockup-horizontal.svg"/>
+      <img src="./assets/canclid-lockup-horizontal.svg" alt="CanCLID — Cantonese Computational Linguistics Infrastructure Development Workgroup" width="240"/>
+    </picture>
+  </a>
+</p>
+
+<h1 align="center">rime-cantonese Upstream Word List</h1>
+
+<p align="center">
+  <a href="https://creativecommons.org/licenses/by/4.0/"><img src="https://img.shields.io/badge/License-CC_BY_4.0-0969da?style=flat&labelColor=12151C" alt="License: CC BY 4.0" height="24"/></a>
+  <a href="https://github.com/CanCLID/rime-cantonese-upstream/actions/workflows/validate-and-sort.yml"><img src="https://img.shields.io/github/actions/workflow/status/CanCLID/rime-cantonese-upstream/validate-and-sort.yml?style=flat&label=Validation&labelColor=12151C&logo=github&logoColor=white" alt="Validation" height="24"/></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/divider-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/badges/divider-light.svg"/><img src="./assets/badges/divider-light.svg" alt="" height="24"/></picture>
+  <a href="https://github.com/rime/rime-cantonese"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/rime-cantonese-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/badges/rime-cantonese-light.svg"/><img src="./assets/badges/rime-cantonese-light.svg" alt="rime-cantonese" height="24"/></picture></a>
+  <a href="https://t.me/rime_cantonese"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/telegram-en-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/badges/telegram-en-light.svg"/><img src="./assets/badges/telegram-en-light.svg" alt="Telegram Group" height="24"/></picture></a>
+  <a href="https://github.com/CanCLID/rime-cantonese-upstream/issues"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/contribute-en-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/badges/contribute-en-light.svg"/><img src="./assets/badges/contribute-en-light.svg" alt="Contribute" height="24"/></picture></a>
+</p>
+
+<p align="center">
+  Developed and maintained by the <a href="https://canclid.org/">Cantonese Computational Linguistics Infrastructure Development Workgroup (CanCLID)</a>.<br/>
+  Released under the <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License (CC BY 4.0)</a>.
+</p>
 
 This repo serves as the upstream data storage for [rime-cantonese](https://github.com/rime/rime-cantonese). The rime-cantonese repo regularly pulls data from this repo and compiles the lexicon.
 
