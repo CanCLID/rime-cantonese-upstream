@@ -8,13 +8,14 @@
 
 ## 結構
 
-呢個上游詞表將所有條目分成以下五個核心文件：
+呢個上游詞表將所有條目分成以下六個核心文件：
 
 1. `char.csv`：單字音（`char,jyutping,pron_rank,tone_var,literary_vernacular,comment`）
 1. `variant.csv`：異體字分類降權表（`char,class,normal_char,comment`）
 1. `word.csv`：通用詞彙（包括普通詞、四字成語及純漢字擬聲詞；`char,jyutping`）
 1. `phrase.csv`：跨詞短語、口語構式碎片、俗語、諺語、歇後語（`char,jyutping`）
 1. `proper_nouns.csv`：專有名詞（嶺南及各地地名、方位、車站、路名、交通、人名、機構品牌等；`char,jyutping,category`）
+1. `lettered.csv`：含拉丁字母、數字或符號嘅粵語混雜詞彙與外來語（`char,jyutping`）
 
 ### 單字收錄 `char.csv` 格式説明
 
@@ -69,6 +70,7 @@
 - [粵典](https://words.hk/faiman/analysis/wordslist/)
 - [冚唪唥粵文](https://hambaanglaang.hk/)
 - [維基詞典 (Wiktionary)](https://en.wiktionary.org/)、[維基數據 (Wikidata)](https://www.wikidata.org/) 及[粵文維基百科](https://zh-yue.wikipedia.org/)專名標音
+- [資料一線通 (data.gov.hk)](https://data.gov.hk/) 香港特別行政區政府開放數據（官方道路網絡、街道及郊遊徑名冊）
 - [《實用廣州話分類詞典》](https://github.com/rime/rime-cantonese/blob/build/lexicons/%E3%80%8A%E5%AF%A6%E7%94%A8%E5%BB%A3%E5%B7%9E%E8%A9%B1%E5%88%86%E9%A1%9E%E8%A9%9E%E5%85%B8%E3%80%8B.tsv)
 - A Dictionary of Cantonese Slang
 - 《廣州話詞典》

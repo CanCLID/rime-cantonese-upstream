@@ -1431,7 +1431,9 @@ char,jyutping,category
 令狐綯,ling6 wu4 tou4,人名
 以利,ji5 lei6,人名
 以利亞,ji5 lei6 aa3,人名
+以利沙,ji5 lei6 saa1,人名
 以撒,ji5 saat3,人名
+以斯拉,ji5 si1 laai1,人名
 仫佬,mo1 lou2,人名
 仫佬,muk6 lou2,人名
 仲代達矢,zung6 doi6 daat6 ci2,人名
@@ -2352,6 +2354,7 @@ char,jyutping,category
 利物浦伯爵,lei6 mat6 pou2 baak3 zoek3,人名
 利特,lei6 dak6,人名
 利白普理,lei6 baak6 pou2 lei5,人名
+利百加,lei6 baak3 gaa1,人名
 利穎怡,lei6 wing6 ji4,人名
 利耀堂,lei6 jiu6 tong4,人名
 利銘澤,lei6 ming5 zaak6,人名
@@ -3145,6 +3148,7 @@ char,jyutping,category
 厲鶚,lai6 ngok6,人名
 去卑,heoi3 bei1,人名
 去年聖誕節,heoi3 nin4 sing3 daan3 zit3,人名
+參孫,sam1 syun1,人名
 又一山人,jau6 jat1 saan1 jan4,人名
 叔孫通,suk1 syun1 tung1,人名
 叔本華,suk1 bun2 waa4,人名
@@ -3508,6 +3512,7 @@ char,jyutping,category
 吳楚帆,ng4 co2 faan4,人名
 吳業坤,ng4 jip6 kwan1,人名
 吳樹根,ng4 syu6 gan1,人名
+吳權,ng4 kyun4,人名
 吳欣岱,ng4 jan1 doi6,人名
 吳欣彤,ng4 jan1 tung4,人名
 吳欣盈,ng4 jan1 jing4,人名
@@ -4284,6 +4289,7 @@ char,jyutping,category
 基斯頓武爾夫,gei1 si1 deon6 mou5 ji5 fu1,人名
 基斯頓比爾,gei1 si1 deon6 bei2 ji5,人名
 基爾比,gei1 ji5 bei2,人名
+基甸,gei1 din6,人名
 基辛格,gei1 san1 gaak3,人名
 埼玉,kei4 juk6,人名
 堂安律,tong4 on1 leot6,人名
@@ -4342,6 +4348,7 @@ char,jyutping,category
 夏侯孜,haa6 hau4 zi1,人名
 夏侯審,haa6 hau4 sam2,人名
 夏侯惇,haa6 hau4 deon1,人名
+夏允彞,haa6 wan5 ji4,人名
 夏占仕,haa6 zim1 si6,人名
 夏卡爾,haa6 kaa1 ji5,人名
 夏原吉,haa6 jyun4 gat1,人名
@@ -4433,6 +4440,7 @@ char,jyutping,category
 大衛艾登堡,daai6 wai6 ngaai6 dang1 bou2,人名
 大衛連治,daai6 wai6 lin4 zi6,人名
 大衛雅格,daai6 wai6 ngaa5 gaak3,人名
+大西庇阿,daai6 sai1 bei3 o1,人名
 大谷一二,daai6 guk1 jat1 ji6,人名
 大谷翔平,daai6 guk1 coeng4 ping4,人名
 大贏家,daai6 jeng4 gaa1,人名
@@ -4716,6 +4724,8 @@ char,jyutping,category
 娜華蒂露娃,naa4 waa4 dai3 lou6 waa1,人名
 婁佳慧,lau4 gaai1 wai6,人名
 婁燁,lau4 jip6,人名
+婆羅摩笈多,po4 lo4 mo1 kap1 do1,人名
+婆羅摩笈多,po4 lo4 mo1 kap6 do1,人名
 婉容,jyun2 jung4,人名
 婉貴太妃,jyun2 gwai3 taai3 fei1,人名
 婦好,fu5 hou2,人名
@@ -5253,6 +5263,7 @@ char,jyutping,category
 富蘭克林,fu3 laan4 hak1 lam4,人名
 寒山,hon4 saan1,人名
 察八兒,caat3 baat3 ji4,人名
+察合台,caat3 hap6 toi4,人名
 察必皇后,caat3 bit1 wong4 hau6,人名
 察罕帖木兒,caat3 hon2 tip3 muk6 ji4,人名
 寧國公主,ning4 gwok3 gung1 zyu2,人名
@@ -5270,6 +5281,7 @@ char,jyutping,category
 寶詠琴,bou2 wing6 kam4,人名
 寶雲,bou2 wan4,人名
 封常清,fung1 soeng4 cing1,人名
+封德彞,fung1 dak1 ji4,人名
 封賴桂霞,fung1 laai6 gwai3 haa4,人名
 尉健行,wai3 gin6 hang4,人名
 尉遲基,wat1 ci4 gei1,人名
@@ -5852,6 +5864,7 @@ char,jyutping,category
 幾米,gei2 mai5,人名
 庇理羅士,bei3 lei5 lo4 si6,人名
 庇護二世,bei3 wu6 ji6 sai3,人名
+底波拉,dai2 bo1 laai1,人名
 庫切,fu3 cit3,人名
 庫奇馬,fu3 kei4 maa5,人名
 庫巴拉,fu3 baa1 laai1,人名
@@ -7206,6 +7219,7 @@ char,jyutping,category
 摩爾根,mo1 ji5 gan1,人名
 摩登保鑣,mo1 dang1 bou2 biu1,人名
 撒拉,saat3 laai1,人名
+撒母耳,saat3 mou5 ji5,人名
 播戶龍二,bo3 wu6 lung4 ji6,人名
 播磨浩謙,bo3 mo4 hou6 him1,人名
 攬炒巴,laam2 caau2 baa1,人名
@@ -8260,6 +8274,7 @@ char,jyutping,category
 李卓斌,lei5 coek3 ban1,人名
 李卓耀,lei5 coek3 jiu6,人名
 李卓謙,lei5 coek3 him1,人名
+李卜克內西,lei5 buk1 hak1 noi6 sai1,人名
 李卡度,lei5 kaa1 dou6,人名
 李厚賢,lei5 hau5 jin4,人名
 李叔同,lei5 suk1 tung4,人名
@@ -12060,6 +12075,7 @@ char,jyutping,category
 瑪嘉烈二世,maa5 gaa1 lit6 ji6 sai3,人名
 瑪姬,maa5 gei1,人名
 瑪姬史密芙,maa5 gei1 si2 mat6 fu4,人名
+瑪拉基,maa5 laai1 gei1,人名
 瑪拉特松筠,maa5 laai1 dak6 cung4 wan4,人名
 瑪歌羅比,maa5 go1 lo4 bei2,人名
 瑪莉碧福,maa5 lei6 bik1 fuk1,人名
@@ -12288,6 +12304,7 @@ char,jyutping,category
 皇甫嵩,wong4 fu2 sung1,人名
 皇甫曾,wong4 fu2 zang1,人名
 皇貞季,wong4 zing1 gwai3,人名
+皋陶,gou1 jiu4,人名
 皎然,gaau2 jin4,人名
 皮亞傑,pei4 aa3 git6,人名
 皮亞士,pei4 aa3 si6,人名
@@ -12897,6 +12914,7 @@ char,jyutping,category
 約亨聶斯,joek3 hang1 nip6 si1,人名
 約安富士達,joek3 on1 fu3 si6 daat6,人名
 約拿羅姆,joek3 naa4 lo4 mou5,人名
+約珥,joek3 ji5,人名
 約瑟夫,joek3 sat1 fu1,人名
 約瑟夫一世,joek3 sat1 fu1 jat1 sai3,人名
 約瑟夫斯,joek3 sat1 fu1 si1,人名
@@ -13365,6 +13383,7 @@ char,jyutping,category
 聖德肋撒,sing3 dak1 laak6 saat3,人名
 聖方濟亞西西,sing3 fong1 zai3 aa3 sai1 sai1,人名
 聖本篤,sing3 bun2 duk1,人名
+聖桑,sing3 song1,人名
 聖熱羅尼莫,sing3 jit6 lo4 nei4 mok6,人名
 聖老楞佐,sing3 lou5 ling4 zo3,人名
 聖良一世,sing3 loeng4 jat1 sai3,人名
@@ -13996,6 +14015,7 @@ char,jyutping,category
 菲喬,fei1 kiu4,人名
 菲奇,fei1 kei4,人名
 菲捨爾,fei1 se2 ji5,人名
+菲林明,fei1 lam4 ming4,人名
 菲比格,fei1 bei2 gaak3,人名
 菲永,fei1 wing5,人名
 菲爾多西,fei1 ji5 do1 sai1,人名
@@ -14025,6 +14045,7 @@ char,jyutping,category
 萊蒙托夫,loi4 mung4 tok3 fu1,人名
 萊蒙特,loi4 mung4 dak6,人名
 萊辛,loi4 san1,人名
+萊齊耶三世,loi4 cai4 je4 saam1 sai3,人名
 萬俟卨,mak6 kei4 sit3,人名
 萬建平,maan6 gin3 ping4,人名
 萬斯,maan6 si1,人名
@@ -14139,6 +14160,7 @@ char,jyutping,category
 葉玉如,jip6 juk6 jyu4,人名
 葉玉萍,jip6 juk6 ping4,人名
 葉璇,jip6 syun4,人名
+葉禮庭,jip6 lai5 ting4,人名
 葉秋語,jip6 cau1 jyu5,人名
 葉童,jip6 tung4,人名
 葉紫棱,jip6 zi2 ling4,人名
@@ -17032,6 +17054,7 @@ char,jyutping,category
 長孫皇后,zoeng2 syun1 wong4 hau6,人名
 長孫順德,zoeng2 syun1 seon6 dak1,人名
 長安三萬里,coeng4 on1 saam1 maan6 lei5,人名
+長沙灣徑,coeng4 saa1 waan4 ging3,人名
 長湴,coeng4 baan2,人名
 長湴,coeng4 baan6,人名
 長短腳之戀,coeng4 dyun2 goek3 zi1 lyun2,人名
@@ -20731,7 +20754,9 @@ char,jyutping,category
 廉政狙擊,lim4 zing3 zeoi1 gik1,作品
 廉政第一擊,lim4 zing3 dai6 jat1 gik1,作品
 廟街十二少,miu2 gaai1 sap6 ji6 siu2,作品
+廟街十二少,miu6 gaai1 sap6 ji6 siu2,作品
 廟街皇后,miu2 gaai1 wong4 hau6,作品
+廟街皇后,miu6 gaai1 wong4 hau6,作品
 廣東小老虎,gwong2 dung1 siu2 lou5 fu2,作品
 延禧攻略,jin4 hei1 gung1 loek6,作品
 建國大業,gin3 gwok3 daai6 jip6,作品
@@ -22894,6 +22919,7 @@ char,jyutping,category
 彌勒,nei4 lak6,其他
 彌賽亞,mei4 coi3 aa3,其他
 彌賽亞,nei4 coi3 aa3,其他
+彞族,ji4 zuk6,其他
 彭加族,paang4 gaa1 zuk6,其他
 彭斯之夜,paang4 si1 zi1 je6,其他
 彼爾姆人,bei2 ji5 mou5 jan4,其他
@@ -24430,6 +24456,7 @@ char,jyutping,category
 九同章,gau2 tung4 zoeng1,品牌
 九州旅客鐵道,gau2 zau1 leoi5 haak3 tit3 dou6,品牌
 九州風神,gau2 zau1 fung1 san4,品牌
+九方輸入法,gau2 fong1 syu1 jap6 faat3,品牌
 九龍倉置業,gau2 lung4 cong1 zi3 jip6,品牌
 九龍倉集團,gau2 lung4 cong1 zaap6 tyun4,品牌
 九龍巴士,gau2 lung4 baa1 si2,品牌
@@ -25228,6 +25255,7 @@ char,jyutping,category
 微軟,mei4 jyun5,品牌
 德國之聲,dak1 gwok3 zi1 sing1,品牌
 德國商業銀行,dak1 gwok3 soeng1 jip6 ngan4 hong4,品牌
+德國孖人牌,dak1 gwok3 maa1 jan4 paai4,品牌
 德國寶,dak1 gwok3 bou2,品牌
 德國電信,dak1 gwok3 din6 seon3,品牌
 德國電訊,dak1 gwok3 din6 seon3,品牌
@@ -25313,6 +25341,7 @@ char,jyutping,category
 捷途,zit6 tou4,品牌
 捷達,zit6 daat6,品牌
 探索頻道,taam3 sok3 pan4 dou6,品牌
+提款咭,tai4 fun2 kaat1,品牌
 揚州柴油機,joeng4 zau1 caai4 jau4 gei1,品牌
 揚智科技,joeng4 zi3 fo1 gei6,品牌
 搜狐,sau2 wu4,品牌
@@ -25575,6 +25604,7 @@ char,jyutping,category
 格拉夫珠寶,gaak3 laai1 fu1 zyu1 bou2,品牌
 格拉蘇蒂,gaak3 laai1 sou1 dai3,品牌
 格蘭仕,gaak3 laan4 si6,品牌
+桂格,gwai3 gaak3,品牌
 桂洪集團,gwai3 hung4 zaap6 tyun4,品牌
 桑坦德銀行,song1 taan2 dak1 ngan4 hong4,品牌
 梁蘇記,loeng4 sou1 gei3,品牌
@@ -25857,6 +25887,7 @@ char,jyutping,category
 百佳超級市場,baak3 gaai1 ciu1 kap1 si5 coeng4,品牌
 百利保控股,baak3 lei6 bou2 hung3 gu2,品牌
 百利大,baak3 lei6 daai6,品牌
+百盛,baak3 sing6,品牌
 百老匯攝影器材,baak3 lou5 wui6 sip3 jing2 hei3 coi4,品牌
 百腦匯,baak3 nou5 wui6,品牌
 百達翡麗,baak3 daat6 fei2 lai6,品牌
@@ -26106,6 +26137,7 @@ char,jyutping,category
 荷蘭安置銀行,ho4 laan1 on1 zi3 ngan4 hong4,品牌
 荷蘭東印度公司,ho4 laan1 dung1 jan3 dou6 gung1 si1,品牌
 荷蘭銀行,ho4 laan1 ngan4 hong4,品牌
+荷頓,ho4 deon6,品牌
 荷馬,ho4 maa5,品牌
 莊士中國,zong1 si6 zung1 gwok3,品牌
 莊士機構,zong1 si6 gei1 gau3,品牌
@@ -26398,6 +26430,7 @@ char,jyutping,category
 鉑傲,bok6 ngou6,品牌
 銀河娛樂集團,ngan4 ho4 jyu4 lok6 zaap6 tyun4,品牌
 銀河映像,ngan4 ho4 jing2 zoeng6,品牌
+銀行咭,ngan4 hong4 kaat1,品牌
 銀行街,ngan4 hong4 gaai1,品牌
 銀行金庫,ngan4 hong4 gam1 fu3,品牌
 銀資國際,ngan4 zi1 gwok3 zai3,品牌
@@ -26522,6 +26555,7 @@ char,jyutping,category
 飛奧力,fei1 ou3 lik6,品牌
 飛狼,fei1 long4,品牌
 飛碟唱片,fei1 dip2 coeng3 pin2,品牌
+養和堂,joeng5 wo4 tong4,品牌
 餓了麼,ngo6 liu5 mo1,品牌
 首創置業,sau2 cong3 zi3 jip6,品牌
 首惠產業金融,sau2 wai6 caan2 jip6 gam1 jung4,品牌
@@ -26750,6 +26784,7 @@ char,jyutping,category
 三塘,saam1 tong4,地名
 三塘鎮,saam1 tong4 zan3,地名
 三家村,saam1 gaa1 cyun1,地名
+三寶顏,saam1 bou2 ngaan4,地名
 三山台,saam1 saan1 toi4,地名
 三山國王廟,saam1 saan1 gwok3 wong4 miu2,地名
 三山島,saam1 saan1 dou2,地名
@@ -26807,6 +26842,7 @@ char,jyutping,category
 三聖邨,saam1 sing3 cyun1,地名
 三藩市,saam1 faan4 si5,地名
 三藩市半島,saam1 faan4 si5 bun3 dou2,地名
+三藩市華埠,saam1 faan4 si5 waa4 fau6,地名
 三街,saam1 gaai1,地名
 三街鎮,saam1 gaai1 zan3,地名
 三角崙山,saam1 gok3 leon4 saan1,地名
@@ -27373,6 +27409,7 @@ char,jyutping,category
 仙塘鎮,sin1 tong4 zan3,地名
 仙庵,sin1 am1,地名
 仙庵鎮,sin1 am1 zan3,地名
+仙本那,sin1 bun2 naa5,地名
 仙村,sin1 cyun1,地名
 仙村鎮,sin1 cyun1 zan3,地名
 仙桃園,sin1 tou4 jyun4,地名
@@ -27997,6 +28034,7 @@ char,jyutping,category
 列城,lit6 sing4,地名
 列域夫,lit6 wik6 fu1,地名
 列度洛埠,lit6 dou6 lok6 fau6,地名
+列必珠,lit6 bit1 zyu1,地名
 列支敦士登,lit6 zi1 deon1 si6 dang1,地名
 列斯,lit6 si1,地名
 列日,lit6 jat6,地名
@@ -28013,6 +28051,7 @@ char,jyutping,category
 別爾哥羅德,bit6 ji5 go1 lo4 dak1,地名
 別爾江斯克,bit6 ji5 gong1 si1 hak1,地名
 別爾茨克,bit6 ji5 ci4 hak1,地名
+利伯維爾,lei6 baak3 wai4 ji5,地名
 利佛諾,lei6 fat6 nok6,地名
 利勒哈默,lei6 lak6 haa1 mak6,地名
 利卡西,lei6 kaa1 sai1,地名
@@ -28125,6 +28164,7 @@ char,jyutping,category
 加沙走廊,gaa1 saa1 zau2 long4,地名
 加泰羅尼亞,gaa1 taai3 lo4 nei4 aa3,地名
 加泰隆尼亞,gaa1 taai3 lung4 nei4 aa3,地名
+加洛坎,gaa1 lok3 ham2,地名
 加洛威,gaa1 lok6 wai1,地名
 加濟安泰普,gaa1 zai3 on1 taai3 pou2,地名
 加濟阿巴德,gaa1 zai3 aa3 baa1 dak1,地名
@@ -28137,6 +28177,7 @@ char,jyutping,category
 加茂,gaa1 mau6,地名
 加茂市,gaa1 mau6 si5,地名
 加茲尼,gaa1 zi1 nei4,地名
+加茲尼省,gaa1 zi1 nei4 saang2,地名
 加茲溫,gaa1 zi1 wan1,地名
 加蒂諾,gaa1 dai3 nok6,地名
 加蓬,gaa1 fung4,地名
@@ -28157,6 +28198,8 @@ char,jyutping,category
 加魯阿,gaa1 lou5 aa3,地名
 努克,nou5 hak1,地名
 努庫斯,nou5 fu3 si1,地名
+努庫阿洛法,nou5 fu3 aa3 lok3 faat3,地名
+努庫阿洛法,nou5 fu3 aa3 lok6 faat3,地名
 努沙杜瓦,nou5 saa1 dou6 ngaa5,地名
 努瓦克肖特,nou5 ngaa5 hak1 ciu3 dak6,地名
 努美阿,nou5 mei5 aa3,地名
@@ -28184,6 +28227,7 @@ char,jyutping,category
 勵宮酒店,lai6 gung1 zau2 dim3,地名
 勵德邨,lai6 dak1 cyun1,地名
 勵精中心,lai6 zing1 zung1 sam1,地名
+勿加泗,mat6 gaa1 si3,地名
 包公廟,baau1 gung1 miu2,地名
 包河區,baau1 ho4 keoi1,地名
 包頭市,baau1 tau4 si5,地名
@@ -28222,6 +28266,7 @@ char,jyutping,category
 北安,bak1 on1,地名
 北寧,bak1 ning4,地名
 北小島,bak1 siu2 dou2,地名
+北屯,bak1 tyun4,地名
 北山鎮,bak1 saan1 zan3,地名
 北崙,bak1 leon4,地名
 北嶼,bak1 zeoi6,地名
@@ -28320,6 +28365,7 @@ char,jyutping,category
 十三涌,sap6 saam1 cung1,地名
 十二排,sap6 ji6 paai4,地名
 十二號山,sap6 ji6 hou6 saan1,地名
+十五碑,sap6 ng5 bei1,地名
 十八羅漢山,sap6 baat3 lo4 hon3 saan1,地名
 十八鄉,sap6 baat3 hoeng1,地名
 十四鄉,sap6 sei3 hoeng1,地名
@@ -28372,6 +28418,7 @@ char,jyutping,category
 南丹縣,naam4 daan1 jyun6,地名
 南九州,naam4 gau2 zau1,地名
 南九州市,naam4 gau2 zau1 si5,地名
+南亞區域合作聯盟,naam4 aa3 keoi1 wik6 hap6 zok3 lyun4 mang4,地名
 南京,naam4 ging1,地名
 南京市,naam4 ging1 si5,地名
 南充,naam4 cung1,地名
@@ -29227,6 +29274,7 @@ char,jyutping,category
 喬建,kiu4 gin3,地名
 喬建鎮,kiu4 gin3 zan3,地名
 喬恩普爾,kiu4 jan1 pou2 ji5,地名
+喬戈里峰,kiu4 gwo1 lei5 fung1,地名
 喬斯,kiu4 si1,地名
 喬治,kiu4 zi6,地名
 喬治亞海峽,kiu4 zi6 aa3 hoi2 haap6,地名
@@ -29722,6 +29770,7 @@ char,jyutping,category
 增城廣場,zang1 sing4 gwong2 coeng4,地名
 增江,zang1 gong1,地名
 增江街道,zang1 gong1 gaai1 dou6,地名
+墨巴本,mak6 baa1 bun2,地名
 墨爾本,mak6 ji5 bun2,地名
 墨西加利,mak6 sai1 gaa1 lei6,地名
 墨西卡利,mak6 sai1 kaa1 lei6,地名
@@ -30431,7 +30480,9 @@ char,jyutping,category
 姥山島,lou5 saan1 dou2,地名
 姫路,can2 lou6,地名
 姬路市,gei1 lou6 si5,地名
+威克島,wai1 hak1 dou2,地名
 威塔海峽,wai1 taap3 hoi2 haap6,地名
+威士拿,wai1 si6 naa4,地名
 威奇托,wai1 kei4 tok3,地名
 威奇托福爾斯,wai1 kei4 tok3 fuk1 ji5 si1,地名
 威尼斯,wai1 nei4 si1,地名
@@ -30594,6 +30645,7 @@ char,jyutping,category
 安藝高田市,on1 ngai6 gou1 tin4 si5,地名
 安迪梅什克,on1 dik6 mui4 sap6 hak1,地名
 安道爾,on1 dou6 ji5,地名
+安道爾城,on1 dou6 ji5 sing4,地名
 安達商場,on1 daat6 soeng1 coeng4,地名
 安達市,on1 daat6 si5,地名
 安達邨,on1 daat6 cyun1,地名
@@ -30777,6 +30829,7 @@ char,jyutping,category
 富田林市,fu3 tin4 lam4 si5,地名
 富祿,fu3 luk6,地名
 富祿苗族鄉,fu3 luk6 miu4 zuk6 hoeng1,地名
+富納富提,fu3 naap6 fu3 tai4,地名
 富羅,fu3 lo4,地名
 富羅鎮,fu3 lo4 zan3,地名
 富良野市,fu3 loeng4 je5 si5,地名
@@ -31097,6 +31150,7 @@ char,jyutping,category
 山心,saan1 sam1,地名
 山心鎮,saan1 sam1 zan3,地名
 山打根,saan1 daa2 gan1,地名
+山景城,saan1 ging2 sing4,地名
 山景邨,saan1 ging2 cyun1,地名
 山東,saan1 dung1,地名
 山東半島,saan1 dung1 bun3 dou2,地名
@@ -31482,6 +31536,7 @@ char,jyutping,category
 布魯塞爾,bou3 lou5 coi3 ji5,地名
 布魯斯半島,bou3 lou5 si1 bun3 dou2,地名
 布魯日,bou3 lou5 jat6,地名
+希伯崙,hei1 baak3 leon4,地名
 希奧利艾,hei1 ou3 lei6 ngaai6,地名
 希慎廣場,hei1 san6 gwong2 coeng4,地名
 希慎道壹號,hei1 san6 dou6 jat1 hou6,地名
@@ -31527,6 +31582,7 @@ char,jyutping,category
 帕薩迪納,paak3 saat3 dik6 naap6,地名
 帕蘇斯,paak3 sou1 si1,地名
 帕裏海峽,paak3 leoi5 hoi2 hap6,地名
+帕賽,paak3 coi3,地名
 帕里亞半島,paak3 lei5 aa3 bun3 dou2,地名
 帕阿爾,paak3 aa3 ji5,地名
 帖撒羅尼迦,tip3 saat3 lo4 nei4 gaa1,地名
@@ -31861,6 +31917,7 @@ char,jyutping,category
 張家,zoeng1 gaa1,地名
 張家口,zoeng1 gaa1 hau2,地名
 張家口市,zoeng1 gaa1 hau2 si5,地名
+張家川,zoeng1 gaa1 cyun1,地名
 張家界,zoeng1 gaa1 gaai3,地名
 張家界市,zoeng1 gaa1 gaai3 si5,地名
 張家鎮,zoeng1 gaa1 zan3,地名
@@ -32783,6 +32840,7 @@ char,jyutping,category
 昆士蘭州,kwan1 si6 laan4 zau1,地名
 昆明,kwan1 ming4,地名
 昆都侖區,kwan1 dou1 leon4 keoi1,地名
+昆都士,kwan1 dou1 si6,地名
 昇御門,sing1 jyu6 mun4,地名
 昇悅居,sing1 jyut6 geoi1,地名
 昌原,coeng1 jyun4,地名
@@ -32897,6 +32955,7 @@ char,jyutping,category
 普爾尼亞,pou2 ji5 nei4 aa3,地名
 普益,pou2 jik1,地名
 普益鄉,pou2 jik1 hoeng1,地名
+普羅夫迪夫,pou2 lo4 fu1 dik6 fu1,地名
 普羅旺斯地區艾克斯,pou2 lo4 wong6 si1 dei6 keoi1 ngaai6 hak1 si1,地名
 普羅沃,pou2 lo4 juk1,地名
 普者黑湖,pou2 ze2 hak1 wu4,地名
@@ -33778,6 +33837,7 @@ char,jyutping,category
 楓灣鎮,fung1 waan1 zan3,地名
 楚科奇半島,co2 fo1 kei4 bun3 dou2,地名
 楚科奇海,co2 fo1 kei4 hoi2,地名
+楚雄彞族自治州,co2 hung4 ji4 zuk6 zi6 zi6 zau1,地名
 楞塘村,ling4 tong4 cyun1,地名
 楠普拉,naam4 pou2 laai1,地名
 業旺邨,jip6 wong6 cyun1,地名
@@ -34577,6 +34637,7 @@ char,jyutping,category
 波帕揚,bo1 paak3 joeng4,地名
 波弗特海,bo1 fat1 dak6 hoi2,地名
 波德戈里察,bo1 dak1 gwo1 lei5 caat3,地名
+波德申,bo1 dak1 san1,地名
 波恩,bo1 jan1,地名
 波托西,bo1 tok3 sai1,地名
 波拉特勒,bo1 laai1 dak6 lak6,地名
@@ -34880,6 +34941,7 @@ char,jyutping,category
 涪陵區,fau4 ling4 keoi1,地名
 涵江,haam4 gong1,地名
 涵江區,haam4 gong1 keoi1,地名
+涼山彞族自治州,loeng4 saan1 ji4 zuk6 zi6 zi6 zau1,地名
 涼州區,loeng4 zau1 keoi1,地名
 涼帽山,loeng4 mou2 saan1,地名
 涼風橋,loeng4 fung1 kiu4,地名
@@ -35149,6 +35211,7 @@ char,jyutping,category
 滾貝,gwan2 bui3,地名
 滾貝侗族鄉,gwan2 bui3 dung6 zuk6 hoeng1,地名
 滿地可,mun5 dei6 ho2,地名
+滿地寶,mun5 dei6 bou2,地名
 滿城區,mun5 sing4 keoi1,地名
 滿樂大廈,mun5 lok6 daai6 haa6,地名
 滿洲,mun5 zau1,地名
@@ -35180,6 +35243,7 @@ char,jyutping,category
 漢濱區,hon3 ban1 keoi1,地名
 漢科半島,hon3 fo1 bun3 dou2,地名
 漢美頓,hon3 mei5 deon6,地名
+漢花園,hon3 faa1 jyun2,地名
 漢諾威,hon3 nok6 wai1,地名
 漢豐湖,hon3 fung1 wu4,地名
 漢豪,hon3 hou4,地名
@@ -35659,6 +35723,7 @@ char,jyutping,category
 獨峒鎮,duk6 tung4 zan3,地名
 獨立城,duk6 laap6 sing4,地名
 獨立山,duk6 laap6 saan1,地名
+獨魯萬,duk6 lou5 maan6,地名
 獵德,lip6 dak1,地名
 獵德街道,lip6 dak1 gaai1 dou6,地名
 玄武區,jyun4 mou5 keoi1,地名
@@ -35749,6 +35814,7 @@ char,jyutping,category
 班基,baan1 gei1,地名
 班斯貝里亞,baan1 si1 bui3 lei5 aa3,地名
 班迭棉芷省,baan1 dit6 min4 zi2 saang2,地名
+班達亞齊,baan1 daat6 aa3 cai4,地名
 班達海,baan1 daat6 hoi2,地名
 現時點,jin6 si4 dim2,地名
 琅琊區,long4 ngaa4 keoi1,地名
@@ -36520,7 +36586,7 @@ char,jyutping,category
 禾夫斯堡,wo4 fu1 si1 bou2,地名
 禾洞,wo4 dung6,地名
 禾洞鎮,wo4 dung6 zan3,地名
-禾輋邨,wo4 ce1 cyun1,地名
+禾輋邨,wo4 ce4 cyun1,地名
 禾雲,wo4 wan4,地名
 禾雲鎮,wo4 wan4 zan3,地名
 秀全,sau3 cyun4,地名
@@ -36936,6 +37002,7 @@ char,jyutping,category
 維勒爾半島,wai4 lak6 ji5 bun3 dou2,地名
 維勒班,wai4 lak6 baan1,地名
 維吉尼亞半島,wai4 gat1 nei4 aa3 bun3 dou2,地名
+維堡,wai4 bou2,地名
 維塞利亞,wai4 coi3 lei6 aa3,地名
 維多利亞,wai4 do1 lei6 aa3,地名
 維多利亞公園,wai4 do1 lei6 aa3 gung1 jyun2,地名
@@ -36995,6 +37062,7 @@ char,jyutping,category
 羅伯遜海峽,lo4 baak3 seon3 hoi2 haap6,地名
 羅先,lo4 sin1,地名
 羅先市,lo4 sin1 si5,地名
+羅凡尼米,lo4 faan4 nei4 mai5,地名
 羅利,lo4 lei6,地名
 羅坑,lo4 haang1,地名
 羅坑鎮,lo4 haang1 zan3,地名
@@ -37176,6 +37244,7 @@ char,jyutping,category
 者苗鄉,ze2 miu4 hoeng1,地名
 耒陽,leoi6 joeng4,地名
 耒陽市,leoi6 joeng4 si5,地名
+耶利哥,je4 lei6 go1,地名
 耶加達,je4 gaa1 daat6,地名
 耶卡謝蓮堡,je4 kaa1 ze6 lin4 bou2,地名
 耶拿,je4 naa4,地名
@@ -37834,6 +37903,7 @@ char,jyutping,category
 萬隆,maan6 lung4,地名
 萬頃沙,maan6 king2 saa1,地名
 萬頃沙鎮,maan6 king2 saa1 zan3,地名
+萬鴉老,maan6 aa1 lou5,地名
 落馬洲,lok6 maa5 zau1,地名
 葉卡捷琳堡,jip6 kaa1 zit6 lam4 bou2,地名
 葉塘,jip6 tong4,地名
@@ -38107,6 +38177,7 @@ char,jyutping,category
 蘇州,sou1 zau1,地名
 蘇州市,sou1 zau1 si5,地名
 蘇庫爾,sou1 fu3 ji5,地名
+蘇彞士,sou1 ji4 si6,地名
 蘇扎諾,sou1 zaat3 nok6,地名
 蘇拉特,sou1 laai1 dak6,地名
 蘇橋,sou1 kiu4,地名
@@ -38529,6 +38600,7 @@ char,jyutping,category
 豐潤區,fung1 jeon6 keoi1,地名
 豐澤區,fung1 zaak6 keoi1,地名
 豐田市,fung1 tin4 si5,地名
+豐盛港,fung1 sing6 gong2,地名
 豐盛苑,fung1 sing6 jyun2,地名
 豐稔鎮,fung1 jam5 zan3,地名
 豐臺區,fung1 toi4 keoi1,地名
@@ -38726,6 +38798,7 @@ char,jyutping,category
 越南,jyut6 naam4,地名
 越城區,jyut6 sing4 keoi1,地名
 越富廣場,jyut6 fu3 gwong2 coeng4,地名
+越池,jyut6 ci4,地名
 越王井,jyut6 wong4 zeng2,地名
 越秀上品軒,jyut6 sau3 soeng6 ban2 hin1,地名
 越秀公園,jyut6 sau3 gung1 jyun2,地名
@@ -38762,6 +38835,7 @@ char,jyutping,category
 車刻斯克,ce1 hak1 si1 hak1,地名
 車剌潘治,ce1 laa1 pun1 zi6,地名
 車坪寮山,ce1 ping4 liu4 saan1,地名
+車士打,ce1 si6 daa2,地名
 車崗,ce1 gong1,地名
 車崗鎮,ce1 gong1 zan3,地名
 車板,ce1 baan2,地名
@@ -38872,6 +38946,7 @@ char,jyutping,category
 逸峰,jat6 fung1,地名
 逸泉山莊,jat6 cyun4 saan1 zong1,地名
 逸港居,jat6 gong2 geoi1,地名
+逸雅苑,jat6 ngaa5 jyun2,地名
 遂城,seoi6 sing4,地名
 遂城街道,seoi6 sing4 gaai1 dou6,地名
 遂寧,seoi6 ning4,地名
@@ -39506,6 +39581,7 @@ char,jyutping,category
 長樂區,coeng4 lok6 keoi1,地名
 長樂鎮,coeng4 lok6 zan3,地名
 長江,coeng4 gong1,地名
+長江公園,coeng4 gong1 gung1 jyun2,地名
 長江鎮,coeng4 gong1 zan3,地名
 長江集團中心,coeng4 gong1 zaap6 tyun4 zung1 sam1,地名
 長江集團中心二期,coeng4 gong1 zaap6 tyun4 zung1 sam1 ji6 kei4,地名
@@ -39719,6 +39795,7 @@ char,jyutping,category
 阿爾梅勒,aa3 ji5 mui4 lak6,地名
 阿爾梅季耶夫斯克,aa3 ji5 mui4 gwai3 je4 fu1 si1 hak1,地名
 阿爾沃拉達,aa3 ji5 juk1 laai1 daat6,地名
+阿爾泰山脈,aa3 ji5 taai3 saan1 mak6,地名
 阿爾瓦爾,aa3 ji5 ngaa5 ji5,地名
 阿爾瓦雷斯鎮,aa3 ji5 ngaa5 leoi4 si1 zan3,地名
 阿爾米蘭特塔曼達雷,aa3 ji5 mai5 laan4 dak6 taap3 maan6 daat6 leoi4,地名
@@ -39909,12 +39986,14 @@ char,jyutping,category
 雅安,ngaa5 on1,地名
 雅安市,ngaa5 on1 si5,地名
 雅寧苑,ngaa5 ning4 jyun2,地名
+雅庫茨克,ngaa5 fu3 ci4 hak1,地名
 雅廉訪,ngaa5 lim4 fong2,地名
 雅息特,ngaa5 sik1 dak6,地名
 雅景臺,ngaa5 ging2 toi4,地名
 雅濤居,ngaa5 tou4 geoi1,地名
 雅濤閣,ngaa5 tou4 gok3,地名
 雅烏,ngaa5 wu1,地名
+雅爾塔,ngaa5 ji5 taap3,地名
 雅瑤,ngaa5 jiu4,地名
 雅瑤鄉,ngaa5 jiu4 hoeng1,地名
 雅瑤鎮,ngaa5 jiu4 zan3,地名
@@ -39943,6 +40022,7 @@ char,jyutping,category
 雙合鎮,soeng1 hap6 zan3,地名
 雙四門,soeng1 sei3 mun4,地名
 雙城區,soeng1 sing4 keoi1,地名
+雙城子,soeng1 sing4 zi2,地名
 雙塔區,soeng1 taap3 keoi1,地名
 雙子匯,soeng1 zi2 wui6,地名
 雙子塔,soeng1 zi2 taap3,地名
@@ -39963,6 +40043,7 @@ char,jyutping,category
 雙河,soeng1 ho4,地名
 雙流區,soeng1 lau4 keoi1,地名
 雙清區,soeng1 cing1 keoi1,地名
+雙溪大年,soeng1 kai1 daai6 nin4,地名
 雙灤區,soeng1 lyun4 keoi1,地名
 雙窖,soeng1 gaau3,地名
 雙窖鎮,soeng1 gaau3 zan3,地名
@@ -40356,6 +40437,7 @@ char,jyutping,category
 馬六甲市,maa5 luk6 gaap3 si5,地名
 馬六甲海峽,maa5 luk6 gaap3 hoi2 haap6,地名
 馬利蘭州,maa5 lei6 laan4 zau1,地名
+馬加丹,maa5 gaa1 daan1,地名
 馬博拉斯山,maa5 bok3 laai1 si1 saan1,地名
 馬卡埃,maa5 kaa1 oi1,地名
 馬卡帕,maa5 kaa1 paak3,地名
@@ -40485,6 +40567,7 @@ char,jyutping,category
 馬路鎮,maa5 lou6 zan3,地名
 馬踏,maa5 daap6,地名
 馬踏鎮,maa5 daap6 zan3,地名
+馬辰,maa5 san4,地名
 馬達加斯加,maa5 daat6 gaa1 si1 gaa1,地名
 馬那邦山,maa5 naa5 bong1 saan1,地名
 馬都拉海峽,maa5 dou1 laai1 hoi2 haap6,地名
@@ -40628,6 +40711,7 @@ char,jyutping,category
 高要區,gou1 jiu3 keoi1,地名
 高貴林,gou1 gwai3 lam4,地名
 高超道邨,gou1 ciu1 dou6 cyun1,地名
+高車士打,gou1 ce1 si6 daa2,地名
 高逸華軒,gou1 jat6 waa4 hin1,地名
 高陂鎮,gou1 bei1 zan3,地名
 高陵區,gou1 ling4 keoi1,地名
@@ -41356,7 +41440,6 @@ char,jyutping,category
 中文大學,zung1 man4 daai6 hok6,機構
 中日友好醫院,zung1 jat6 jau5 hou2 ji1 jyun2,機構
 中日德蘭足球俱樂部,zung1 jat6 dak1 laan4 zuk1 kau4 keoi1 lok6 bou6,機構
-中環灣仔繞道,zung1 waan4 waan1 zai2 jiu2 dou6,機構
 中聖書院,zung1 sing3 syu1 jyun2,機構
 中聯辦,zung1 lyun4 baan6,機構
 中臺科技大學,zung1 toi4 fo1 gei6 daai6 hok6,機構
@@ -41450,6 +41533,7 @@ char,jyutping,category
 仁濟醫院第二中學,jan4 zai3 ji1 jyun2 dai6 ji6 zung1 hok6,機構
 仁濟醫院第五中學,jan4 zai3 ji1 jyun2 dai6 ng5 zung1 hok6,機構
 仁美清敘,jan4 mei5 cing1 zeoi6,機構
+以色列工黨,ji5 sik1 lit6 gung1 dong2,機構
 仲愷農業工程學院,zung6 hoi2 nung4 jip6 gung1 cing4 hok6 jyun2,機構
 仿林中學,fong2 lam4 zung1 hok6,機構
 伊利沙伯中學,ji1 lei6 saa1 baak3 zung1 hok6,機構
@@ -41590,6 +41674,7 @@ char,jyutping,category
 內蒙古大學,noi6 mung4 gu2 daai6 hok6,機構
 內韋日斯足球俱樂部,noi6 wai5 jat6 si1 zuk1 kau4 keoi1 lok6 bou6,機構
 全北現代汽車足球會,cyun4 bak1 jin6 doi6 hei3 ce1 zuk1 kau4 wui2,機構
+全國民主聯盟,cyun4 gwok3 man4 zyu2 lyun4 mang4,機構
 全民教育,cyun4 man4 gaau3 juk6,機構
 全民黨,cyun4 man4 dong2,機構
 全球創意城市網絡,cyun4 kau4 cong3 ji3 sing4 si5 mong5 lok6,機構
@@ -42282,7 +42367,6 @@ char,jyutping,category
 屯門民政事務處,tyun4 mun4 man4 zing3 si6 mou6 cyu3,機構
 屯門社區關注組,tyun4 mun4 se5 keoi1 gwaan1 zyu3 zou2,機構
 屯門至赤鱲角連接路,tyun4 mun4 zi3 cek3 laap6 gok3 lin4 zip3 lou6,機構
-屯門西繞道,tyun4 mun4 sai1 jiu2 dou6,機構
 屯門鄉事委員會,tyun4 mun4 hoeng1 si6 wai2 jyun4 wui2,機構
 屯門醫院,tyun4 mun4 ji1 jyun2,機構
 山東博物館,saan1 dung1 bok3 mat6 gun2,機構
@@ -42741,6 +42825,7 @@ char,jyutping,category
 易達旅運,ji6 daat6 leoi5 wan6,機構
 星光熠熠耀保良,sing1 gwong1 jap1 jap1 jiu6 bou2 loeng4,機構
 星海音樂學院,sing1 hoi2 jam1 ngok6 hok6 jyun2,機構
+春武里,ceon1 mou5 lei5,機構
 時代力量,si4 doi6 lik6 loeng6,機構
 晏菲路球場,aan3 fei1 lou6 kau4 coeng4,機構
 晨興書院,san4 hing1 syu1 jyun2,機構
@@ -43383,6 +43468,7 @@ char,jyutping,category
 皇家馬略卡,wong4 gaa1 maa5 loek6 kaa1,機構
 皮亞斯特足球會,pei4 aa3 si1 dak6 zuk1 kau4 wui2,機構
 盛事基金,sing6 si6 gei1 gam1,機構
+盜版黨,dou6 baan2 dong2,機構
 盧加諾足球會,lou4 gaa1 nok6 zuk1 kau4 wui2,機構
 盧塞恩,lou4 coi3 jan1,機構
 盧多戈雷茨足球會,lou4 do1 gwo1 leoi4 ci4 zuk1 kau4 wui2,機構
@@ -44581,7 +44667,9 @@ char,jyutping,category
 龍華科技大學,lung4 waa4 fo1 gei6 daai6 hok6,機構
 龍門關注組,lung4 mun4 gwaan1 zyu3 zou2,機構
 龐蒂亞克銀蛋球場,pong4 dai3 aa3 hak1 ngan4 daan2 kau4 coeng4,機構
+㘭背灣街,aau3 bui3 waan1 gaai1,路名
 一德路,jat1 dak1 lou6,路名
+一鳴路,jat1 ming4 lou6,路名
 丁香圍,ding1 hoeng1 wai4,路名
 七姊妹道,cat1 zi2 mui2 dou6,路名
 七寶街,cat1 bou2 gaai1,路名
@@ -44592,24 +44680,30 @@ char,jyutping,category
 三元里大道,saam1 jyun4 lei5 daai6 dou6,路名
 三北高速,saam1 bak1 gou1 cuk1,路名
 三北高速公路,saam1 bak1 gou1 cuk1 gung1 lou6,路名
+三和路,saam1 wo4 lou6,路名
 三善大橋,saam1 sin6 daai6 kiu4,路名
 三姓路,saam1 sing3 lou6,路名
 三山大道,saam1 saan1 daai6 dou6,路名
 三岸大橋,saam1 ngon6 daai6 kiu4,路名
 三東大道,saam1 dung1 daai6 dou6,路名
+三板街,saam1 baan2 gaai1,路名
+三棟屋路,saam1 dung6 uk1 lou6,路名
 三灣路,saam1 waan1 lou6,路名
 三祝街,saam1 zuk1 gaai1,路名
+三聖街,saam1 sing3 gaai1,路名
 三育路,saam1 juk6 lou6,路名
 三臺石路,saam1 toi4 sek6 lou6,路名
 三華路,saam1 waa4 lou6,路名
 三角街,saam1 gok3 gaai1,路名
 三鄉路,saam1 hoeng1 lou6,路名
+三門仔路,saam1 mun4 zai2 lou6,路名
 三鹽公路,saam1 jim4 gung1 lou6,路名
 上下九步行街,soeng6 haa6 gau2 bou6 hang4 gaai1,路名
 上下渡路,soeng6 haa6 dou6 lou6,路名
 上九甫,soeng6 gau2 pou2,路名
 上九路,soeng6 gau2 lou6,路名
 上亞厘畢道,soeng6 aa3 lei4 bat1 dou6,路名
+上元街,soeng6 jyun4 gaai1,路名
 上南大街,soeng6 naam4 daai6 gaai1,路名
 上南路,soeng6 naam4 lou6,路名
 上合路,soeng6 hap6 lou6,路名
@@ -44621,30 +44715,47 @@ char,jyutping,category
 上橫瀝大橋,soeng6 waang4 lik6 daai6 kiu4,路名
 上步大道,soeng6 bou6 daai6 dou6,路名
 上步路,soeng6 bou6 lou6,路名
+上水東慶路,soeng6 seoi2 dung1 hing3 lou6,路名
 上海街,soeng6 hoi2 gaai1,路名
 上海路,soeng6 hoi2 lou6,路名
+上禾輋路,soeng6 wo4 ce4 lou6,路名
+上窰郊遊徑,soeng6 jiu4 gaau1 jau4 ging3,路名
+上角山路,soeng6 gok3 saan1 lou6,路名
+上角街,soeng6 gok3 gaai1,路名
+上鄉道,soeng6 hoeng1 dou6,路名
+上高灘街,soeng6 gou1 taan1 gaai1,路名
 下中路,haa6 zung1 lou6,路名
 下九甫,haa6 gau2 pou2,路名
 下九路,haa6 gau2 lou6,路名
 下亞厘畢道,haa6 aa3 lei4 bat1 dou6,路名
+下城門道,haa6 sing4 mun4 dou6,路名
 下塘西路,haa6 tong4 sai1 lou6,路名
 下崗元路,haa6 gong1 jyun4 lou6,路名
+下新圍路,haa6 san1 wai4 lou6,路名
 下柏工業大道,haa6 paak3 gung1 jip6 daai6 dou6,路名
 下橫瀝大橋,haa6 waang4 lik1 daai6 kiu4,路名
 下橫瀝大橋,haa6 waang4 lik6 daai6 kiu4,路名
+下洋新村路,haa6 joeng4 san1 cyun1 lou6,路名
+下洋路,haa6 joeng4 lou6,路名
 下渡路,haa6 dou6 lou6,路名
+下灣村東路,haa6 waan1 cyun1 dung1 lou6,路名
+下灣村路,haa6 waan1 cyun1 lou6,路名
 下環四圍,haa6 waan4 sei3 wai4,路名
 下環街,haa6 waan4 gaai1,路名
 下角南路,haa6 gok3 naam4 lou6,路名
 下角路,haa6 gok3 lou6,路名
 下鄉道,haa6 hoeng1 dou6,路名
+下高灘街,haa6 gou1 taan1 gaai1,路名
+世歌路,sai3 go1 lou6,路名
 世紀大道,sai3 gei2 daai6 dou6,路名
 世運道,sai3 wan6 dou6,路名
+丙岡路,bing2 gong1 lou6,路名
 丫髻沙大橋,aa1 gai3 saa1 daai6 kiu4,路名
 中九快速路,zung1 gau2 faai3 cuk1 lou6,路名
 中九龍繞道,zung1 gau2 lung4 jiu2 dou6,路名
 中信大道,zung1 seon3 daai6 dou6,路名
 中北路,zung1 bak1 lou6,路名
+中匯街,zung1 wui6 gaai1,路名
 中區,zung1 keoi1,路名
 中南路,zung1 naam4 lou6,路名
 中山一路,zung1 saan1 jat1 lou6,路名
@@ -44672,9 +44783,13 @@ char,jyutping,category
 中康路,zung1 hong1 lou6,路名
 中心二路,zung1 sam1 ji6 lou6,路名
 中新大道,zung1 san1 daai6 dou6,路名
+中景道,zung1 ging2 dou6,路名
 中江高速,zung1 gong1 gou1 cuk1,路名
 中江高速公路,zung1 gong1 gou1 cuk1 gung1 lou6,路名
+中港道,zung1 gong2 dou6,路名
 中環及灣仔繞道,zung1 waan4 kap6 waan1 zai2 jiu5 dou6,路名
+中環及灣仔繞道隧道,zung1 waan4 kap6 waan1 zai2 jiu2 dou6 seoi6 dou6,路名
+中環灣仔繞道,zung1 waan4 waan1 zai2 jiu2 dou6,路名
 中環路,zung1 waan4 lou6,路名
 中田路,zung1 tin4 lou6,路名
 中直路,zung1 zik6 lou6,路名
@@ -44695,9 +44810,14 @@ char,jyutping,category
 丹平快速路,daan1 ping4 faai3 cuk1 lou6,路名
 丹平路,daan1 ping4 lou6,路名
 丹拿道,daan1 naa4 dou6,路名
+丹桂村路,daan1 gwai3 cyun1 lou6,路名
+丹桂村里,daan1 gwai3 cyun1 lei5,路名
+丹桂路,daan1 gwai3 lou6,路名
 丹梓大道,daan1 zi2 daai6 dou6,路名
 丹水坑路,daan1 seoi2 haang1 lou6,路名
 丹沙路,daan1 saa1 lou6,路名
+丹荔街,daan1 lai6 gaai1,路名
+乙明邨街,jyut6 ming4 cyun1 gaai1,路名
 九佛學政路,gau2 fat6 hok6 zing3 lou6,路名
 九佛快速路,gau2 fat6 faai3 cuk1 lou6,路名
 九佛育才路,gau2 fat6 juk6 coi4 lou6,路名
@@ -44717,6 +44837,7 @@ char,jyutping,category
 九潭路,gau2 taam4 lou6,路名
 九澳村路,gau2 ou3 cyun1 lou6,路名
 九石嶺路,gau2 sek6 leng5 lou6,路名
+九肚山路,gau2 tou5 saan1 lou6,路名
 九萬大山四號隧道,gau2 maan6 daai6 saan1 sei3 hou6 seoi6 dou6,路名
 九龍公園徑,gau2 lung4 gung1 jyun2 ging3,路名
 九龍城迴旋處,gau2 lung4 sing4 wui4 syun4 cyu5,路名
@@ -44724,6 +44845,7 @@ char,jyutping,category
 九龍大道,gau2 lung4 daai6 dou6,路名
 九龍清真寺,gau2 lung4 cing1 zan1 zi2,路名
 九龍清真寺,gau2 lung4 cing1 zan1 zi6,路名
+九龍街,gau2 lung4 gaai1,路名
 九龍道,gau2 lung4 dou6,路名
 九龍酒店,gau2 lung4 zau2 dim3,路名
 乳桂公路,jyu5 gwai3 gung1 lou6,路名
@@ -44734,16 +44856,23 @@ char,jyutping,category
 二廣高速公路,ji6 gwong2 gou1 cuk1 gung1 lou6,路名
 二廣高速連山聯絡線,ji6 gwong2 gou1 cuk1 lin4 saan1 lyun4 lok3 sin3,路名
 二沙大橋,ji6 saa1 daai6 kiu4,路名
+二陂圳路,ji6 bei1 zan3 lou6,路名
 二龍閘路,ji6 lung4 zaap6 lou6,路名
 五丫口大橋,ng5 aa1 hau2 daai6 kiu4,路名
 五和大道,ng5 wo4 daai6 dou6,路名
+五和路,ng5 wo4 lou6,路名
 五四大街,ng5 sei3 daai6 gaai1,路名
 五山路,ng5 saan1 lou6,路名
+五柳路,ng5 lau5 lou6,路名
+五洲南路,ng5 zau1 naam4 lou6,路名
+五洲路,ng5 zau1 lou6,路名
 五芳街,ng5 fong1 gaai1,路名
 五象大道,ng5 zoeng6 daai6 dou6,路名
 井灣路,zeng2 waan1 lou6,路名
 井灣隧道,zeng2 waan1 seoi6 dou6,路名
+井財街,zeng2 coi4 gaai1,路名
 些利街,se1 lei6 gaai1,路名
+亞公灣路,aa3 gung1 waan1 lou6,路名
 亞公角山路,aa3 gung1 gok3 saan1 lou6,路名
 亞公角街,aa3 gung1 gok3 gaai1,路名
 亞卑寮奴你士街,aa3 bei1 liu4 nou4 nei5 si6 gaai1,路名
@@ -44761,10 +44890,16 @@ char,jyutping,category
 亞馬喇圓形地,aa3 maa5 laa3 jyun4 jing4 dei6,路名
 亞馬喇土腰,aa3 maa5 laa3 tou2 jiu1,路名
 交加街,gaau1 gaa1 gaai1,路名
+交加里,gaau1 gaa1 lei5,路名
+亦園路,jik6 jyun4 lou6,路名
 亨美莊路,hang1 mei5 zong1 lou6,路名
+亨美街,hang1 mei5 gaai1,路名
 亨美路,hang1 mei5 lou6,路名
 享和街,hoeng2 wo4 gaai1,路名
+享成街,hoeng2 sing4 gaai1,路名
+京士柏山道,ging1 si6 paak3 saan1 dou6,路名
 京士柏道,ging1 si6 paak3 dou6,路名
+京士頓街,ging1 si6 deon6 gaai1,路名
 京港澳高速,ging1 gong2 ou3 gou1 cuk1,路名
 京港澳高速公路,ging1 gong2 ou3 gou1 cuk1 gung1 lou6,路名
 京溪路,ging1 kai1 lou6,路名
@@ -44772,12 +44907,15 @@ char,jyutping,category
 京珠北高速公路,ging1 zyu1 bak1 gou1 cuk1 gung1 lou6,路名
 京珠高速,ging1 zyu1 gou1 cuk1,路名
 京珠高速公路,ging1 zyu1 gou1 cuk1 gung1 lou6,路名
+京華道,ging1 waa4 dou6,路名
 京街,ging1 gaai1,路名
 亭洪路,ting4 hung4 lou6,路名
 亭石路,ting4 sek6 lou6,路名
 亭角大橋,ting4 gok3 daai6 kiu4,路名
 人和路,jan4 wo2 lou6,路名
 人和路,jan4 wo4 lou6,路名
+人和里,jan4 wo2 lei5,路名
+人和里,jan4 wo4 lei5,路名
 人民中路,jan4 man4 zung1 lou6,路名
 人民公園路,jan4 man4 gung1 jyun2 lou6,路名
 人民北路,jan4 man4 bak1 lou6,路名
@@ -44789,15 +44927,26 @@ char,jyutping,category
 人民路,jan4 man4 lou6,路名
 人民路高架橋,jan4 man4 lou6 gou1 gaa3 kiu4,路名
 人民路高架路,jan4 man4 lou6 gou1 gaa3 lou6,路名
+仁勇街,jan4 jung5 gaai1,路名
 仁壽路,jan4 sau6 lou6,路名
 仁字巷,jan4 zi6 hong6,路名
 仁字裏,jan4 zi6 leoi5,路名
+仁宇圍,jan4 jyu5 wai4,路名
 仁心路,jan4 sam1 lou6,路名
+仁愛堂街,jan4 oi3 tong4 gaai1,路名
+仁愛街,jan4 oi3 gaai1,路名
+仁政街,jan4 zing3 gaai1,路名
 仁新高速,jan4 san1 gou1 cuk1,路名
 仁新高速公路,jan4 san1 gou1 cuk1 gung1 lou6,路名
+仁樂坊,jan4 lok6 fong1,路名
 仁深高速,jan4 sam1 gou1 cuk1,路名
 仁深高速公路,jan4 sam1 gou1 cuk1 gung1 lou6,路名
+仁濟街,jan4 zai3 gaai1,路名
 仁濟路,jan4 zai3 lou6,路名
+仁義路,jan4 ji6 lou6,路名
+仁興街,jan4 hing1 gaai1,路名
+仁芳街,jan4 fong1 gaai1,路名
+仁風街,jan4 fung1 gaai1,路名
 仙台路,sin1 toi4 lou6,路名
 仙湖路,sin1 wu4 lou6,路名
 仙鄰巷,sin1 leon4 hong2,路名
@@ -44807,11 +44956,14 @@ char,jyutping,category
 伊利近街,ji1 lei6 gan6 gaai1,路名
 伊榮街,ji1 wing4 gaai1,路名
 伯多祿局長街,baak3 do1 luk6 guk6 zoeng2 gaai1,路名
+伯爵街,baak3 zoek3 gaai1,路名
 伶仃洋大橋,ling4 ding1 joeng4 daai6 kiu4,路名
 伶仃洋通道,ling4 ding1 joeng4 tung1 dou6,路名
 佐敦谷北道,zo2 deon1 guk1 bak1 dou6,路名
 佐敦谷南道,zo2 deon1 guk1 naam4 dou6,路名
 佐敦道,zo2 deon1 dou6,路名
+佐敦里,zo2 deon1 lei5,路名
+何文田山道,ho4 man4 tin4 saan1 dou6,路名
 何文田街,ho4 man4 tin4 gaai1,路名
 何東道,ho4 dung1 dou6,路名
 何賢紳士大馬路,ho4 jin4 san1 si2 daai6 maa5 lou6,路名
@@ -44828,55 +44980,102 @@ char,jyutping,category
 佛江高速公路,fat6 gong1 gou1 cuk1 gung1 lou6,路名
 佛開高速,fat6 hoi1 gou1 cuk1,路名
 佛開高速公路,fat6 hoi1 gou1 cuk1 gung1 lou6,路名
+作壆坑路,zok3 bok3 haang1 lou6,路名
 佳廉道,gaai1 lim4 dou6,路名
+佳景路,gaai1 ging2 lou6,路名
 佳美道,gaai1 mei5 dou6,路名
 來賓西環高速,loi4 ban1 sai1 waan4 gou1 cuk1,路名
 來賓西環高速公路,loi4 ban1 sai1 waan4 gou1 cuk1 gung1 lou6,路名
 侯王道,hau4 wong4 dou6,路名
+便母橋,bin6 mou5 kiu4,路名
 俄嶺路,ngo4 ling5 lou6,路名
+俊賢坊,zeon3 jin4 fong1,路名
+保健路,bou2 gin6 lou6,路名
 保利路,bou2 lei6 lou6,路名
 保南路,bou2 naam4 lou6,路名
 保安前街,bou2 on1 cin4 gaai1,路名
 保安道,bou2 on1 dou6,路名
+保平路,bou2 ping4 lou6,路名
+保德街,bou2 dak1 gaai1,路名
 保榮路,bou2 wing4 lou6,路名
+保泰街,bou2 taai3 gaai1,路名
 保盈大道,bou2 jing4 daai6 dou6,路名
 信安街,seon3 on1 gaai1,路名
+信德街,seon3 dak1 gaai1,路名
 信息大道,seon3 sik1 daai6 dou6,路名
+信用街,seon3 jung6 gaai1,路名
+信義街,seon3 ji6 gaai1,路名
 信義路,seon3 ji6 lou6,路名
+信芳街,seon3 fong1 gaai1,路名
 信華路,seon3 waa4 lou6,路名
 信裕路,seon3 jyu6 lou6,路名
+修打蘭街,sau1 daa2 laan4 gaai1,路名
 俾利喇街,bei2 lei6 laa3 gaai1,路名
 倉邊路,cong1 bin1 lou6,路名
 倫安路,leon4 on1 lou6,路名
 倫斯泰特大馬路,leon4 si1 taai3 dak6 daai6 maa5 lou6,路名
+偉倫街,wai5 leon4 gaai1,路名
 偉光路,wai5 gwong1 lou6,路名
+偉明街,wai5 ming4 gaai1,路名
+偉景街,wai5 ging2 gaai1,路名
+偉晴街,wai5 cing4 gaai1,路名
+偉智街,wai5 zi3 gaai1,路名
+偉智里,wai5 zi3 lei5,路名
 偉業街,wai5 jip6 gaai1,路名
 偉樂街,wai5 lok6 gaai1,路名
+偉發道,wai5 faat3 dou6,路名
+健全街,gin6 cyun4 gaai1,路名
+健康中街,gin6 hong1 zung1 gaai1,路名
+健康東街,gin6 hong1 dung1 gaai1,路名
+健康街,gin6 hong1 gaai1,路名
+健康西街,gin6 hong1 sai1 gaai1,路名
+健東路,gin6 dung1 lou6,路名
+傅屋路,fu6 uk1 lou6,路名
 僑光西路,kiu4 gwong1 sai1 lou6,路名
 僑光路,kiu4 gwong1 lou6,路名
 僑冠路,kiu4 gun3 lou6,路名
 僑城東路,kiu4 sing4 dung1 lou6,路名
 僑新路,kiu4 san1 lou6,路名
 僑港路,kiu4 gong2 lou6,路名
+僑福道,kiu4 fuk1 dou6,路名
 僑興路,kiu4 hing1 lou6,路名
+僑蔭街,kiu4 jam3 gaai1,路名
 僑香四路,kiu4 hoeng1 sei3 lou6,路名
 僑香路,kiu4 hoeng1 lou6,路名
 儒林臺,jyu4 lam4 toi4,路名
+優景里,jau1 ging2 lei5,路名
 元下田路,jyun4 haa6 tin4 lou6,路名
+元大路,jyun4 daai6 lou6,路名
 元崗橫路,jyun4 gong1 waang4 lou6,路名
 元崗路,jyun4 gong1 lou6,路名
 元州街,jyun4 zau1 gaai1,路名
+元政路,jyun4 zing3 lou6,路名
 元朗北繞道,jyun4 long5 bak1 jiu2 dou6,路名
 元朗大馬路,jyun4 long5 daai6 maa5 lou6,路名
 元朗安寧路,jyun4 long5 on1 ning4 lou6,路名
+元朗安樂路,jyun4 long5 on1 lok6 lou6,路名
+元朗安興街,jyun4 long5 on1 hing1 gaai1,路名
+元朗康樂路,jyun4 long5 hong1 lok6 lou6,路名
+元朗新街,jyun4 long5 san1 gaai1,路名
+元朗東堤街,jyun4 long5 dung1 tai4 gaai1,路名
+元朗東成里路,jyun4 long5 dung1 sing4 lei5 lou6,路名
+元朗泰祥街,jyun4 long5 taai3 coeng4 gaai1,路名
+元朗泰衡街,jyun4 long5 taai3 hang4 gaai1,路名
 元朗炮仗坊,jyun4 long5 paau3 zoeng2 fong1,路名
+元朗舊墟路,jyun4 long5 gau6 heoi1 lou6,路名
 元朗體育路,jyun4 long5 tai2 juk6 lou6,路名
 元洲仔里,jyun4 zau1 zai2 lei5,路名
 元美路,jyun4 mei5 lou6,路名
+元荃古道,jyun4 cyun4 gu2 dou6,路名
+元荃古道郊遊徑,jyun4 cyun4 gu2 dou6 gaau1 jau4 ging3,路名
 元龍街,jyun4 lung4 gaai1,路名
 兆和街,siu6 wo4 gaai1,路名
+兆康路,siu6 hong1 lou6,路名
+兆業街,siu6 jip6 gaai1,路名
 兆洋路,siu6 joeng4 lou6,路名
+兆興里,siu6 hing1 lei5,路名
 兆豐路,siu6 fung1 lou6,路名
+兆麟街,siu6 leon4 gaai1,路名
 先烈中路,sin1 lit6 zung1 lou6,路名
 先烈南路,sin1 lit6 naam4 lou6,路名
 先烈東路,sin1 lit6 dung1 lou6,路名
@@ -44892,13 +45091,16 @@ char,jyutping,category
 光明街,gwong1 ming4 gaai1,路名
 光明路,gwong1 ming4 lou6,路名
 光輝圍,gwong1 fai1 wai4,路名
+光輝里,gwong1 fai1 lei5,路名
 克街,hak1 gaai1,路名
 克頓道,hak1 deon6 dou6,路名
 內環路,noi6 waan4 lou6,路名
+全安路,cyun4 on1 lou6,路名
 全興高速,cyun4 hing1 gou1 cuk1,路名
 全興高速公路,cyun4 hing1 gou1 cuk1 gung1 lou6,路名
 全黃高速,cyun4 wong4 gou1 cuk1,路名
 全黃高速公路,cyun4 wong4 gou1 cuk1 gung1 lou6,路名
+八仙嶺自然教育徑,baat3 sin1 leng5 zi6 jin4 gaau3 juk6 ging3,路名
 八卦三路,baat3 gwaa3 saam1 lou6,路名
 八卦五街,baat3 gwaa3 ng5 gaai1,路名
 八旗二馬路,baat3 kei4 ji6 maa5 lou6,路名
@@ -44906,6 +45108,9 @@ char,jyutping,category
 八達街,baat3 daat6 gaai1,路名
 八鄉路,baat3 hoeng1 lou6,路名
 公主道,gung1 zyu2 dou6,路名
+公主道天橋,gung1 zyu2 dou6 tin1 kiu4,路名
+公園北路,gung1 jyun2 bak1 lou6,路名
+公園南路,gung1 jyun2 naam4 lou6,路名
 公園路,gung1 jyun2 lou6,路名
 公局市前地,gung1 guk6 si5 cin4 dei6,路名
 公局市場巷,gung1 guk6 si5 coeng4 hong6,路名
@@ -44913,10 +45118,12 @@ char,jyutping,category
 公局市橫街,gung1 guk6 si5 waang4 gaai1,路名
 公常路,gung1 soeng4 lou6,路名
 公平路,gung1 ping4 lou6,路名
+公庵路,gung1 am1 lou6,路名
 公明北環大道,gung1 ming4 bak1 waan4 daai6 dou6,路名
 公明南環大道,gung1 ming4 naam4 waan4 daai6 dou6,路名
 公明東環大道,gung1 ming4 dung1 waan4 daai6 dou6,路名
 公棧巷,gung1 zaan6 hong6,路名
+公爵街,gung1 zoek3 gaai1,路名
 公益路,gung1 jik1 lou6,路名
 公路片,gung1 lou6 pin2,路名
 六二三路,luk6 ji6 saam1 lou6,路名
@@ -44929,7 +45136,12 @@ char,jyutping,category
 共和大街,gung6 wo4 daai6 gaai1,路名
 共和路,gung6 wo4 lou6,路名
 共樂路,gung6 lok6 lou6,路名
+冠冕臺,gun1 min5 toi4,路名
 冠山路,gun3 saan1 lou6,路名
+冠峰街,gun3 fung1 gaai1,路名
+冠業街,gun3 jip6 gaai1,路名
+冠發街,gun3 faat3 gaai1,路名
+冬青道,dung1 cing1 dou6,路名
 冰廠路,bing1 cong2 lou6,路名
 冼村路,sin2 cyun1 lou6,路名
 凌塘南路,ling4 tong4 naam4 lou6,路名
@@ -44938,6 +45150,7 @@ char,jyutping,category
 凱風路,hoi2 fung1 lou6,路名
 分域碼頭街,fan1 wik6 maa5 tau4 gaai1,路名
 分域街,fan1 wik6 gaai1,路名
+分流郊遊徑,fan1 lau4 gaau1 jau4 ging3,路名
 列堤頓道,lit6 tai4 deon6 dou6,路名
 列拿士地臺,lit6 naa4 si6 dei6 toi4,路名
 利南道,lei6 naam4 dou6,路名
@@ -44945,11 +45158,23 @@ char,jyutping,category
 利園山道,lei6 jyun4 saan1 dou6,路名
 利字裏,lei6 zi6 leoi5,路名
 利安道,lei6 on1 dou6,路名
+利安里,lei6 on1 lei5,路名
+利工街,lei6 gung1 gaai1,路名
+利得街,lei6 dak1 gaai1,路名
+利景街,lei6 ging2 gaai1,路名
 利東邨道,lei6 dung1 cyun1 dou6,路名
 利枝道,lei6 zi1 dou6,路名
+利業街,lei6 jip6 gaai1,路名
+利榮街,lei6 wing4 gaai1,路名
+利樂街,lei6 lok6 gaai1,路名
+利民道,lei6 man4 dou6,路名
 利源東街,lei6 jyun4 dung1 gaai1,路名
 利源西街,lei6 jyun4 sai1 gaai1,路名
 利源路,lei6 jyun4 lou6,路名
+利牧徑,lei6 muk6 ging3,路名
+利群道,lei6 kwan4 dou6,路名
+利興街,lei6 hing1 gaai1,路名
+利衆街,lei6 zung3 gaai1,路名
 前山路,cin4 saan1 lou6,路名
 前河路,cin4 ho4 lou6,路名
 前海地下道路,cin4 hoi2 dei6 haa6 dou6 lou6,路名
@@ -44959,9 +45184,13 @@ char,jyutping,category
 前進路,cin4 zeon3 lou6,路名
 前門大街,cin4 mun4 daai6 gaai1,路名
 前門東路,cin4 mun4 dung1 lou6,路名
+創富道,cong3 fu3 dou6,路名
+創新路,cong3 san1 lou6,路名
 創業一路,cong3 jip6 jat1 lou6,路名
 創業二路,cong3 jip6 ji6 lou6,路名
+創業街,cong3 jip6 gaai1,路名
 創業路,cong3 jip6 lou6,路名
+創科園路,cong3 fo1 jyun4 lou6,路名
 創紀之城一期,cong3 gei2 zi1 sing4 jat1 kei4,路名
 創紀之城二期,cong3 gei2 zi1 sing4 ji6 kei4,路名
 劍咀路,gim3 zeoi2 lou6,路名
@@ -44969,10 +45198,13 @@ char,jyutping,category
 劍英紀念大橋,gim3 jing1 gei2 nim6 daai6 kiu4,路名
 力嘉路,lik6 gaa1 lou6,路名
 功樂道,gung1 lok6 dou6,路名
+加倫臺,gaa1 leon4 toi4,路名
 加列山道,gaa1 lit6 saan1 dou6,路名
 加士居道,gaa1 si6 geoi1 dou6,路名
+加士居道天橋,gaa1 si6 geoi1 dou6 tin1 kiu4,路名
 加多近街,gaa1 do1 gan6 gaai1,路名
 加寧街,gaa1 ning4 gaai1,路名
+加州花園大道,gaa1 zau1 faa1 jyun2 daai6 dou6,路名
 加惠民道,gaa1 wai6 man4 dou6,路名
 加拿分道,gaa1 naa4 fan1 dou6,路名
 加林山隧道,gaa1 lam4 saan1 seoi6 dou6,路名
@@ -44984,13 +45216,17 @@ char,jyutping,category
 勝利橋,sing3 lei6 kiu4,路名
 勝利路,sing3 lei6 lou6,路名
 勝利道,sing3 lei6 dou6,路名
+勝耀街,sing3 jiu6 gaai1,路名
 勞動路,lou4 dung6 lou6,路名
 勤學路,kan4 hok6 lou6,路名
 勤學里,kan4 hok6 lei5,路名
+勵德街,lai6 dak1 gaai1,路名
 勵德邨道,lai6 dak1 cyun1 dou6,路名
+勵業街,lai6 jip6 gaai1,路名
 勿地臣街,mat6 dei6 san4 gaai1,路名
 包茂高速,baau1 mau6 gou1 cuk1,路名
 包茂高速公路,baau1 mau6 gou1 cuk1 gung1 lou6,路名
+包華士道,baau1 waa4 si6 dou6,路名
 北二環高速,bak1 ji6 waan4 gou1 cuk1,路名
 北京站街,bak1 ging1 zaam6 gaai1,路名
 北京路,bak1 ging1 lou6,路名
@@ -45006,7 +45242,9 @@ char,jyutping,category
 北山道,bak1 saan1 dou6,路名
 北崙二橋,bak1 leon4 ji6 kiu4,路名
 北帝街,bak1 dai3 gaai1,路名
+北拱街,bak1 gung2 gaai1,路名
 北斗大橋,bak1 dau2 daai6 kiu4,路名
+北景街,bak1 ging2 gaai1,路名
 北江一路,bak1 gong1 jat1 lou6,路名
 北江大橋,bak1 gong1 daai6 kiu4,路名
 北江大道,bak1 gong1 daai6 dou6,路名
@@ -45014,27 +45252,37 @@ char,jyutping,category
 北海大道,bak1 hoi2 daai6 dou6,路名
 北海街,bak1 hoi2 gaai1,路名
 北海路,bak1 hoi2 lou6,路名
+北港㘭路,bak1 gong2 aau1 lou6,路名
+北港路,bak1 gong2 lou6,路名
 北湖北路,bak1 wu4 bak1 lou6,路名
 北湖南路,bak1 wu4 naam4 lou6,路名
+北潭涌自然教育徑,bak1 taam4 cung1 zi6 jin4 gaau3 juk6 ging3,路名
+北潭涌至太墩,bak1 taam4 cung1 zi3 taai3 deon1,路名
+北潭路,bak1 taam4 lou6,路名
+北潭郊遊徑,bak1 taam4 gaau1 jau4 ging3,路名
 北環大道,bak1 waan4 daai6 dou6,路名
 北環路,bak1 waan4 lou6,路名
 北環高速,bak1 waan4 gou1 cuk1,路名
 北環高速公路,bak1 waan4 gou1 cuk1 gung1 lou6,路名
+北盛街,bak1 sing6 gaai1,路名
 北秀路,bak1 sau3 lou6,路名
 北站路,bak1 zaam6 lou6,路名
 北街,bak1 gaai1,路名
 北角道,bak1 gok3 dou6,路名
+北角邨里,bak1 gok3 cyun1 lei5,路名
 北較場路,bak1 gaau3 coeng2 lou6,路名
 北辰路,bak1 san4 lou6,路名
 北部灣中路,bak1 bou6 waan1 zung1 lou6,路名
 北部灣大道,bak1 bou6 waan1 daai6 dou6,路名
 北部灣路,bak1 bou6 waan1 lou6,路名
+北都公路,bak1 dou1 gung1 lou6,路名
 北鐵一級公路,bak1 tit3 jat1 kap1 gung1 lou6,路名
 匯僑南路,wui6 kiu4 naam4 lou6,路名
 匯僑路,wui6 kiu4 lou6,路名
 匯彩路,wui6 coi2 lou6,路名
 匯星路,wui6 sing1 lou6,路名
 匯景路,wui6 ging2 lou6,路名
+匯景道,wui6 ging2 dou6,路名
 匯民道,wui6 man4 dou6,路名
 匯翔道,wui6 coeng4 dou6,路名
 區華利街,keoi1 waa4 lei6 gaai1,路名
@@ -45051,18 +45299,25 @@ char,jyutping,category
 十八甫,sap6 baat3 pou2,路名
 十八甫北路,sap6 baat3 pou2 bak1 lou6,路名
 十八甫路,sap6 baat3 pou2 lou6,路名
+十八鄉交匯處,sap6 baat3 hoeng1 gaau1 wui6 cyu3,路名
 十八鄉路,sap6 baat3 hoeng1 lou6,路名
 十八間,sap6 baat3 gaan1,路名
 十四涌半路,sap6 sei3 cung1 bun3 lou2,路名
 十字門隧道,sap6 zi6 mun4 seoi6 dou6,路名
 十月初五日巷,sap6 jyut6 co1 ng5 jat6 hong6,路名
 十月初五日街,sap6 jyut6 co1 ng5 jat6 gaai1,路名
+十間,sap6 gaan1,路名
 千科路,cin1 fo1 lou6,路名
+半山徑,bun3 saan1 ging3,路名
+半山街,bun3 saan1 gaai1,路名
 半島路,bun3 dou2 lou6,路名
 卑利士道,bei1 lei6 si6 dou6,路名
 卑利街,bei1 lei6 gaai1,路名
 卑路乍街,bei1 lou6 zaa3 gaai1,路名
+卓運街,coek3 wan6 gaai1,路名
 協和街,hip3 wo4 gaai1,路名
+協和里,hip3 wo4 lei5,路名
+協欣街,hip3 jan1 gaai1,路名
 協調道,hip3 tiu4 dou6,路名
 南丁格爾路,naam4 ding1 gaak3 ji5 lou6,路名
 南中高速,naam4 zung1 gou1 cuk1,路名
@@ -45078,7 +45333,9 @@ char,jyutping,category
 南友高速,naam4 jau5 gou1 cuk1,路名
 南友高速公路,naam4 jau5 gou1 cuk1 gung1 lou6,路名
 南國路,naam4 gwok3 lou6,路名
+南圍路,naam4 wai4 lou6,路名
 南園路,naam4 jyun4 lou6,路名
+南坑村路,naam4 haang1 cyun1 lou6,路名
 南坦路,naam4 taan2 lou6,路名
 南坪快速路,naam4 ping4 faai3 cuk1 lou6,路名
 南城路,naam4 sing4 lou6,路名
@@ -45087,9 +45344,11 @@ char,jyutping,category
 南塘山隧道,naam4 tong4 saan1 seoi6 dou6,路名
 南壇高速,naam4 taan4 gou1 cuk1,路名
 南壇高速公路,naam4 taan4 gou1 cuk1 gung1 lou6,路名
+南大嶼郊遊徑,naam4 daai6 jyu4 gaau1 jau4 ging3,路名
 南大路,naam4 daai6 lou6,路名
 南安北路,naam4 on1 bak1 lou6,路名
 南安街,naam4 on1 gaai1,路名
+南安里,naam4 on1 lei5,路名
 南寧外環高速,naam4 ning4 ngoi6 waan4 gou1 cuk1,路名
 南寧外環高速公路,naam4 ning4 ngoi6 waan4 gou1 cuk1 gung1 lou6,路名
 南寧大橋,naam4 ning4 daai6 kiu4,路名
@@ -45099,12 +45358,17 @@ char,jyutping,category
 南寧繞城高速公路,naam4 ning4 jiu2 sing4 gou1 cuk1 gung1 lou6,路名
 南寧街,naam4 ning4 gaai1,路名
 南山大道,naam4 saan1 daai6 dou6,路名
+南山新村路,naam4 saan1 san1 cyun1 lou6,路名
+南山邨道,naam4 saan1 cyun1 dou6,路名
 南岸路,naam4 ngon6 lou6,路名
 南嶺路,naam4 ling5 lou6,路名
 南府路,naam4 fu2 lou6,路名
+南康街,naam4 hong1 gaai1,路名
 南廣線北嶺山隧道,naam4 gwong2 sin3 bak1 ling5 saan1 seoi6 dou6,路名
 南徐路,naam4 ceoi4 lou6,路名
 南德路,naam4 dak1 lou6,路名
+南慶東路,naam4 hing3 dung1 lou6,路名
+南慶西路,naam4 hing3 sai1 lou6,路名
 南新路,naam4 san1 lou6,路名
 南昌街,naam4 coeng1 gaai1,路名
 南朗山道,naam4 long5 saan1 dou6,路名
@@ -45125,6 +45389,7 @@ char,jyutping,category
 南海大道北,naam4 hoi2 daai6 dou6 bak1,路名
 南海大道南,naam4 hoi2 daai6 dou6 naam4,路名
 南海街,naam4 hoi2 gaai1,路名
+南涌郊遊徑,naam4 cung1 gaau1 jau4 ging3,路名
 南港路,naam4 gong2 lou6,路名
 南湖路,naam4 wu4 lou6,路名
 南湛高速,naam4 zaam3 gou1 cuk1,路名
@@ -45133,8 +45398,12 @@ char,jyutping,category
 南澳同富路,naam4 ou3 tung4 fu3 lou6,路名
 南澳大橋,naam4 ou3 daai6 kiu4,路名
 南澳新東路,naam4 ou3 san1 dung1 lou6,路名
+南灣坊,naam4 waan1 fong1,路名
+南灣坊,naam4 waan4 fong1,路名
 南灣大馬路,naam4 waan1 daai6 maa5 lou6,路名
 南灣大馬路,naam4 waan4 daai6 maa5 lou6,路名
+南灣徑,naam4 waan1 ging3,路名
+南灣徑,naam4 waan4 ging3,路名
 南灣街,naam4 waan1 gaai1,路名
 南灣街,naam4 waan4 gaai1,路名
 南灣道,naam4 waan1 dou6,路名
@@ -45144,7 +45413,9 @@ char,jyutping,category
 南珠大道,naam4 zyu1 daai6 dou6,路名
 南珠路,naam4 zyu1 lou6,路名
 南環路,naam4 waan4 lou6,路名
+南生圍路,naam4 sang1 wai4 lou6,路名
 南田路,naam4 tin4 lou6,路名
+南盛街,naam4 sing6 gaai1,路名
 南盛路,naam4 sing6 lou6,路名
 南美路,naam4 mei5 lou6,路名
 南聯路,naam4 lyun4 lou6,路名
@@ -45154,6 +45425,7 @@ char,jyutping,category
 南西路,naam4 sai1 lou6,路名
 南角道,naam4 gok3 dou6,路名
 南運路,naam4 wan6 lou6,路名
+南邊圍路,naam4 bin1 wai4 lou6,路名
 南邊路,naam4 bin1 lou6,路名
 南郊路,naam4 gaau1 lou6,路名
 南里,naam4 lei5,路名
@@ -45163,20 +45435,39 @@ char,jyutping,category
 南頭大道,naam4 tau4 daai6 dou6,路名
 南頭大道東,naam4 tau4 daai6 dou6 dung1,路名
 南頭街,naam4 tau4 gaai1,路名
+南風徑,naam4 fung1 ging3,路名
+南風至柏架電纜隧道,naam4 fung1 zi3 paak3 gaa3 din6 laam6 seoi6 dou6,路名
 南風道,naam4 fung1 dou6,路名
 南風隧道,naam4 fung1 seoi6 dou6,路名
+博學里,bok3 hok6 lei5,路名
 博愛中路,bok3 oi3 zung1 lou6,路名
+博愛交匯處,bok3 oi3 gaau1 wui6 cyu3,路名
 博愛路,bok3 oi3 lou6,路名
+博文街,bok3 man4 gaai1,路名
+博泉徑,bok3 cyun4 ging3,路名
 博泉街,bok3 cyun4 gaai1,路名
 博深高速,bok3 sam1 gou1 cuk1,路名
 博深高速公路,bok3 sam1 gou1 cuk1 gung1 lou6,路名
+博物館道,bok3 mat6 gun2 dou6,路名
+博研路,bok3 jin4 lou6,路名
+博覽道,bok3 laam5 dou6,路名
+博覽道中,bok3 laam5 dou6 zung1,路名
+博覽道東,bok3 laam5 dou6 dung1,路名
+印洲塘郊遊徑,jan3 zau1 tong4 gaau1 jau4 ging3,路名
+厚和街,hau5 wo4 gaai1,路名
+厚德里,hau5 dak1 lei5,路名
 厚望巷,hau5 mong6 hong6,路名
 厚望街,hau5 mong6 gaai1,路名
+厚福街,hau5 fuk1 gaai1,路名
 厚誠街,hau5 sing4 gaai1,路名
 原道路,jyun4 dou6 lou6,路名
+又一居道,jau6 jat1 geoi1 dou6,路名
 又新街,jau6 san1 gaai1,路名
+友全街,jau5 cyun4 gaai1,路名
 友和路,jau5 wo4 lou6,路名
+友善街,jau5 sin6 gaai1,路名
 友愛路,jau5 oi3 lou6,路名
+友翔道,jau5 coeng4 dou6,路名
 友誼大道,jau5 ji4 daai6 dou6,路名
 友誼大馬路,jau5 ji4 daai6 maa5 lou6,路名
 友誼路,jau2 ji4 lou6,路名
@@ -45185,6 +45476,12 @@ char,jyutping,category
 叢雲路,cung4 wan4 lou6,路名
 口岸路,hau2 ngon6 lou6,路名
 古兜山隧道,gu2 dau1 saan1 seoi6 dou6,路名
+古坑道,gu2 haang1 dou6,路名
+古屋里,gu2 uk1 lei5,路名
+古洞北路,gu2 dung6 bak1 lou6,路名
+古洞南路,gu2 dung6 naam4 lou6,路名
+古洞路,gu2 dung6 lou6,路名
+古雋街,gu2 zeon3 gaai1,路名
 史釗域道,si2 ciu1 wik6 dou6,路名
 右江大道,jau6 gong1 daai6 dou6,路名
 司徒拔道,si1 tou4 bat6 dou6,路名
@@ -45195,23 +45492,31 @@ char,jyutping,category
 合山高速,hap6 saan1 gou1 cuk1,路名
 合山高速公路,hap6 saan1 gou1 cuk1 gung1 lou6,路名
 合景路,hap6 ging2 lou6,路名
+合桃街,hap6 tou4 gaai1,路名
 合益街,hap6 jik1 gaai1,路名
+合益路,hap6 jik1 lou6,路名
 合群大馬路,hap6 kwan4 daai6 maa5 lou6,路名
+合群街,hap6 kwan4 gaai1,路名
 合群路,hap6 kwan4 lou6,路名
 合興路,hap6 hing1 lou6,路名
+合財街,hap6 coi4 gaai1,路名
 合那高速,hap6 naa5 gou1 cuk1,路名
 合那高速公路,hap6 naa5 gou1 cuk1 gung1 lou6,路名
 吉仔公隧道,gat1 zai2 gung1 seoi6 dou6,路名
+吉勝街,gat1 sing3 gaai1,路名
 吉士笠街,gat1 si2 lap1 gaai1,路名
 吉大路,gat1 daai6 lou6,路名
+吉安街,gat1 on1 gaai1,路名
 吉席街,gat1 zik6 gaai1,路名
 吉慶一圍,gat1 hing3 jat1 wai4,路名
 吉慶二圍,gat1 hing3 ji6 wai4,路名
 吉慶巷,gat1 hing3 hong6,路名
+吉慶橋,gat1 hing3 kiu4,路名
 吉政路,gat1 zing3 lou6,路名
 吉檸路,gat1 ning4 lou6,路名
 吉水路,gat1 seoi2 lou6,路名
 吉澳大街,gat1 ou3 daai6 gaai1,路名
+吉祥街,gat1 coeng4 gaai1,路名
 吉祥路,gat1 coeng4 lou6,路名
 吉祥道,gat1 coeng4 dou6,路名
 吉華路,gat1 waa4 lou6,路名
@@ -45223,14 +45528,21 @@ char,jyutping,category
 同和東園路,tung4 wo4 dung1 jyun4 lou6,路名
 同和白山新路,tung4 wo2 baak6 saan1 san1 lou6,路名
 同和白山新路,tung4 wo4 baak6 saan1 san1 lou6,路名
+同和街,tung4 wo2 gaai1,路名
+同和街,tung4 wo4 gaai1,路名
 同和路,tung4 wo2 lou6,路名
 同和路,tung4 wo4 lou6,路名
 同德圍南北高架橋,tung4 dak1 wai4 naam4 bak1 gou1 gaa3 kiu4,路名
 同慶路,tung4 hing3 lou6,路名
 同文街,tung4 man4 gaai1,路名
+同樂街,tung4 lok6 gaai1,路名
 同濟路,tung4 zai3 lou6,路名
+同發坊,tung4 faat3 fong1,路名
 同福路,tung4 fuk1 lou6,路名
+同秀坊,tung4 sau3 fong1,路名
+同茂坊,tung4 mau6 fong1,路名
 名亭路,ming4 ting4 lou6,路名
+名成街,ming4 sing4 gaai1,路名
 吐露港公路,tou3 lou6 gong2 gung1 lou6,路名
 向陽路,hoeng3 joeng4 lou6,路名
 吳松街,ng4 cung4 gaai1,路名
@@ -45242,30 +45554,51 @@ char,jyutping,category
 呼北高速,fu1 bak1 gou1 cuk1,路名
 呼北高速公路,fu1 bak1 gou1 cuk1 gung1 lou6,路名
 和合街,wo4 hap6 gaai1,路名
+和域道,wo4 wik6 dou6,路名
 和安街,wo4 on1 gaai1,路名
 和安里,wo4 on1 lei5,路名
+和宜合交匯處,wo4 ji4 hap6 gaau1 wui6 cyu3,路名
 和宜合道,wo4 ji4 hap6 dou6,路名
+和宜合里,wo4 ji4 hap6 lei5,路名
+和家樓路,wo4 gaa1 lau4 lou6,路名
 和富道,wo4 fu3 dou6,路名
 和平大街,wo4 ping4 daai6 gaai1,路名
+和平新村里,wo4 ping4 san1 cyun1 lei5,路名
 和平路,wo4 ping4 lou6,路名
+和康徑,wo4 hong1 ging3,路名
 和意路,wo4 ji3 lou6,路名
 和桂路,wo4 gwai3 lou6,路名
 和樂路,wo4 lok6 lou6,路名
+和樂里,wo4 lok6 lei5,路名
 和沙路,wo4 saa1 lou6,路名
+和泰街,wo4 taai3 gaai1,路名
+和滿街,wo4 mun5 gaai1,路名
+和睦路,wo4 muk6 lou6,路名
+和福道,wo4 fuk1 dou6,路名
+和興路,wo4 hing1 lou6,路名
+和衷街,wo4 cung1 gaai1,路名
+和豐街,wo4 fung1 gaai1,路名
 和隆街,wo4 lung4 gaai1,路名
 和風街,wo4 fung1 gaai1,路名
+和鳴里,wo4 ming4 lei5,路名
 和龍路,wo4 lung4 lou6,路名
 咸美頓街,haam4 mei5 deon6 gaai1,路名
+品蘭街,ban2 laan4 gaai1,路名
 哈工大路,haa1 gung1 daai6 lou6,路名
 員崗路,jyun4 gong1 lou6,路名
 員村橫路,jyun4 cyun1 waang4 lou6,路名
 員村路,jyun4 cyun1 lou6,路名
+唐人新村交匯處,tong4 jan4 san1 cyun1 gaau1 wui6 cyu3,路名
+唐人新村西路,tong4 jan4 san1 cyun1 sai1 lou6,路名
+唐人新村路,tong4 jan4 san1 cyun1 lou6,路名
 唐俊街,tong4 zeon3 gaai1,路名
 唐城路,tong4 sing4 lou6,路名
 唐德街,tong4 dak1 gaai1,路名
 唐明街,tong4 ming4 gaai1,路名
 唐樂路,tong4 lok6 lou6,路名
+唐泰路,tong4 taai3 lou6,路名
 唐賢街,tong4 jin4 gaai1,路名
+唐賢里,tong4 jin4 lei5,路名
 商人巷,soeng1 jan4 hong6,路名
 商平路,soeng1 ping4 lou6,路名
 商業大道,soeng1 jip6 daai6 dou6,路名
@@ -45273,37 +45606,74 @@ char,jyutping,category
 商貿大道,soeng1 mau6 daai6 dou6,路名
 啓三路,kai2 saam1 lou6,路名
 啓仁街,kai2 jan4 gaai1,路名
+啓信道,kai2 seon3 dou6,路名
+啓和路,kai2 wo4 lou6,路名
+啓康街,kai2 hong1 gaai1,路名
 啓德大廈,kai2 dak1 daai6 haa6,路名
 啓德橋,kai2 dak1 kiu4,路名
+啓德橋道,kai2 dak1 kiu4 dou6,路名
 啓德路,kai2 dak1 lou6,路名
 啓德道,kai2 dak1 dou6,路名
 啓德隧道,kai2 dak1 seoi6 dou6,路名
+啓志街,kai2 zi3 gaai1,路名
+啓成街,kai2 sing4 gaai1,路名
 啓新道,kai2 san1 dou6,路名
 啓明大馬路,kai2 ming4 daai6 maa5 lou6,路名
 啓明街,kai2 ming4 gaai1,路名
 啓東路,kai2 dung1 lou6,路名
+啓業道,kai2 jip6 dou6,路名
+啓樂街,kai2 lok6 gaai1,路名
 啓源大道,kai2 jyun4 daai6 dou6,路名
+啓田道,kai2 tin4 dou6,路名
 啓祥道,kai2 coeng4 dou6,路名
+啓祥道天橋,kai2 coeng4 dou6 tin1 kiu4,路名
 啓福道,kai2 fuk1 dou6,路名
 啓福道天橋,kai2 fuk1 dou6 tin1 kiu4,路名
+啓禮道,kai2 lai5 dou6,路名
+啓興道,kai2 hing1 dou6,路名
+啓華街,kai2 waa4 gaai1,路名
 啓超道,kai2 ciu1 dou6,路名
 喇沙利道,laa3 saa1 lei6 dou6,路名
+喜東街,hei2 dung1 gaai1,路名
+喜業街,hei2 jip6 gaai1,路名
+喜泰街,hei2 taai3 gaai1,路名
 喜鵲路,hei2 coek3 lou6,路名
 喬安路,kiu4 on1 lou6,路名
 單平快速路,daan1 ping4 faai3 cuk1 lou6,路名
 喼道,gip1 dou6,路名
+嘉健里,gaa1 gin6 lei5,路名
+嘉兆里,gaa1 siu6 lei5,路名
 嘉利大廈,gaa1 lei6 daai6 haa6,路名
+嘉和里山路,gaa1 wo4 lei5 saan1 lou6,路名
 嘉咸街,gaa1 haam4 gaai1,路名
+嘉善街,gaa1 sin6 gaai1,路名
 嘉安街,gaa1 on1 gaai1,路名
+嘉定路,gaa1 ding6 lou6,路名
+嘉富坊,gaa1 fu3 fong1,路名
+嘉寧徑,gaa1 ning4 ging3,路名
+嘉恩街,gaa1 jan1 gaai1,路名
+嘉慶路,gaa1 hing3 lou6,路名
 嘉應大道,gaa1 jing3 daai6 dou6,路名
+嘉敬里,gaa1 ging3 lei5,路名
+嘉林邊道,gaa1 lam4 bin1 dou6,路名
+嘉業街,gaa1 jip6 gaai1,路名
+嘉榮街,gaa1 wing4 gaai1,路名
+嘉樂街,gaa1 lok6 gaai1,路名
 嘉模前地,gaa1 mou4 cin4 dei6,路名
+嘉澍路,gaa1 syu6 lou6,路名
 嘉禾大廈,gaa1 wo4 daai6 haa6,路名
+嘉禾街,gaa1 wo4 gaai1,路名
+嘉蘭圍,gaa1 laan4 wai4,路名
 嘉賓路,gaa1 ban1 lou6,路名
 嘉路米耶圓形地,gaa1 lou6 mai5 je4 jyun4 jing4 dei6,路名
 嘉道理道,gaa1 dou6 lei5 dou6,路名
+嘉齡道,gaa1 ling4 dou6,路名
+嘉龍路,gaa1 lung4 lou6,路名
 嚇坑路,haak3 haang1 lou6,路名
 四塘聯絡線高速公路,sei3 tong4 lyun4 lok3 sin3 gou1 cuk1 gung1 lou6,路名
+四山街,sei3 saan1 gaai1,路名
 四川南路,sei3 cyun1 naam4 lou6,路名
+四川街,sei3 cyun1 gaai1,路名
 四川路,sei3 cyun1 lou6,路名
 四方山隧道,sei3 fong1 saan1 seoi6 dou6,路名
 四方街,sei3 fong1 gaai1,路名
@@ -45320,10 +45690,16 @@ char,jyutping,category
 國興大道,gwok3 hing1 daai6 dou6,路名
 國道八號,gwok3 dou6 baat3 hou6,路名
 國醫路,gwok3 ji1 lou6,路名
+圍乪街,wai4 kek6 gaai1,路名
+園圃街,jyun4 pou2 gaai1,路名
 園嶺路,jyun4 ling5 lou6,路名
 園林路,jyun4 lam4 lou6,路名
 園洲大道,jyun4 zau1 daai6 dou6,路名
 園湖路,jyun4 wu4 lou6,路名
+園藝街,jyun4 ngai6 gaai1,路名
+圓墩圍,jyun4 deon1 wai4,路名
+圓墩郊遊徑,jyun4 deon1 gaau1 jau4 ging3,路名
+圓洲角路,jyun4 zau1 gok3 lou6,路名
 圖強路,tou4 koeng4 lou6,路名
 團星路,tyun4 sing1 lou6,路名
 團結路,tyun4 git3 lou6,路名
@@ -45331,16 +45707,29 @@ char,jyutping,category
 土瓜灣道,tou2 gwaa1 waan4 dou6,路名
 土華路,tou2 waa4 lou6,路名
 圭峰山隧道,gwai1 fung1 saan1 seoi6 dou6,路名
+地利根德里,dei6 lei6 gan1 dak1 lei5,路名
+地塘仔郊遊徑,dei6 tong4 zai2 gaau1 jau4 ging3,路名
+地士道街,dei6 si6 dou6 gaai1,路名
+地錦路,dei6 gam2 lou6,路名
+圳邊街,zan3 bin1 gaai1,路名
 圳頭工業大道,zan3 tau4 gung1 jip6 daai6 dou6,路名
 坂李大道,baan2 lei5 daai6 dou6,路名
 坂瀾大道,baan2 laan4 daai6 dou6,路名
 坂銀通道,baan2 ngan4 tung1 dou6,路名
 坂雪崗大道,baan2 syut3 gong1 daai6 dou6,路名
+均益街,gwan1 jik1 gaai1,路名
 均益路,gwan1 jik1 lou6,路名
 均禾大道,gwan1 wo4 daai6 dou6,路名
+坑口永隆路,haang1 hau2 wing5 lung4 lou6,路名
+坑口道,haang1 hau2 dou6,路名
+坑坪街,haang1 ping4 gaai1,路名
+坑頭路,haang1 tau4 lou6,路名
 坪乳公路,ping4 jyu5 gung1 lou6,路名
+坪原路,ping4 jyun4 lou6,路名
 坪山大道,ping4 saan1 daai6 dou6,路名
+坪朗路,ping4 long5 lou6,路名
 坪梓路,ping4 zi2 lou6,路名
+坪洋交匯處,ping4 joeng4 gaau1 wui6 cyu3,路名
 坪洲路,ping4 zau1 lou6,路名
 坪葵公路,ping4 kwai4 gung1 lou6,路名
 坪西路,ping4 sai1 lou6,路名
@@ -45352,10 +45741,18 @@ char,jyutping,category
 城南路,sing4 naam4 lou6,路名
 城南道,sing4 naam4 dou6,路名
 城峰路,sing4 fung1 lou6,路名
+城市花園道,sing4 si5 faa1 jyun2 dou6,路名
+城河道,sing4 ho4 dou3,路名
 城皇街,sing4 wong4 gaai1,路名
 城西路,sing4 sai1 lou6,路名
+城西道,sing4 sai1 dou6,路名
 城郊花卉大道大橋,sing4 gaau1 faa1 wai2 daai6 dou6 daai6 kiu4,路名
+城門戰地遺跡徑,sing4 mun4 zin3 dei6 wai4 zik1 ging3,路名
+城門畔塘徑,sing4 mun4 bun6 tong4 ging3,路名
+城門道,sing4 mun4 dou6,路名
+城門里,sing4 mun4 lei5,路名
 城門隧道,sing4 mun4 seoi6 dou6,路名
+城門隧道公路,sing4 mun4 seoi6 dou6 gung1 lou6,路名
 城門頭路,sing4 mun4 tau4 lou6,路名
 城鰲大道,sing4 ngou4 daai6 dou6,路名
 埔南路,bou3 naam4 lou6,路名
@@ -45363,25 +45760,39 @@ char,jyutping,category
 域多利道,wik6 do1 lei2 dou6,路名
 執信南路,zap1 seon3 naam4 lou6,路名
 執信路,zap1 seon3 lou6,路名
+培德街,pui4 dak1 gaai1,路名
 培德路,pui4 dak1 lou6,路名
 培成路,pui4 sing4 lou6,路名
+培成里,pui4 sing4 lei5,路名
 培正北路,pui4 zing3 bak1 lou6,路名
 培正路,pui4 zing3 lou6,路名
 培正道,pui4 zing3 dou6,路名
+培民街,pui4 man4 gaai1,路名
 培真路,pui4 zan1 lou6,路名
 培賢路,pui4 jin4 lou6,路名
+培賢里,pui4 jin4 lei5,路名
+基利坊,gei1 lei6 fong1,路名
+基利路,gei1 lei6 lou6,路名
+基堤道,gei1 tai4 dou6,路名
+基業街,gei1 jip6 gaai1,路名
+基業里,gei1 jip6 lei5,路名
 基隆街,gei1 lung4 gaai1,路名
 堅尼地道,gin1 nei4 dei6 dou6,路名
 堅巷,gin1 hong6,路名
 堅彌地城新海旁,gin1 nei4 dei6 sing4 san1 hoi2 pong4,路名
+堅彌地城海旁,gin1 mei4 dei6 sing4 hoi2 pong4,路名
 堅彌地城海旁,gin1 nei4 dei6 sing4 hoi2 pong4,路名
+堅彌地街,gin1 mei4 dei6 gaai1,路名
 堅彌地街,gin1 nei4 dei6 gaai1,路名
 堅拿道,gin1 naa4 dou6,路名
+堅拿道天橋,gin1 naa4 dou6 tin1 kiu4,路名
 堅拿道東,gin1 naa4 dou6 dung1,路名
 堅拿道西,gin1 naa4 dou6 sai1,路名
 堅道,gin1 dou2,路名
 堅道,gin1 dou6,路名
 堡壘街,bou2 leoi5 gaai1,路名
+堤畔徑,tai4 bun6 ging3,路名
+堪仕達道,ham1 si6 daat6 dou6,路名
 堪富利士道,ham1 fu3 lei6 si6 dou6,路名
 塔新路,taap3 san1 lou6,路名
 塔石巷,taap3 sek6 hong6,路名
@@ -45389,7 +45800,9 @@ char,jyutping,category
 塔石斜巷,taap3 sek6 ce4 hong6,路名
 塔石街,taap3 sek6 gaai1,路名
 塘下涌工業大道,tong4 haa6 cung1 gung1 jip6 daai6 dou6,路名
+塘亨路,tong4 hang1 lou6,路名
 塘尾道,tong4 mei5 dou6,路名
+塘邊徑,tong4 bin1 ging3,路名
 塘霞俚街,tong4 haa4 lei5 gaai1,路名
 塞壩路,coi3 baa3 lou6,路名
 增南路,zang1 naam4 lou6,路名
@@ -45397,19 +45810,29 @@ char,jyutping,category
 增槎路,zang1 caa4 lou6,路名
 增江大道,zang1 gong1 daai6 dou6,路名
 墩和路,deon1 wo4 lou6,路名
+壁屋村路,bik1 uk1 cyun1 lou6,路名
+壆圍南路,bok3 wai4 naam4 lou6,路名
+壆圍路,bok3 wai4 lou6,路名
 壇百高速,taan4 baak3 gou1 cuk1,路名
 壇百高速公路,taan4 baak3 gou1 cuk1 gung1 lou6,路名
 壙口路,kong3 hau2 lou6,路名
+壩尾路,baa3 mei5 lou6,路名
 壩核路,baa3 wat6 lou6,路名
 士丹利街,si6 daan1 lei6 gaai1,路名
 士丹頓街,si6 daan1 deon6 gaai1,路名
+士他令道,si6 taa1 ling6 dou6,路名
 士他花利街,si6 taa1 faa1 lei6 gaai1,路名
 士多鳥拜斯大馬路,si6 do1 niu5 baai3 si1 daai6 maa5 lou6,路名
 士美菲路,si6 mei5 fei1 lou6,路名
 壺東大橋,wu4 dung1 daai6 kiu4,路名
+壽富街,sau6 fu3 gaai1,路名
+壽山村道,sau6 saan1 cyun1 dou6,路名
+壽臣山道東,sau6 san4 saan1 dou6 dung1,路名
+壽臣山道西,sau6 san4 saan1 dou6 sai1,路名
 壽菊路,sau6 guk1 lou6,路名
 夏力道,haa6 lik6 dou6,路名
 夏崗路,haa6 gong1 lou6,路名
+夏愨道天橋,haa6 kok3 dou6 tin1 kiu4,路名
 夏慤道,haa6 kok3 dou6,路名
 夏港大道,haa6 gong2 daai6 dou6,路名
 夏灣拿大道,haa6 waan1 naa4 daai6 dou6,路名
@@ -45422,52 +45845,97 @@ char,jyutping,category
 外馬路,ngoi6 maa5 lou6,路名
 多實街,do1 sat6 gaai1,路名
 多寶路,do1 bou2 lou6,路名
+多石徑,do1 sek6 ging3,路名
+多石街,do1 sek6 gaai1,路名
 多福道,do1 fuk1 dou6,路名
 夢海大道,mung6 hoi2 daai6 dou6,路名
 大來路,daai6 loi4 lou6,路名
+大全街,daai6 cyun4 gaai1,路名
+大刀屻郊遊徑,daai6 dou1 jan6 gaau1 jau4 ging3,路名
+大利街,daai6 lei6 gaai1,路名
 大北路,daai6 bak1 lou6,路名
 大南街,daai6 naam4 gaai1,路名
 大南西街,daai6 naam4 sai1 gaai1,路名
 大南路,daai6 naam4 lou6,路名
 大口環道,daai6 hau2 waan4 dou6,路名
+大同街,daai6 tung4 gaai1,路名
 大同路,daai6 tung4 lou6,路名
+大喜街,daai6 hei2 gaai1,路名
+大圍新村路,daai6 wai4 san1 cyun1 lou6,路名
+大圍站公共運輸交匯處,daai6 wai4 zaam6 gung1 gung6 wan6 syu1 gaau1 wui6 cyu3,路名
+大圍道,daai6 wai4 dou6,路名
+大圓街,daai6 jyun4 gaai1,路名
 大坑徑,daai6 haang1 ging3,路名
 大坑東道,daai6 haang1 dung1 dou6,路名
 大坑西街,daai6 haang1 sai1 gaai1,路名
 大坑道,daai6 haang1 dou6,路名
 大坑道天橋,daai6 haang1 dou6 tin1 kiu4,路名
+大坳門路,daai6 aau3 mun4 lou6,路名
 大埔公路,daai6 bou3 gung1 lou6,路名
+大埔公路元洲仔段,daai6 bou3 gung1 lou6 jyun4 zau1 zai2 dyun6,路名
+大埔公路大圍段,daai6 bou3 gung1 lou6 daai6 wai4 dyun6,路名
+大埔公路大埔滘段,daai6 bou3 gung1 lou6 daai6 bou3 gaau3 dyun6,路名
+大埔公路大窩段,daai6 bou3 gung1 lou6 daai6 wo1 dyun6,路名
+大埔公路沙田嶺段,daai6 bou3 gung1 lou6 saa1 tin4 ling5 dyun6,路名
+大埔公路沙田段,daai6 bou3 gung1 lou6 saa1 tin4 dyun6,路名
+大埔公路琵琶山段,daai6 bou3 gung1 lou6 pei4 paa2 saan1 dyun6,路名
+大埔公路馬料水段,daai6 bou3 gung1 lou6 maa5 liu2 seoi2 dyun6,路名
+大埔公路馬料水段,daai6 bou3 gung1 lou6 maa5 liu6 seoi2 dyun6,路名
 大埔墟四里,daai6 bou3 heoi1 sei3 lei5,路名
 大埔太和路,daai6 bou3 taai3 wo4 lou6,路名
+大埔水窩路,daai6 bou3 seoi2 wo1 lou6,路名
 大埔路,daai6 bou3 lou6,路名
 大埔道,daai6 bou3 dou6,路名
+大埔頭徑,daai6 bou3 tau4 ging3,路名
+大埔頭水圍路,daai6 bou3 tau4 seoi2 wai4 lou6,路名
 大埔頭路,daai6 bou3 tau4 lou6,路名
+大埔龍尾路,daai6 bou3 lung4 mei5 lou6,路名
 大堂前地,daai6 tong4 cin4 dei6,路名
 大塘路,daai6 tong4 lou6,路名
+大壩街,daai6 baa3 gaai1,路名
 大學城中環路,daai6 hok6 sing4 zung1 waan4 lou6,路名
 大學城外環路,daai6 hok6 sing4 ngoi6 waan4 lou6,路名
 大學大馬路,daai6 hok6 daai6 maa5 lou6,路名
+大宏街,daai6 wang4 gaai1,路名
+大富街,daai6 fu3 gaai1,路名
+大屋街,daai6 uk1 gaai1,路名
 大岡街,daai6 gong1 gaai1,路名
 大嶺埂隧道,daai6 ling5 gang2 seoi6 dou6,路名
 大嶺頂路,daai6 ling5 ding2 lou6,路名
 大巷涌路,daai6 hong6 cung1 lou6,路名
 大布路,daai6 bou3 lou6,路名
 大帽山道,daai6 mou6 saan1 dou6,路名
+大廈街,daai6 haa6 gaai1,路名
 大廣高速,daai6 gwong2 gou1 cuk1,路名
 大廣高速公路,daai6 gwong2 gou1 cuk1 gung1 lou6,路名
 大強街,daai6 koeng4 gaai1,路名
+大德街,daai6 dak1 gaai1,路名
 大德路,daai6 dak1 lou6,路名
 大成街,daai6 sing4 gaai1,路名
+大政街,daai6 zing3 gaai1,路名
 大新街,daai6 san1 gaai1,路名
 大新路,daai6 san1 lou6,路名
+大方街,daai6 fong1 gaai1,路名
+大旗嶺路,daai6 kei4 ling5 lou6,路名
+大昌街,daai6 coeng1 gaai1,路名
+大景街,daai6 ging2 gaai1,路名
 大有街,daai6 jau5 gaai1,路名
 大朗路,daai6 long5 lou6,路名
 大東門橋,daai6 dung1 mun4 kiu4,路名
+大棠山道,daai6 tong4 saan1 dou6,路名
 大棠路,daai6 tong4 lou6,路名
+大業街,daai6 jip6 gaai1,路名
+大業里,daai6 jip6 lei5,路名
+大樹下東路,daai6 syu6 haa6 dung1 lou6,路名
 大樹下西路,daai6 syu6 haa6 sai1 lou6,路名
 大樹圍,daai6 syu6 wai4,路名
+大橋路,daai6 kiu4 lou6,路名
+大欖涌道,daai6 laam5 cung1 dou6,路名
+大欖涌郊遊徑,daai6 laam5 cung1 gaau1 jau4 ging3,路名
 大欖隧道,daai6 laam5 seoi6 dou6,路名
 大步橫路,daai6 bou6 waang4 lou6,路名
+大水坑北街,daai6 seoi2 haang1 bak1 gaai1,路名
+大水坑南街,daai6 seoi2 haang1 naam4 gaai1,路名
 大江路,daai6 gong1 lou6,路名
 大沙地路,daai6 saa1 dei6 lou6,路名
 大沙塘路,daai6 saa1 tong4 lou6,路名
@@ -45475,62 +45943,92 @@ char,jyutping,category
 大沙頭路,daai6 saa1 tau4 lou6,路名
 大河道,daai6 ho4 dou6,路名
 大河道北,daai6 ho4 dou6 bak1,路名
+大沽街,daai6 gu1 gaai1,路名
 大浪灣道,daai6 long6 waan1 dou6,路名
+大涌口路,daai6 cung1 hau2 lou6,路名
 大涌橋路,daai6 cung1 kiu4 lou6,路名
 大涌道,daai6 cung1 dou6,路名
 大潭水塘道,daai6 taam4 seoi2 tong4 dou6,路名
 大潭道,daai6 taam4 dou6,路名
+大潭郊遊徑,daai6 taam4 gaau1 jau4 ging3,路名
 大澳道,daai6 ou3 dou6,路名
 大瀝仙溪水庫路,daai6 lek6 sin1 kai1 seoi2 fu3 lou6,路名
 大瀝仙溪水庫路,daai6 lik6 sin1 kai1 seoi2 fu3 lou6,路名
 大瀝路,daai6 lek6 lou6,路名
 大瀝路,daai6 lik6 lou6,路名
+大灘郊遊徑,daai6 taan1 gaau1 jau4 ging3,路名
 大王東街,daai6 wong4 dung1 gaai1,路名
 大王西街,daai6 wong4 sai1 gaai1,路名
+大球場徑,daai6 kau4 coeng4 ging3,路名
 大瑤山隧道,daai6 jiu4 saan1 seoi6 dou6,路名
 大環道,daai6 waan4 dou6,路名
 大環道東,daai6 waan4 dou6 dung1,路名
+大環頭路,daai6 waan4 tau4 lou6,路名
+大發街,daai6 faat3 gaai1,路名
 大白田街,daai6 baak6 tin4 gaai1,路名
+大白田里,daai6 baak6 tin4 lei5,路名
+大盛街,daai6 sing6 gaai1,路名
 大石大橋,daai6 sek6 daai6 kiu4,路名
+大石街,daai6 sek6 gaai1,路名
+大磡道,daai6 ham3 dou6,路名
+大福街,daai6 fuk1 gaai1,路名
+大窩交匯處,daai6 wo1 gaau1 wui6 cyu3,路名
 大窩口道,daai6 wo1 hau2 dou6,路名
+大窩坪道,daai6 wo1 ping4 dou6,路名
 大窩東支路,daai6 wo1 dung1 zi1 lou6,路名
 大窩西支路,daai6 wo1 sai1 zi1 lou6,路名
 大網仔路,daai6 mong5 zai2 lou6,路名
 大羅羅窯路,daai6 lo4 lo4 jiu4 lou6,路名
 大羊坊路,daai6 joeng4 fong1 lou6,路名
+大美督路,daai6 mei5 duk1 lou6,路名
 大老山公路,daai6 lou5 saan1 gung1 lou6,路名
 大老山隧道,daai6 lou5 saan1 seoi6 dou6,路名
 大聖公路,daai6 sing3 gung1 lou6,路名
+大興街,daai6 hing1 gaai1,路名
+大華街,daai6 waa4 gaai1,路名
 大華路,daai6 waa4 lou6,路名
+大菴路,daai6 am1 lou6,路名
 大觀南路,daai6 gun1 naam4 lou6,路名
 大觀路,daai6 gun1 lou6,路名
 大角咀道,daai6 gok3 zeoi2 dou6,路名
+大貴街,daai6 gwai3 gaai1,路名
 大通路,daai6 tung1 lou6,路名
+大連排道,daai6 lin4 paai4 dou6,路名
 大運路,daai6 wan6 lou6,路名
 大金鐘路,daai6 gam1 zung1 lou6,路名
 大隴街,daai6 lung5 gaai1,路名
 大雁路,daai6 ngaan6 lou6,路名
 大頂隧道,daai6 ding2 seoi6 dou6,路名
+大順街,daai6 seon6 gaai1,路名
 大鰲特大橋,daai6 ngou4 dak6 daai6 kiu4,路名
+大鴻街,daai6 hung4 gaai1,路名
 天光道,tin1 gwong1 dou6,路名
 天后廟道,tin1 hau6 miu2 dou6,路名
+天后橋,tin1 hau6 kiu4,路名
 天后路,tin1 hau6 lou6,路名
+天喜街,tin1 hei2 gaai1,路名
+天地人路,tin1 dei6 jan4 lou6,路名
 天城莊路,tin1 sing4 zong1 lou6,路名
 天城路,tin1 sing4 lou6,路名
+天壇街,tin1 taan4 gaai1,路名
 天壇路,tin1 taan4 lou6,路名
 天壽路,tin1 sau6 lou6,路名
 天寧北路,tin1 ning4 bak1 lou6,路名
 天峨龍灘大橋,tin1 ngo4 lung4 taan1 daai6 kiu4,路名
 天平山隧道,tin1 ping4 saan1 seoi6 dou6,路名
 天平路,tin1 ping4 lou6,路名
+天平里,tin1 ping4 lei5,路名
 天府路,tin1 fu2 lou6,路名
 天強路,tin1 koeng4 lou6,路名
 天影路,tin1 jing2 lou6,路名
 天恩路,tin1 jan1 lou6,路名
 天慈路,tin1 ci4 lou6,路名
 天成路,tin1 sing4 lou6,路名
+天文臺圍,tin1 man4 toi4 wai4,路名
+天暉路,tin1 fai1 lou6,路名
 天月路,tin1 jyut6 lou6,路名
 天柏路,tin1 paak3 lou6,路名
+天桃街,tin1 tou2 gaai1,路名
 天業路,tin1 jip6 lou6,路名
 天榮路,tin1 wing4 lou6,路名
 天樂里,tin1 lok6 lei5,路名
@@ -45545,14 +46043,20 @@ char,jyutping,category
 天源路,tin1 jyun4 lou6,路名
 天瑞路,tin1 seoi6 lou6,路名
 天神巷,tin1 san4 hong6,路名
+天祥路,tin1 coeng4 lou6,路名
 天福路,tin1 fuk1 lou6,路名
 天秀路,tin1 sau3 lou6,路名
 天科路,tin1 fo1 lou6,路名
+天竹街,tin1 zuk1 gaai1,路名
+天美街,tin1 mei5 gaai1,路名
 天耀路,tin1 jiu6 lou6,路名
 天華路,tin1 waa4 lou6,路名
 天葵路,tin1 kwai4 lou6,路名
 天貴路,tin1 gwai3 lou6,路名
 天辰路,tin1 san4 lou6,路名
+天靖街,tin1 zing6 gaai1,路名
+天順里,tin1 seon6 lei5,路名
+天香街,tin1 hoeng1 gaai1,路名
 天馬大道,tin1 maa5 daai6 dou6,路名
 天鵝路,tin1 ngo4 lou6,路名
 天鷚巷,tin1 lau4 hong6,路名
@@ -45560,6 +46064,7 @@ char,jyutping,category
 太原街,taai3 jyun4 gaai1,路名
 太原路,taai3 jyun4 lou6,路名
 太古城道,taai3 gu2 sing4 dou6,路名
+太古灣道,taai3 gu2 waan1 dou6,路名
 太和大瀝路,taai3 wo4 daai6 lek6 lou6,路名
 太和大瀝路,taai3 wo4 daai6 lik6 lou6,路名
 太和崗路,taai3 wo4 gong1 lou6,路名
@@ -45567,8 +46072,12 @@ char,jyutping,category
 太和路,taai3 wo4 lou6,路名
 太子路,taai3 zi2 lou6,路名
 太子道,taai3 zi2 dou6,路名
+太子道東,taai3 zi2 dou6 dung1,路名
+太子道西,taai3 zi2 dou6 sai1,路名
 太安街,taai3 on1 gaai1,路名
 太安路,taai3 on1 lou6,路名
+太富街,taai3 fu3 gaai1,路名
+太寧街,taai3 ning4 gaai1,路名
 太平山街,taai3 ping4 saan1 gaai1,路名
 太平新路,taai3 ping4 san1 lou6,路名
 太平沙,taai3 ping4 saa1,路名
@@ -45576,13 +46085,20 @@ char,jyutping,category
 太平道,taai3 ping4 dou6,路名
 太平隧道,taai3 ping4 seoi6 dou6,路名
 太康街,taai3 hong1 gaai1,路名
+太榮路,taai3 wing4 lou6,路名
+太樂街,taai3 lok6 gaai1,路名
 太湖路,taai3 wu4 lou6,路名
 太源路,taai3 jyun4 lou6,路名
 太營路,taai3 jing4 lou6,路名
 太白路,taai3 baak6 lou6,路名
+太祥街,taai3 coeng4 gaai1,路名
 太艮路,taai3 gan3 lou6,路名
+太茂路,taai3 mau6 lou6,路名
+太裕路,taai3 jyu6 lou6,路名
+太豐路,taai3 fung1 lou6,路名
 奇龍大橋,kei4 lung4 daai6 kiu4,路名
 奉天街,fung6 tin1 gaai1,路名
+奕蔭街,jik6 jam3 gaai1,路名
 奧卑利街,ou3 bei1 lei6 gaai1,路名
 奧體中路,ou3 tai2 zung1 lou6,路名
 奧體路,ou3 tai2 lou6,路名
@@ -45600,12 +46116,21 @@ char,jyutping,category
 威利麻街,wai1 lei6 maa4 gaai1,路名
 威靈頓街,wai1 ling4 deon6 gaai1,路名
 威非路道,wai1 fei1 lou6 dou6,路名
+媽廟路,maa1 miu2 lou6,路名
+媽橫路,maa1 waang4 lou6,路名
 媽灣大道,maa1 waan1 daai6 dou6,路名
 媽灣海底隧道,maa1 waan1 hoi2 dai2 seoi6 dou6,路名
 媽閣廟前地,maa1 gok3 miu2 cin4 dei6,路名
 媽閣廟前地,maa5 gok3 miu2 cin4 dei6,路名
 媽閣斜巷,maa1 gok3 ce4 hong6,路名
 媽閣斜巷,maa5 gok3 ce4 hong6,路名
+孔雀道,hung2 zoek2 dou6,路名
+孖峰嶺路,maa1 fung1 ling5 lou6,路名
+孖庶街,maa1 syu3 gaai1,路名
+孖沙街,maa1 saa1 gaai1,路名
+孝民街,haau3 man4 gaai1,路名
+孟公屋路,maang6 gung1 uk1 lou6,路名
+孟公窩路,maang6 gung1 wo1 lou6,路名
 季華五路,gwai3 waa4 ng5 lou6,路名
 季華六路,gwai3 waa4 luk6 lou6,路名
 季華路,gwai3 waa4 lou6,路名
@@ -45614,42 +46139,110 @@ char,jyutping,category
 學崗路,hok6 gong1 lou6,路名
 學府路,hok6 fu2 lou6,路名
 學林路,hok6 lam4 lou6,路名
+學林里,hok6 lam4 lei5,路名
 學海路,hok6 hoi2 lou6,路名
 學牌,hok6 paai4,路名
 學苑大道,hok6 jyun2 daai6 dou6,路名
 學苑路,hok6 jyun2 lou6,路名
 學院路,hok6 jyun2 lou6,路名
+學餘里,hok6 jyu4 lei5,路名
 守珍街,sau2 zan1 gaai1,路名
 安仿西圍,on1 fong2 sai1 wai4,路名
 安仿西巷,on1 fong2 sai1 hong6,路名
 安仿西街,on1 fong2 sai1 gaai1,路名
 安來直街,on1 loi4 zik6 gaai1,路名
+安信街,on1 seon3 gaai1,路名
+安健道,on1 gin6 dou6,路名
+安全街,on1 cyun4 gaai1,路名
 安全路,on1 cyun4 lou6,路名
 安吉大道,on1 gat1 daai6 dou6,路名
 安和里,on1 wo4 lei5,路名
 安善道,on1 sin6 dou6,路名
+安埔路,on1 bou3 lou6,路名
+安埔里,on1 bou3 lei5,路名
 安域道,on1 wik6 dou6,路名
 安定路,on1 ding6 lou6,路名
+安定道,on1 ding6 dou6,路名
 安定門大街,on1 ding6 mun4 daai6 gaai1,路名
 安富路,on1 fu3 lou6,路名
+安富道,on1 fu3 dou6,路名
+安居街,on1 geoi1 gaai1,路名
+安平街,on1 ping4 gaai1,路名
 安平路,on1 ping4 lou6,路名
+安庶庇街,on1 syu3 bei3 gaai1,路名
 安康路,on1 hong1 lou6,路名
 安德路,on1 dak1 lou6,路名
+安德道,on1 dak1 dou6,路名
 安徽街,on1 fai1 gaai1,路名
+安心街,on1 sam1 gaai1,路名
+安愉徑,on1 jyu6 ging3,路名
+安愉道,on1 jyu6 dou6,路名
+安慈路,on1 ci4 lou6,路名
 安托山四路,on1 tok3 saan1 sei3 lou6,路名
+安捷街,on1 zit6 gaai1,路名
+安捷里,on1 zit6 lei5,路名
+安明街,on1 ming4 gaai1,路名
+安景街,on1 ging2 gaai1,路名
+安東街,on1 dung1 gaai1,路名
+安業街,on1 jip6 gaai1,路名
 安樂林路,on1 lok6 lam4 lou6,路名
+安樂門街,on1 lok6 mun4 gaai1,路名
+安民坊,on1 man4 fong1,路名
+安泰路,on1 taai3 lou6,路名
+安浩里,on1 hou6 lei5,路名
+安田街,on1 tin4 gaai1,路名
 安睦街,on1 muk6 gaai1,路名
+安睦里,on1 muk6 lei5,路名
+安祥路,on1 coeng4 lou6,路名
+安福街,on1 fuk1 gaai1,路名
+安禧街,on1 hei1 gaai1,路名
+安秀道,on1 sau3 dou6,路名
+安群街,on1 kwan4 gaai1,路名
+安翠街,on1 ceoi3 gaai1,路名
+安耀街,on1 jiu6 gaai1,路名
+安育路,on1 juk6 lou6,路名
+安興里,on1 hing1 lei5,路名
 安良路,on1 loeng4 lou6,路名
+安良里,on1 loeng4 lei5,路名
+安茵街,on1 jan1 gaai1,路名
+安華街,on1 waa4 gaai1,路名
 安蘭街,on1 laan4 gaai1,路名
+安賢街,on1 jin4 gaai1,路名
+安足街,on1 zuk1 gaai1,路名
+安逸街,on1 jat6 gaai1,路名
+安運道,on1 wan6 dou6,路名
+安達坊,on1 daat6 fong1,路名
 安達臣道,on1 daat6 san4 dou6,路名
+安邦路,on1 bong1 lou6,路名
+安靜道,on1 zing6 dou6,路名
+安駿里,on1 zeon3 lei5,路名
+安麗街,on1 lai6 gaai1,路名
 宋玉生廣場,sung3 juk6 sang1 gwong2 coeng4,路名
 宋皇臺道,sung3 wong4 toi4 dou6,路名
 完善路,jyun4 sin6 lou6,路名
 宏光道,wang4 gwong1 dou6,路名
+宏冠道,wang4 gun3 dou6,路名
+宏利街,wang4 lei6 gaai1,路名
+宏基街,wang4 gei1 gaai1,路名
 宏基路,wang4 gei1 lou6,路名
 宏威路,wang4 wai1 lou6,路名
+宏安道,wang4 on1 dou6,路名
+宏富街,wang4 fu3 gaai1,路名
+宏展街,wang4 zin2 gaai1,路名
+宏德街,wang4 dak1 gaai1,路名
+宏業南街,wang4 jip6 naam4 gaai1,路名
+宏業東街,wang4 jip6 dung1 gaai1,路名
+宏業西街,wang4 jip6 sai1 gaai1,路名
+宏樂街,wang4 lok6 gaai1,路名
+宏泰道,wang4 taai3 dou6,路名
 宏照道,wang4 ziu3 dou6,路名
+宏茂街,wang4 mau6 gaai1,路名
+宏華街,wang4 waa4 gaai1,路名
+宏貝道,wang4 bui3 dou6,路名
+宏通街,wang4 tung1 gaai1,路名
 宏達路,wang4 daat6 lou6,路名
+宏遠街,wang4 jyun5 gaai1,路名
+宏開道,wang4 hoi1 dou6,路名
 官塘大橋,gun1 tong4 daai6 kiu4,路名
 官塘工業中心,gun1 tong4 gung1 jip6 zung1 sam1,路名
 官太路,gun1 taai3 lou6,路名
@@ -45657,9 +46250,17 @@ char,jyutping,category
 官涌街,gun1 cung1 gaai1,路名
 官溪路,gun1 kai1 lou6,路名
 官華路,gun1 waa4 lou6,路名
+定國街,ding6 gwok3 gaai1,路名
+定安街,ding6 on1 gaai1,路名
+定富街,ding6 fu3 gaai1,路名
+定業街,ding6 jip6 gaai1,路名
+定豐街,ding6 fung1 gaai1,路名
+宜安街,ji4 on1 gaai1,路名
 宜昌街,ji4 coeng1 gaai1,路名
+宜春街,ji4 ceon1 gaai1,路名
 宜柳高速,ji4 lau5 gou1 cuk1,路名
 宜柳高速公路,ji4 lau5 gou1 cuk1 gung1 lou6,路名
+宜正里,ji4 zing3 lei5,路名
 宜河高速,ji4 ho4 gou1 cuk1,路名
 宜河高速公路,ji4 ho4 gou1 cuk1 gung1 lou6,路名
 客都大道,haak3 dou1 daai6 dou6,路名
@@ -45667,44 +46268,90 @@ char,jyutping,category
 容玉高速公路,jung4 juk6 gou1 cuk1 gung1 lou6,路名
 容輝路,jung4 fai1 lou6,路名
 容邊天河路,jung4 bin1 tin1 ho4 lou6,路名
+富健街,fu3 gin6 gaai1,路名
 富善街,fu3 sin6 gaai1,路名
+富地路,fu3 dei6 lou6,路名
 富坪中路,fu3 ping4 zung1 lou6,路名
+富安街,fu3 on1 gaai1,路名
+富寧街,fu3 ning4 gaai1,路名
+富寶路,fu3 bou2 lou6,路名
 富山路,fu3 saan1 lou6,路名
+富崗山路,fu3 gong1 saan1 lou6,路名
+富康街,fu3 hong1 gaai1,路名
 富康路,fu3 hong1 lou6,路名
 富強北路,fu3 koeng4 bak1 lou6,路名
+富強街,fu3 koeng4 gaai1,路名
+富忠里,fu3 zung1 lei5,路名
+富怡道,fu3 ji4 dou6,路名
 富悅街,fu3 jyut6 gaai1,路名
+富昌徑,fu3 coeng1 ging3,路名
+富明街,fu3 ming4 gaai1,路名
+富東街,fu3 dung1 gaai1,路名
+富業街,fu3 jip6 gaai1,路名
+富欣道,fu3 jan1 dou6,路名
 富民路,fu3 man4 lou6,路名
+富源街,fu3 jyun4 gaai1,路名
 富田中街,fu3 tin4 zung1 gaai1,路名
+富田里,fu3 tin4 lei5,路名
+富發里,fu3 faat3 lei5,路名
+富盛街,fu3 sing6 gaai1,路名
+富美東街,fu3 mei5 dung1 gaai1,路名
+富美街,fu3 mei5 gaai1,路名
+富翠街,fu3 ceoi3 gaai1,路名
 富華路,fu3 waa4 lou6,路名
 富華道,fu3 waa4 dou6,路名
+富裕街,fu3 jyu6 gaai1,路名
+富貴街,fu3 gwai3 gaai1,路名
+富運街,fu3 wan6 gaai1,路名
 富銀路,fu3 ngan4 lou6,路名
 富鍾高速,fu3 zung1 gou1 cuk1,路名
 富鍾高速公路,fu3 zung1 gou1 cuk1 gung1 lou6,路名
 富麗路,fu3 lai6 lou6,路名
+寓安里,jyu6 on1 lei5,路名
+寧富街,ning4 fu3 gaai1,路名
 寧波街,ning4 bo1 gaai1,路名
+寧泰路,ning4 taai3 lou6,路名
 寧遠橋,ning4 jyun5 kiu4,路名
+寧遠街,ning4 jyun5 gaai1,路名
+寨乪路,zaai6 kek6 lou6,路名
 寮盛路,liu4 sing6 lou6,路名
+寮肚橋,liu4 tou5 kiu4,路名
+寮肚路,liu4 tou5 lou6,路名
 寰宇路,waan4 jyu5 lou6,路名
+寶來街,bou2 loi4 gaai1,路名
 寶其利街,bou2 kei4 lei6 gaai1,路名
 寶勒巷,bou2 lak6 hong6,路名
+寶城街,bou2 sing4 gaai1,路名
 寶塔巷,bou2 taap3 hong6,路名
 寶安大道,bou2 on1 daai6 dou6,路名
 寶安路,bou2 on1 lou6,路名
 寶寧路,bou2 ning4 lou6,路名
+寶寧里,bou2 ning4 lei5,路名
 寶峰山隧道,bou2 fung1 saan1 seoi6 dou6,路名
 寶崗大道,bou2 gong1 daai6 dou6,路名
 寶崗路,bou2 gong1 lou6,路名
 寶康路,bou2 hong1 lou6,路名
+寶文街,bou2 man4 gaai1,路名
+寶昂路,bou2 ngong4 lou6,路名
 寶梓南路,bou2 zi2 naam4 lou6,路名
+寶梨街,bou2 lei4 gaai1,路名
+寶業街,bou2 jip6 gaai1,路名
 寶業路,bou2 jip6 lou6,路名
+寶樂坊,bou2 lok6 fong1,路名
 寶樹路,bou2 syu6 lou6,路名
+寶樹里,bou2 syu6 lei5,路名
 寶湖道,bou2 wu4 dou6,路名
+寶湖里,bou2 wu4 lei5,路名
 寶源南路,bou2 jyun4 naam4 lou6,路名
 寶源路,bou2 jyun4 lou6,路名
 寶漢直街,bou2 hon3 zik6 gaai1,路名
 寶灣路,bou2 waan1 lou6,路名
 寶珊道,bou2 saan1 dou6,路名
+寶珮街,bou2 pui3 gaai1,路名
+寶琳北路,bou2 lam4 bak1 lou6,路名
+寶琳南路,bou2 lam4 naam4 lou6,路名
 寶琳路,bou2 lam4 lou6,路名
+寶琳里,bou2 lam4 lei5,路名
 寶田一路,bou2 tin4 jat1 lou6,路名
 寶田路,bou2 tin4 lou6,路名
 寶盛路,bou2 sing6 lou6,路名
@@ -45714,11 +46361,20 @@ char,jyutping,category
 寶石湖路,bou2 sek6 wu4 lou6,路名
 寶石西路,bou2 sek6 sai1 lou6,路名
 寶石路,bou2 sek6 lou6,路名
+寶聯徑,bou2 lyun4 ging3,路名
 寶興路,bou2 hing1 lou6,路名
 寶華路,bou2 waa4 lou6,路名
+寶豐路,bou2 fung1 lou6,路名
 寶賢橋,bou2 jin4 kiu4,路名
+寶輪街,bou2 leon4 gaai1,路名
+寶運路,bou2 wan6 lou6,路名
 寶邑路,bou2 jap1 lou6,路名
+寶鄉坊,bou2 hoeng1 fong1,路名
+寶鄉橋,bou2 hoeng1 kiu4,路名
 寶鄉街,bou2 hoeng1 gaai1,路名
+寶鄉里,bou2 hoeng1 lei5,路名
+寶雅路,bou2 ngaa5 lou6,路名
+寶雲徑,bou2 wan4 ging3,路名
 寶雲道,bou2 wan4 dou6,路名
 寶靈街,bou2 ling4 gaai1,路名
 寶靈頓道,bou2 ling4 deon6 dou6,路名
@@ -45735,11 +46391,14 @@ char,jyutping,category
 將軍澳隧道公路,zoeng1 gwan1 ou3 seoi6 dou6 gung1 lou6,路名
 將軍路,zoeng1 gwan1 lou6,路名
 對衡道,deoi3 hang4 dou6,路名
+小冷水路,siu2 laang5 seoi2 lou6,路名
 小北路,siu2 bak1 lou6,路名
+小商路,siu2 soeng1 lou6,路名
 小坪路,siu2 ping4 lou6,路名
 小新巷,siu2 san1 hong6,路名
 小東營,siu2 dung1 jing4,路名
 小樓大道,siu2 lau4 daai6 dou6,路名
+小欖路,siu2 laam5 lou6,路名
 小沙河路,siu2 saa1 ho2 lou6,路名
 小沙河路,siu2 saa1 ho4 lou6,路名
 小洲路,siu2 zau1 lou6,路名
@@ -45750,25 +46409,82 @@ char,jyutping,category
 小虎大橋,siu2 fu2 daai6 kiu4,路名
 小西灣道,siu2 sai1 waan1 dou6,路名
 尖山隧道,zim1 saan1 seoi6 dou6,路名
+尖山隧道及沙田嶺隧道,zim1 saan1 seoi6 dou6 kap6 saa1 tin4 ling5 seoi6 dou6,路名
 尖彭路,zim1 paang4 lou6,路名
 尖澎路,zim1 paang4 lou6,路名
+尚業街,soeng6 jip6 gaai1,路名
 居寧路,geoi1 ning4 lou6,路名
+居賢坊,geoi1 jin4 fong1,路名
+居達街,geoi1 daat6 gaai1,路名
+居適街,geoi1 sik1 gaai1,路名
 屈地街,wat1 dei6 gaai1,路名
+屈臣道,wat1 san4 dou6,路名
+屋蘭士街,uk1 laan4 si6 gaai1,路名
+屋蘭士里,uk1 laan4 si6 lei5,路名
+屏信街,ping4 seon3 gaai1,路名
+屏健里,ping4 gin6 lei5,路名
+屏唐北街,ping4 tong4 bak1 gaai1,路名
+屏唐南街,ping4 tong4 naam4 gaai1,路名
+屏唐東街,ping4 tong4 dung1 gaai1,路名
+屏唐西街,ping4 tong4 sai1 gaai1,路名
+屏山南北路,ping4 saan1 naam4 bak1 lou6,路名
+屏山文物徑,ping4 saan1 man4 mat6 ging3,路名
+屏山里,ping4 saan1 lei5,路名
+屏康里,ping4 hong1 lei5,路名
 屏廈路,ping4 haa6 lou6,路名
+屏會街,ping4 wui6 gaai1,路名
+屏柏里,ping4 paak3 lei5,路名
+屏楊里,ping4 joeng4 lei5,路名
+屏福里,ping4 fuk1 lei5,路名
+屏竹里,ping4 zuk1 lei5,路名
+屏義路,ping4 ji6 lou6,路名
+屏興里,ping4 hing1 lei5,路名
+屏葵路,ping4 kwai4 lou6,路名
+展貿徑,zin2 mau6 ging3,路名
+屯仁街,tyun4 jan4 gaai1,路名
 屯公,tyun4 gung1,路名
+屯利街,tyun4 lei6 gaai1,路名
+屯匯街,tyun4 wui6 gaai1,路名
+屯合街,tyun4 hap6 gaai1,路名
+屯喜路,tyun4 hei2 lou6,路名
+屯安里,tyun4 on1 lei5,路名
+屯富路,tyun4 fu3 lou6,路名
+屯發路,tyun4 faat3 lou6,路名
+屯盛街,tyun4 sing6 gaai1,路名
+屯義街,tyun4 ji6 gaai1,路名
+屯興路,tyun4 hing1 lou6,路名
+屯貴路,tyun4 gwai3 lou6,路名
 屯赤,tyun4 cek3,路名
 屯門公路,tyun4 mun4 gung1 lou6,路名
 屯門繞道,tyun4 mun4 jiu2 dou6,路名
+屯門西繞道,tyun4 mun4 sai1 jiu2 dou6,路名
+屯門赤鱲角隧道公路,tyun4 mun4 cek3 laap6 gok3 seoi6 dou6 gung1 lou6,路名
 屯門鄉事會路,tyun4 mun4 hoeng1 si6 wui6 lou6,路名
+屯隆街,tyun4 lung4 gaai1,路名
+屯青里,tyun4 cing1 lei5,路名
+屯順街,tyun4 seon6 gaai1,路名
+山下路,saan1 haa6 lou6,路名
 山光道,saan1 gwong1 dou6,路名
+山咀村路,saan1 zeoi2 cyun1 lou6,路名
+山塘路,saan1 tong4 lou6,路名
+山寮路,saan1 liu4 lou6,路名
+山尾街,saan1 mei5 gaai1,路名
 山市街,saan1 si5 gaai1,路名
+山明街,saan1 ming4 gaai1,路名
+山村臺,saan1 cyun1 toi4,路名
 山村路,saan1 cyun1 lou6,路名
 山村道,saan1 cyun1 dou6,路名
 山東街,saan1 dung1 gaai1,路名
 山林道,saan1 lam4 dou6,路名
 山河路,saan1 ho4 lou6,路名
+山西街,saan1 sai1 gaai1,路名
+山谷道,saan1 guk1 dou6,路名
+山貝河東路,saan1 bui3 ho4 dung1 lou6,路名
+山貝路,saan1 bui3 lou6,路名
+山賢路,saan1 jin4 lou6,路名
 山道天橋,saan1 dou6 tin1 kiu4,路名
 山邊台,saan1 bin1 toi4,路名
+山頂爐峰自然步道,saan1 deng2 lou4 fung1 zi6 jin4 bou6 dou6,路名
 山頂道,saan1 deng2 dou6,路名
 岐山路,kei4 saan1 lou6,路名
 岐江道,kei4 gong1 dou6,路名
@@ -45787,17 +46503,35 @@ char,jyutping,category
 岳洲路,ngok6 zau1 lou6,路名
 峨北高速,ngo4 bak1 gou1 cuk1,路名
 峨北高速公路,ngo4 bak1 gou1 cuk1 gung1 lou6,路名
+峰霞道,fung1 haa4 dou6,路名
 峻泰路,zeon3 taai3 lou6,路名
+崇仁圍,sung4 jan4 wai4,路名
+崇仁街,sung4 jan4 gaai1,路名
+崇信街,sung4 seon3 gaai1,路名
+崇和徑,sung4 wo4 ging3,路名
+崇基路,sung4 gei1 lou6,路名
 崇安街,sung4 on1 gaai1,路名
+崇山街,sung4 saan1 gaai1,路名
 崇左繞城高速,sung4 zo2 jiu2 sing4 gou1 cuk1,路名
 崇左繞城高速公路,sung4 zo2 jiu2 sing4 gou1 cuk1 gung1 lou6,路名
+崇平街,sung4 ping4 gaai1,路名
+崇德圍,sung4 dak1 wai4,路名
+崇德街,sung4 dak1 gaai1,路名
+崇志街,sung4 zi3 gaai1,路名
+崇文街,sung4 man4 gaai1,路名
 崇文門大街,sung4 man4 mun4 daai6 gaai1,路名
+崇正路,sung4 zing3 lou6,路名
 崇水高速,sung4 seoi2 gou1 cuk1,路名
 崇水高速公路,sung4 seoi2 gou1 cuk1 gung1 lou6,路名
 崇潔街,sung4 git3 gaai1,路名
+崇耀街,sung4 jiu6 gaai1,路名
+崇華街,sung4 waa4 gaai1,路名
+崇賢里,sung4 jin4 lei5,路名
+崇齡街,sung4 ling4 gaai1,路名
 崖門大橋,ngaai4 mun4 daai6 kiu4,路名
 崗心路,gong1 sam1 lou6,路名
 崗東路,gong1 dung1 lou6,路名
+崗背街,gong1 bui3 gaai1,路名
 崗背路,gong1 bui3 lou6,路名
 崗西路,gong1 sai1 lou6,路名
 崗貝路,gong1 bui3 lou6,路名
@@ -45806,6 +46540,8 @@ char,jyutping,category
 崗頭大街,gong1 tau4 daai6 gaai1,路名
 崙頭路,leon4 tau4 lou6,路名
 崙頭隧道,leon4 tau4 seoi6 dou6,路名
+嵐霞路,laam4 haa4 lou6,路名
+嶂上郊遊徑,zoeng3 soeng6 gaau1 jau4 ging3,路名
 嶺光街,ling5 gwong1 gaai1,路名
 嶺南大道,ling5 naam4 daai6 dou6,路名
 嶺南路,ling5 naam4 lou6,路名
@@ -45815,18 +46551,23 @@ char,jyutping,category
 嶺雲路,ling5 wan4 lou6,路名
 嶼南道,zeoi6 naam4 dou6,路名
 川龍街,cyun1 lung4 gaai1,路名
+巡撫街,ceon4 fu2 gaai1,路名
+工廠街,gung1 cong2 gaai1,路名
 工業八路,gung1 jip6 baat3 lou6,路名
 工業大道,gung1 jip6 daai6 dou6,路名
 工業大道中,gung1 jip6 daai6 dou6 zung1,路名
 工業大道北,gung1 jip6 daai6 dou6 bak1,路名
 工業大道南,gung1 jip6 daai6 dou6 naam4,路名
+工業街,gung1 jip6 gaai1,路名
 工業西路,gung1 jip6 sai1 lou6,路名
 工業路,gung1 jip6 lou6,路名
 工發路,gung1 faat3 lou6,路名
 工農路,gung1 nung4 lou6,路名
 左堂欄尾,zo2 tong4 laan4 mei5,路名
 巧明街,haau2 ming4 gaai1,路名
+巧翔街,haau2 coeng4 gaai1,路名
 差館上街,caai1 gun2 soeng6 gaai1,路名
+差館街,caai1 gun2 gaai1,路名
 差館里,caai1 gun2 lei5,路名
 己連拿利,gei2 lin4 naa4 lei6,路名
 巴丙頓道,baa1 bing2 deon6 dou6,路名
@@ -45836,10 +46577,12 @@ char,jyutping,category
 巴波沙大馬路,baa1 bo1 saa1 daai6 maa5 lou6,路名
 巴素打爾古街,baa1 sou3 daa2 ji5 gu2 gaai1,路名
 巴色道,baa1 sik1 dou6,路名
+巴芬道,baa1 fan1 dou6,路名
 巴路士街,baa1 lou6 si6 gaai1,路名
 巴馬聯絡線高速公路,baa1 maa5 lyun4 lok3 sin3 gou1 cuk1 gung1 lou6,路名
 市南大道,si5 naam4 daai6 dou6,路名
 市南路,si5 naam4 lou6,路名
+市場街,si5 coeng4 gaai1,路名
 市場路,si5 coeng4 lou6,路名
 市廣路,si5 gwong2 lou6,路名
 市新公路,si5 san1 gung1 lou6,路名
@@ -45848,36 +46591,61 @@ char,jyutping,category
 市橋大橋,si5 kiu4 daai6 kiu4,路名
 市蓮路,si5 lin4 lou6,路名
 布力徑,bou3 lik6 ging3,路名
+布力架街,bou3 lik6 gaa3 gaai1,路名
 布吉路,bou3 gat1 lou6,路名
 布坂道,bou3 baan2 dou6,路名
 布嶺路,bou3 ling5 lou6,路名
 布心路,bou3 sam1 lou6,路名
+布思道,bou3 si1 dou6,路名
 布拉干薩街,bou3 laai1 gon1 saat3 gaai1,路名
+布朗街,bou3 long5 gaai1,路名
 布沙路,bou3 saa1 lou6,路名
 布瀾路,bou3 laan4 lou6,路名
+布袋澳村路,bou3 doi6 ou3 cyun1 lou6,路名
 布龍路,bou3 lung4 lou6,路名
+帆船街,faan4 syun4 gaai1,路名
 希慎道,hei1 san6 dou6,路名
 希雲街,hei1 wan4 gaai1,路名
 帝景北路,dai3 ging2 bak1 lou6,路名
 帶河路,daai3 ho4 lou6,路名
+常健街,soeng4 gin6 gaai1,路名
 常和街,soeng4 wo4 gaai1,路名
+常安街,soeng4 on1 gaai1,路名
+常富街,soeng4 fu3 gaai1,路名
+常寧路,soeng4 ning4 lou6,路名
 常平北環路,soeng4 ping4 bak1 waan4 lou6,路名
+常平街,soeng4 ping4 gaai1,路名
+常康街,soeng4 hong1 gaai1,路名
+常怡道,soeng4 ji4 dou6,路名
+常怡道天橋,soeng4 ji4 dou6 tin1 kiu4,路名
 常悅道,soeng4 jyut6 dou6,路名
+常樂街,soeng4 lok6 gaai1,路名
 常盛街,soeng4 sing6 gaai1,路名
+常興街,soeng4 hing1 gaai1,路名
+常茂街,soeng4 mau6 gaai1,路名
+常達街,soeng4 daat6 gaai1,路名
 干德道,gon1 dak1 dou6,路名
 干諾道,gon1 nok6 dou6,路名
 干諾道中,gon1 nok6 dou6 zung1,路名
 干諾道西,gon1 nok6 dou6 sai1,路名
+干諾道西天橋,gon1 nok6 dou6 sai1 tin1 kiu4,路名
 平南三橋,ping4 naam4 saam1 kiu4,路名
 平吉大道,ping4 gat1 daai6 dou6,路名
 平安大道,ping4 on1 daai6 dou6,路名
+平定道,ping4 ding6 dou6,路名
+平定道東,ping4 ding6 dou6 dung1,路名
 平山路,ping4 saan1 lou6,路名
+平成里,ping4 sing4 lei5,路名
 平月路,ping4 jyut6 lou6,路名
 平步大道,ping4 bou6 daai6 dou6,路名
 平江路,ping4 gong1 lou6,路名
 平沙蛤乸田路,ping4 saa1 gaap3 naa2 tin4 lou6,路名
+平治街,ping4 zi6 gaai1,路名
+平洲環島郊遊徑,ping4 zau1 waan4 dou2 gaau1 jau4 ging3,路名
 平湖大街,ping4 wu4 daai6 gaai1,路名
 平湖大道,ping4 wu4 daai6 dou6,路名
+平瀾街,ping4 laan4 gaai1,路名
+平田街,ping4 tin4 gaai1,路名
 平石路,ping4 sek6 lou6,路名
 平福路,ping4 fuk1 lou6,路名
 平興高速,ping4 hing1 gou1 cuk1,路名
@@ -45887,36 +46655,76 @@ char,jyutping,category
 平順東路,ping4 seon6 dung1 lou6,路名
 平順路,ping4 seon6 lou6,路名
 平龍路,ping4 lung4 lou6,路名
+年明路,nin4 ming4 lou6,路名
+年春街,nin4 ceon1 gaai1,路名
+年華路,nin4 waa4 lou6,路名
+年豐路,nin4 fung1 lou6,路名
+幸祥街,hang6 coeng4 gaai1,路名
+幸福街,hang6 fuk1 gaai1,路名
+幸運道,hang6 wan6 dou6,路名
 幻想道,waan6 soeng2 dou6,路名
 幽蘭路,jau1 laan4 lou6,路名
 庇利街,bei3 lei6 gaai1,路名
+庇利金街,bei3 lei6 gam1 gaai1,路名
 庇山耶街,bei3 saan1 je4 gaai1,路名
 府前路,fu2 cin4 lou6,路名
+庭和里,ting4 wo4 lei5,路名
+康健路,hong1 gin6 lou6,路名
+康利道,hong1 lei6 dou6,路名
 康南路,hong1 naam4 lou6,路名
 康和里,hong1 wo4 lei5,路名
 康城路,hong1 sing4 lou6,路名
 康安街,hong1 on1 gaai1,路名
+康定路,hong1 ding6 lou6,路名
+康富路,hong1 fu3 lou6,路名
 康寧路,hong1 ning4 lou6,路名
 康寧道,hong1 ning4 dou6,路名
+康寶路,hong1 bou2 lou6,路名
 康山道,hong1 saan1 dou6,路名
+康山道天橋,hong1 saan1 dou6 tin1 kiu4,路名
+康平街,hong1 ping4 gaai1,路名
+康年徑,hong1 nin4 ging3,路名
+康強街,hong1 koeng4 gaai1,路名
+康德道,hong1 dak1 dou6,路名
+康愉街,hong1 jyu6 gaai1,路名
+康景街,hong1 ging2 gaai1,路名
+康村路,hong1 cyun1 lou6,路名
+康柏徑,hong1 paak3 ging3,路名
+康柏郊遊徑,hong1 paak3 gaau1 jau4 ging3,路名
+康業街,hong1 jip6 gaai1,路名
+康榮徑,hong1 wing4 ging3,路名
+康樂園路,hong1 lok6 jyun4 lou6,路名
 康樂廣場,hong1 lok6 gwong2 coeng4,路名
 康樂街,hong1 lok6 gaai1,路名
+康樂西路,hong1 lok6 sai1 lou6,路名
 康樂路,hong1 lok6 lou6,路名
+康民街,hong1 man4 gaai1,路名
+康泰徑,hong1 taai3 ging3,路名
 康王中路,hong1 wong4 zung1 lou6,路名
 康王北路,hong1 wong4 bak1 lou6,路名
 康王南路,hong1 wong4 naam4 lou6,路名
 康王路,hong1 wong4 lou6,路名
 康王路隧道,hong1 wong4 lou6 seoi6 dou6,路名
+康盛街,hong1 sing6 gaai1,路名
+康祥街,hong1 coeng4 gaai1,路名
+康福臺,hong1 fuk1 toi4,路名
 康苑路,hong1 jyun2 lou6,路名
+康莊道,hong1 zong1 dou6,路名
 康華路,hong1 waa4 lou6,路名
 康衛路,hong1 wai6 lou6,路名
+康輝路,hong1 fai1 lou6,路名
+康運徑,hong1 wan6 ging3,路名
+康達徑,hong1 daat6 ging3,路名
 康陵路,hong1 ling4 lou6,路名
+庸園路,jung4 jyun4 lou6,路名
+廈尾路,haa6 mei5 lou6,路名
 廈村路,haa6 cyun1 lou6,路名
 廈蓉高速,haa6 jung4 gou1 cuk1,路名
 廈蓉高速公路,haa6 jung4 gou1 cuk1 gung1 lou6,路名
 廈門街,haa6 mun4 gaai1,路名
 廟前直街,miu2 cin4 zik6 gaai1,路名
 廟前西街,miu2 cin4 sai1 gaai1,路名
+廟崗街,miu2 gong1 gaai1,路名
 廣三高速,gwong2 saam1 gou1 cuk1,路名
 廣三高速公路,gwong2 saam1 gou1 cuk1 gung1 lou6,路名
 廣中江高速,gwong2 zung1 gong1 gou1 cuk1,路名
@@ -45935,11 +46743,13 @@ char,jyutping,category
 廣佛高速,gwong2 fat6 gou1 cuk1,路名
 廣佛高速公路,gwong2 fat6 gou1 cuk1 gung1 lou6,路名
 廣利路,gwong2 lei6 lou6,路名
+廣利道,gwong2 lei6 dou6,路名
 廣南快速路,gwong2 naam4 faai3 cuk1 lou6,路名
 廣南東路,gwong2 naam4 dung1 lou6,路名
 廣台高速,gwong2 toi4 gou1 cuk1,路名
 廣台高速公路,gwong2 toi4 gou1 cuk1 gung1 lou6,路名
 廣和路,gwong2 wo4 lou6,路名
+廣善街,gwong2 sin6 gaai1,路名
 廣園中路,gwong2 jyun4 zung1 lou6,路名
 廣園大橋,gwong2 jyun4 daai6 kiu4,路名
 廣園快速路,gwong2 jyun4 faai3 cuk1 lou6,路名
@@ -45979,6 +46789,7 @@ char,jyutping,category
 廣德路,gwong2 dak1 lou6,路名
 廣惠高速,gwong2 wai6 gou1 cuk1,路名
 廣惠高速公路,gwong2 wai6 gou1 cuk1 gung1 lou6,路名
+廣成街,gwong2 sing4 gaai1,路名
 廣成路,gwong2 sing4 lou6,路名
 廣播道,gwong2 bo3 dou6,路名
 廣新路,gwong2 san1 lou6,路名
@@ -45997,6 +46808,7 @@ char,jyutping,category
 廣東高速公路,gwong2 dung1 gou1 cuk1 gung1 lou6,路名
 廣梧高速,gwong2 ng4 gou1 cuk1,路名
 廣梧高速公路,gwong2 ng4 gou1 cuk1 gung1 lou6,路名
+廣榮里,gwong2 wing4 lei5,路名
 廣汕三路,gwong2 saan3 saam1 lou6,路名
 廣汕公路,gwong2 saan3 gung1 lou6,路名
 廣河高速,gwong2 ho4 gou1 cuk1,路名
@@ -46031,6 +46843,9 @@ char,jyutping,category
 廣珠西線高速公路,gwong2 zyu1 sai1 sin3 gou1 cuk1 gung1 lou6,路名
 廣珠高速,gwong2 zyu1 gou1 cuk1,路名
 廣珠高速公路,gwong2 zyu1 gou1 cuk1 gung1 lou6,路名
+廣田街,gwong2 tin4 gaai1,路名
+廣福坊,gwong2 fuk1 fong1,路名
+廣福橋,gwong2 fuk1 kiu4,路名
 廣福道,gwong2 fuk1 dou6,路名
 廣紙路,gwong2 zi2 lou6,路名
 廣聯路,gwong2 lyun4 lou6,路名
@@ -46046,10 +46861,12 @@ char,jyutping,category
 廣衛路,gwong2 wai6 lou6,路名
 廣西高速,gwong2 sai1 gou1 cuk1,路名
 廣西高速公路,gwong2 sai1 gou1 cuk1 gung1 lou6,路名
+廣豐里,gwong2 fung1 lei5,路名
 廣賀高速,gwong2 ho6 gou1 cuk1,路名
 廣賀高速公路,gwong2 ho6 gou1 cuk1 gung1 lou6,路名
 廣連高速,gwong2 lin4 gou1 cuk1,路名
 廣連高速公路,gwong2 lin4 gou1 cuk1 gung1 lou6,路名
+廣進街,gwong2 zeon3 gaai1,路名
 廣達大道,gwong2 daat6 daai6 dou6,路名
 廣陳路,gwong2 can4 lou6,路名
 廣雅路,gwong2 ngaa5 lou6,路名
@@ -46058,67 +46875,134 @@ char,jyutping,category
 廣韶高速公路,gwong2 siu4 gou1 cuk1 gung1 lou6,路名
 廣黎路,gwong2 lai4 lou6,路名
 廣龍路,gwong2 lung4 lou6,路名
+延坪道,jin4 ping4 dou6,路名
 延文禮士道,jin4 man4 lai5 si6 dou6,路名
 延芳路,jin4 fong1 lou6,路名
+建國街,gin3 gwok3 gaai1,路名
 建國路,gin3 gwok3 lou6,路名
+建基街,gin3 gei1 gaai1,路名
 建基路,gin3 gei1 lou6,路名
+建安街,gin3 on1 gaai1,路名
+建德街,gin3 dak1 gaai1,路名
 建政路,gin3 zing3 lou6,路名
 建文路,gin3 man4 lou6,路名
 建新路,gin3 san1 lou6,路名
+建旺街,gin3 wong6 gaai1,路名
+建旺里,gin3 wong6 lei5,路名
+建業街,gin3 jip6 gaai1,路名
 建業路,gin3 jip6 lou6,路名
+建榮街,gin3 wing4 gaai1,路名
+建榮里,gin3 wing4 lei5,路名
+建樂街,gin3 lok6 gaai1,路名
+建泰街,gin3 taai3 gaai1,路名
+建灣街,gin3 waan1 gaai1,路名
+建發街,gin3 faat3 gaai1,路名
+建發里,gin3 faat3 lei5,路名
+建盛里,gin3 sing6 lei5,路名
+建群街,gin3 kwan4 gaai1,路名
+建翔街,gin3 coeng4 gaai1,路名
+建華街,gin3 waa4 gaai1,路名
 建華路,gin3 waa4 lou6,路名
 建裕路,gin3 jyu6 lou6,路名
 建設六馬路,gin3 cit3 luk6 maa5 lou6,路名
 建設大街,gin3 cit3 daai6 gaai1,路名
 建設路,gin3 cit3 lou6,路名
+建豐街,gin3 fung1 gaai1,路名
+建隆街,gin3 lung4 gaai1,路名
 建雲路,gin3 wan4 lou6,路名
+張保仔古道,zoeng1 bou2 zai2 gu2 dou6,路名
+強業街,koeng4 jip6 gaai1,路名
 弼街,bat6 gaai1,路名
+彌勒山郊遊徑,nei4 lak6 saan1 gaau1 jau4 ging3,路名
 彌敦道,nei4 deon1 dou6,路名
+彞倫街,ji4 leon4 gaai1,路名
 彩園路,coi2 jyun4 lou6,路名
+彩明街,coi2 ming4 gaai1,路名
+彩暉街,coi2 fai1 gaai1,路名
 彩榮路,coi2 wing4 lou6,路名
+彩榮里,coi2 wing4 lei5,路名
+彩沙街,coi2 saa1 gaai1,路名
 彩濱路,coi2 ban1 lou6,路名
 彩田路,coi2 tin4 lou6,路名
+彩發街,coi2 faat3 gaai1,路名
+彩盛里,coi2 sing6 lei5,路名
+彩石道,coi2 sek6 dou6,路名
+彩石里,coi2 sek6 lei5,路名
+彩禧路,coi2 hei1 lou6,路名
+彩竹街,coi2 zuk1 gaai1,路名
 彩興路,coi2 hing1 lou6,路名
+彩興里,coi2 hing1 lei5,路名
 彩虹交匯處,coi2 hung4 gaau1 wui6 cyu3,路名
 彩虹大橋,coi2 hung4 daai6 kiu4,路名
 彩虹嶺隧道,coi2 hung4 ling5 seoi6 dou6,路名
 彩虹街,coi2 hung4 gaai1,路名
 彩虹路,coi2 hung4 lou6,路名
 彩虹道,coi2 hung4 dou6,路名
+彩蝶街,coi2 dip6 gaai1,路名
+彩雲道,coi2 wan4 dou6,路名
 彩霞道,coi2 haa4 dou6,路名
+彩順街,coi2 seon6 gaai1,路名
+彩頤里,coi2 ji4 lei5,路名
 彩頻路,coi2 pan4 lou6,路名
+彩鳳徑,coi2 fung6 ging3,路名
 彬芳大道,ban1 fong1 daai6 dou6,路名
 彭城路,paang4 sing4 lou6,路名
+影業路,jing2 jip6 lou6,路名
 律倫街,leot6 leon4 gaai1,路名
 後海大道,hau6 hoi2 daai6 dou6,路名
 後海濱路,hau6 hoi2 ban1 lou6,路名
 後街路,hau6 gaai1 lou6,路名
 徐福路,ceoi4 fuk1 lou6,路名
+徑口路,ging3 hau2 lou6,路名
+徑口里,ging3 hau2 lei5,路名
+得利街,dak1 lei6 gaai1,路名
 得勝馬路,dak1 sing3 maa5 lou6,路名
+得基街,dak1 gei1 gaai1,路名
+得寶街,dak1 bou2 gaai1,路名
+得怡街,dak1 ji4 gaai1,路名
+得榮街,dak1 wing4 gaai1,路名
 從化大橋,cung4 faa3 daai6 kiu4,路名
 從荔路,cung4 lai6 lou6,路名
 從莞深高速,cung4 gun2 sam1 gou1 cuk1,路名
 從莞深高速公路,cung4 gun2 sam1 gou1 cuk1 gung1 lou6,路名
 復康徑,fuk6 hong1 ging3,路名
+德仁街,dak1 jan4 gaai1,路名
 德勝西路,dak1 sing3 sai1 lou6,路名
 德勝路,dak1 sing3 lou6,路名
+德厚街,dak1 hau6 gaai1,路名
+德士古交匯處,dak1 si6 gu2 gaau1 wui6 cyu3,路名
 德士古道,dak1 si6 gu2 dou6,路名
+德士古道北,dak1 si6 gu2 dou6 bak1,路名
+德士古道天橋,dak1 si6 gu2 dou6 tin1 kiu4,路名
 德安新街,dak1 on1 san1 gaai1,路名
 德安街,dak1 on1 gaai1,路名
+德定街,dak1 ding6 gaai1,路名
 德己立街,dak1 gei2 laap6 gaai1,路名
+德康街,dak1 hong1 gaai1,路名
 德康路,dak1 hong1 lou6,路名
 德忌利士巷,dak1 gei6 lei6 si6 hong6,路名
+德忌利士街,dak1 gei6 lei6 si6 gaai1,路名
+德成街,dak1 sing4 gaai1,路名
 德政中路,dak1 zing3 zung1 lou6,路名
 德政北路,dak1 zing3 bak1 lou6,路名
 德政南路,dak1 zing3 naam4 lou6,路名
+德政圍,dak1 zing3 wai4,路名
 德政路,dak1 zing3 lou6,路名
+德昌街,dak1 coeng1 gaai1,路名
+德昌里,dak1 coeng1 lei5,路名
 德星路,dak1 sing1 lou6,路名
+德業街,dak1 jip6 gaai1,路名
 德民街,dak1 man4 gaai1,路名
 德民路,dak1 man4 lou6,路名
 德泰路,dak1 taai3 lou6,路名
+德海街,dak1 hoi2 gaai1,路名
+德田街,dak1 tin4 gaai1,路名
 德立街,dak1 laap6 gaai1,路名
 德興大橋,dak1 hing1 daai6 kiu4,路名
+德興街,dak1 hing1 gaai1,路名
 德興路,dak1 hing1 lou6,路名
+德華街,dak1 waa4 gaai1,路名
+德豐街,dak1 fung1 gaai1,路名
 德賢路,dak1 jin4 lou6,路名
 德輔道,dak1 fu6 dou6,路名
 德輔道中,dak1 fu6 dou6 zung1,路名
@@ -46130,39 +47014,85 @@ char,jyutping,category
 必列者士街,bit1 lit6 ze2 si6 gaai1,路名
 必嘉街,bit1 gaa1 gaai1,路名
 必發道,bit1 faat3 dou6,路名
+忌利文道,gei6 lei6 man4 dou6,路名
+志和街,zi3 wo4 gaai1,路名
+志士達道,zi3 si6 daat6 dou6,路名
+志昂路,zi3 ngong4 lou6,路名
+志明橋,zi3 ming4 kiu4,路名
+志蓮道,zi3 lin4 dou6,路名
 志誠大道,zi3 sing4 daai6 dou6,路名
+志輝徑,zi3 fai1 ging3,路名
+忠信街,zung1 seon3 gaai1,路名
 忠孝街,zung1 haau3 gaai1,路名
+忠民街,zung1 man4 gaai1,路名
+忠義街,zung1 ji6 gaai1,路名
 快子路,faai3 zi2 lou6,路名
 快富街,faai3 fu3 gaai1,路名
 快環,faai3 waan4,路名
+念祖街,nim6 zou2 gaai1,路名
+怡南路,ji4 naam4 lou6,路名
 怡和街,ji4 wo4 gaai1,路名
 怡安路,ji4 on1 lou6,路名
 怡居路,ji4 geoi1 lou6,路名
+怡康街,ji4 hong1 gaai1,路名
+怡成坊,ji4 sing4 fong1,路名
 怡新路,ji4 san1 lou6,路名
 怡景路,ji4 ging2 lou6,路名
 怡景道,ji4 ging2 dou6,路名
+怡東路,ji4 dung1 lou6,路名
+怡樂街,ji4 lok6 gaai1,路名
 怡樂路,ji4 lok6 lou6,路名
+怡泰街,ji4 taai3 gaai1,路名
 怡海路,ji4 hoi2 lou6,路名
+怡盛街,ji4 sing6 gaai1,路名
+怡盛里,ji4 sing6 lei5,路名
+怡豐街,ji4 fung1 gaai1,路名
 怡豐路,ji4 fung1 lou6,路名
+怡雅路,ji4 ngaa5 lou6,路名
+怡順街,ji4 seon6 gaai1,路名
 急庇利街,gap1 bei3 lei6 gaai1,路名
+恆信街,hang4 seon3 gaai1,路名
+恆健街,hang4 gin6 gaai1,路名
+恆光街,hang4 gwong1 gaai1,路名
 恆宇路,hang4 jyu5 lou6,路名
+恆安街,hang4 on1 gaai1,路名
 恆安路,hang4 on1 lou6,路名
+恆富街,hang4 fu3 gaai1,路名
+恆康街,hang4 hong1 gaai1,路名
+恆德街,hang4 dak1 gaai1,路名
+恆明街,hang4 ming4 gaai1,路名
+恆智街,hang4 zi3 gaai1,路名
+恆業街,hang4 jip6 gaai1,路名
+恆泰路,hang4 taai3 lou6,路名
 恆福路,hang4 fuk1 lou6,路名
+恆耀街,hang4 jiu6 gaai1,路名
+恆貴街,hang4 gwai3 gaai1,路名
+恆輝街,hang4 fai1 gaai1,路名
+恆錦街,hang4 gam2 gaai1,路名
+恒城街,hang4 sing4 gaai1,路名
 恤孤院路,seot1 gu1 jyun2 lou6,路名
 恩寧路,jan1 ning4 lou6,路名
 恩平道,jan1 ping4 dou6,路名
 悅成路,jyut6 sing4 lou6,路名
+悅海街,jyut6 hoi2 gaai1,路名
 悅興路,jyut6 hing1 lou6,路名
+悠安街,jau4 on1 gaai1,路名
+悠定街,jau4 ding6 gaai1,路名
+悠麗路,jau4 lai6 lou6,路名
 情侶中路,cing4 leoi5 zung1 lou6,路名
 情侶北路,cing4 leoi5 bak1 lou6,路名
 情侶南路,cing4 leoi5 naam4 lou6,路名
 情侶路,cing4 leoi5 lou6,路名
+惇裕路,deon1 jyu6 lou6,路名
+惠亨街,wai6 hang1 gaai1,路名
+惠安街,wai6 on1 gaai1,路名
 惠州大橋,wai6 zau1 daai6 kiu4,路名
 惠州大道,wai6 zau1 daai6 dou6,路名
 惠州稔平環島高速公路,wai6 zau1 nam5 ping4 waan4 dou2 gou1 cuk1 gung1 lou6,路名
 惠愛大街,wai6 oi3 daai6 gaai1,路名
 惠愛東路,wai6 oi3 dung1 lou6,路名
 惠東大道,wai6 dung1 daai6 dou6,路名
+惠東路,wai6 dung1 lou6,路名
 惠民路,wai6 man4 lou6,路名
 惠江高速,wai6 gong1 gou1 cuk1,路名
 惠江高速公路,wai6 gong1 gou1 cuk1 gung1 lou6,路名
@@ -46178,39 +47108,72 @@ char,jyutping,category
 惠福西路,wai6 fuk1 sai1 lou6,路名
 惠福路,wai6 fuk1 lou6,路名
 惠福道,wai6 fuk1 dou6,路名
+惠華街,wai6 waa4 gaai1,路名
+惠風街,wai6 fung1 gaai1,路名
 惠鹽高速,wai6 jim4 gou1 cuk1,路名
 惠鹽高速公路,wai6 jim4 gou1 cuk1 gung1 lou6,路名
+愉景灣道,jyu4 ging2 waan1 dou6,路名
 愉景灣隧道,jyu4 ging2 waan1 seoi6 dou6,路名
 愕街,ngok6 gaai1,路名
 愛丁堡廣場,oi3 ding1 bou2 gwong2 coeng4,路名
+愛信道,oi3 seon3 dou6,路名
+愛勇街,oi3 jung5 gaai1,路名
+愛勤道,oi3 kan4 dou6,路名
 愛南路,oi3 naam4 lou6,路名
 愛國路,oi3 gwok3 lou6,路名
+愛德街,oi3 dak1 gaai1,路名
+愛德里,oi3 dak1 lei5,路名
+愛明里,oi3 ming4 lei5,路名
 愛晨徑,oi3 san4 ging3,路名
+愛景街,oi3 ging2 gaai1,路名
 愛榕路,oi3 jung4 lou6,路名
+愛民街,oi3 man4 gaai1,路名
 愛民路,oi3 man4 lou6,路名
+愛禮街,oi3 lai5 gaai1,路名
+愛禮里,oi3 lai5 lei5,路名
 愛秩序灣道,oi3 dit6 zeoi6 waan1 dou6,路名
 愛秩序街,oi3 dit6 zeoi6 gaai1,路名
 愛群道,oi3 kwan4 dou6,路名
+愛義街,oi3 ji6 gaai1,路名
 愛華路,oi3 waa4 lou6,路名
+愛賢街,oi3 jin4 gaai1,路名
 慈雲山道,ci4 wan4 saan1 dou6,路名
 慕拉士大馬路,mou6 laa1 si2 daai6 maa5 lou6,路名
 慕拉士大馬路,mou6 laa1 si6 daai6 maa5 lou6,路名
+慕禮道,mou6 lai5 dou6,路名
 慧學路,wai6 hok6 lou6,路名
+慧翠道,wai6 ceoi3 dou6,路名
 慶宏路,hing3 wang4 lou6,路名
+慶平路,hing3 ping4 lou6,路名
+慶徑石路,hing3 ging3 sek6 lou6,路名
 慶新路,hing3 san1 lou6,路名
 慶東街,hing3 dung1 gaai1,路名
 慶槎路,hing3 caa4 lou6,路名
 慶歌路,hing3 go1 lou6,路名
 慶沙路,hing3 saa1 lou6,路名
+慶田街,hing3 tin4 gaai1,路名
 慶豐市場路,hing3 fung1 si5 coeng4 lou6,路名
 慶豐牌坊路,hing3 fung1 paai4 fong1 lou6,路名
 慶豐路,hing3 fung1 lou6,路名
+慶雲街,hing3 wan4 gaai1,路名
 應元路,jing3 jyun4 lou6,路名
+懷仁街,waai4 jan4 gaai1,路名
+懷善街,waai4 sin6 gaai1,路名
+懷德里,waai4 dak1 lei5,路名
+懷惠道,waai4 wai6 dou6,路名
+懷義街,waai4 ji6 gaai1,路名
 戀愛巷,lyun2 oi3 hong6,路名
+成全路,sing4 cyun4 lou6,路名
 成功路,sing4 gung1 lou6,路名
+成和坊,sing4 wo4 fong1,路名
 成和道,sing4 wo4 dou6,路名
+成安街,sing4 on1 gaai1,路名
 成業大道,sing4 jip6 daai6 dou6,路名
+成業街,sing4 jip6 gaai1,路名
+成興街,sing4 hing1 gaai1,路名
+成運路,sing4 wan6 lou6,路名
 成都道,sing4 dou1 dou6,路名
+戲院街,hei3 jyun2 gaai1,路名
 戲院里,hei3 jyun2 lei5,路名
 戴亞街,daai3 aa3 gaai1,路名
 手肘里,sau2 zau2 lei5,路名
@@ -46219,16 +47182,31 @@ char,jyutping,category
 打磚坪街,daa2 zyun1 ping4 gaai1,路名
 打磨廠街,daa2 mo4 cong2 gaai1,路名
 打纜圍,daa2 laam6 wai4,路名
+打蠔墩路,daa2 hou4 deon1 lou6,路名
 打鼓嶺道,daa2 gu2 leng5 dou6,路名
 托兒所巷,tok3 ji4 so2 hong6,路名
+批發市場街,pai1 faat3 si5 coeng4 gaai1,路名
+承佑街,sing4 jau6 gaai1,路名
 承啓道,sing4 kai2 dou6,路名
+承富里,sing4 fu3 lei5,路名
+承恩里,sing4 jan1 lei5,路名
+承昌道,sing4 coeng1 dou6,路名
+承景街,sing4 ging2 gaai1,路名
+承裕里,sing4 jyu6 lei5,路名
 承豐道,sing4 fung1 dou6,路名
+承豐里,sing4 fung1 lei5,路名
 抗戰路,kong3 zin3 lou6,路名
 抗英大街,kong3 jing1 daai6 gaai1,路名
+担杆山交匯處,daam1 gon1 saan1 gaau1 wui6 cyu3,路名
+担杆山路,daam1 gon1 saan1 lou6,路名
+担杆莆街,daam1 gon1 pou4 gaai1,路名
+担竿洲路,daam3 gon1 zau1 lou6,路名
+拔子窩街,bat6 zi2 wo1 gaai1,路名
 招商東路,ziu1 soeng1 dung1 lou6,路名
 招商路,ziu1 soeng1 lou6,路名
 拱形馬路,gung2 jing4 maa5 lou6,路名
 振明路,zan3 ming4 lou6,路名
+振榮街,zan3 wing4 gaai1,路名
 振海路,zan3 hoi2 lou6,路名
 振環路,zan3 waan4 lou6,路名
 振興公路,zan3 hing1 gung1 lou6,路名
@@ -46236,51 +47214,88 @@ char,jyutping,category
 振華道,zan3 waa4 dou6,路名
 挹翠路,jap1 ceoi3 lou6,路名
 捷進路,zit6 zeon3 lou6,路名
+掃管埔南北連接道,sou3 gun2 bou3 naam4 bak1 lin4 zip3 dou6,路名
+掃管埔路,sou3 gun2 bou3 lou6,路名
+掃管笏村路,sou3 gun2 fat1 cyun1 lou6,路名
+掃管笏路,sou3 gun2 fat1 lou6,路名
+排頭街,paai4 tau4 gaai1,路名
+接駁黃龍坑道的通路,zip3 bok3 wong4 lung4 haang1 dou6 dik1 tung1 lou6,路名
 提督街,tai4 duk1 gaai1,路名
 提督馬路,tai4 duk1 maa5 lou6,路名
+插桅杆街,caap3 wai4 gon1 gaai1,路名
 揭博高速,kit3 bok3 gou1 cuk1,路名
 揭博高速公路,kit3 bok3 gou1 cuk1 gung1 lou6,路名
 揭海公路,kit3 hoi2 gung1 lou6,路名
 揭陽大橋,kit3 joeng4 daai6 kiu4,路名
 揭陽大道,kit3 joeng4 daai6 dou6,路名
 摩利臣街,mo1 lei6 san4 gaai1,路名
+摩星嶺徑,mo1 sing1 leng5 ging3,路名
 摩星嶺道,mo1 sing1 leng5 dou6,路名
 摩理臣山道,mo1 lei5 san4 saan1 dou6,路名
 摩羅廟交加街,mo1 lo1 miu2 gaau1 gaa1 gaai1,路名
 摩羅廟街,mo1 lo1 miu2 gaai1,路名
 摩羅街,mo1 lo1 gaai1,路名
+摩頓台天橋,mo1 deon6 toi4 tin1 kiu4,路名
 摩頓臺,mo1 deon6 toi4,路名
 擁軍路,jung2 gwan1 lou6,路名
+擊壤路,gik1 joeng6 lou6,路名
 擔竿山交匯處,daam1 gon1 saan1 gaau1 wui6 cyu3,路名
 擔竿山路,daam1 gon1 saan1 lou6,路名
+擴業街,kwong3 jip6 gaai1,路名
 攬月路,laam5 jyut6 lou6,路名
+攸壆路,jau4 bok3 lou6,路名
+攸田東路,jau4 tin4 dung1 lou6,路名
+攸田西路,jau4 tin4 sai1 lou6,路名
 政民路,zing3 man4 lou6,路名
 政清路,zing3 cing1 lou6,路名
 政通路,zing3 tung1 lou6,路名
 救世軍街,gau3 sai3 gwan1 gaai1,路名
+教堂街,gaau3 tong2 gaai1,路名
 教師里,gaau3 si1 lei5,路名
 教育中路,gaau3 juk6 zung1 lou6,路名
 教育路,gaau3 juk6 lou6,路名
+散石灣路,saan3 sek6 waan1 lou6,路名
 敦和路,deon1 wo4 lou6,路名
+敬德街,ging3 dak1 gaai1,路名
+敬業街,ging3 jip6 gaai1,路名
+敬祖路,ging3 zou2 lou6,路名
+敬誠街,ging3 sing4 gaai1,路名
+敬賢里,ging3 jin4 lei5,路名
 數碼港道,sou3 maa5 gong2 dou6,路名
+文匯街,man4 wui6 gaai1,路名
 文咸東街,man4 haam4 dung1 gaai1,路名
 文咸街,man4 haam4 gaai1,路名
 文咸西街,man4 haam4 sai1 gaai1,路名
 文威北路,man4 wai1 bak1 lou6,路名
 文峰路,man4 fung1 lou6,路名
 文德路,man4 dak1 lou6,路名
+文恒街,man4 hang4 gaai1,路名
 文惠橋,man4 wai6 kiu4,路名
+文成街,man4 sing4 gaai1,路名
 文成路,man4 sing4 lou6,路名
 文政路,man4 zing3 lou6,路名
 文昌橋,man4 coeng1 kiu4,路名
+文昌街,man4 coeng1 gaai1,路名
 文昌路,man4 coeng1 lou6,路名
 文明路,man4 ming4 lou6,路名
+文明里,man4 ming4 lei5,路名
+文曲里,man4 kuk1 lei5,路名
 文東路,man4 dung1 lou6,路名
+文林路,man4 lam4 lou6,路名
 文田路,man4 tin4 lou6,路名
+文發街,man4 faat3 gaai1,路名
+文福道,man4 fuk1 dou6,路名
+文禮路,man4 lai5 lou6,路名
 文第士圍,man4 dai6 si6 wai4,路名
 文第士巷,man4 dai6 si6 hong6,路名
 文第士街,man4 dai6 si6 gaai1,路名
+文苑街,man4 jyun2 gaai1,路名
+文英街,man4 jing1 gaai1,路名
 文華里,man4 waa4 lei5,路名
+文蔚街,man4 wai3 gaai1,路名
+文質路,man4 zat1 lou6,路名
+文輝道,man4 fai1 dou6,路名
+文運道,man4 wan6 dou6,路名
 文錦北路,man4 gam2 bak1 lou6,路名
 文錦南路,man4 gam2 naam4 lou6,路名
 文錦渡路,man4 gam2 dou6 lou6,路名
@@ -46288,13 +47303,18 @@ char,jyutping,category
 斗塘路,dau2 tong4 lou6,路名
 斗恩高速,dau2 jan1 gou1 cuk1,路名
 斗恩高速公路,dau2 jan1 gou1 cuk1 gung1 lou6,路名
+料壆路,liu6 bok3 lou6,路名
 斧山道,fu2 saan1 dou6,路名
 新世紀大道,san1 sai3 gei2 daai6 dou6,路名
 新中路,san1 zung1 lou6,路名
 新中軸隧道,san1 zung1 zuk6 seoi6 dou6,路名
+新健街,san1 gin6 gaai1,路名
 新光大橋,san1 gwong1 daai6 kiu4,路名
 新光快速路,san1 gwong1 faai3 cuk1 lou6,路名
 新光隧道,san1 gwong1 seoi6 dou6,路名
+新利街,san1 lei6 gaai1,路名
+新力街,san1 lik6 gaai1,路名
+新功街,san1 gung1 gaai1,路名
 新化快速路,san1 faa3 faai3 cuk1 lou6,路名
 新區大道,san1 keoi1 daai6 dou6,路名
 新南路,san1 naam4 lou6,路名
@@ -46302,7 +47322,11 @@ char,jyutping,category
 新博高速公路,san1 bok3 gou1 cuk1 gung1 lou6,路名
 新台高速,san1 toi4 gou1 cuk1,路名
 新台高速公路,san1 toi4 gou1 cuk1 gung1 lou6,路名
+新合里,san1 hap6 lei5,路名
 新和大道,san1 wo4 daai6 dou6,路名
+新和里,san1 wo4 lei5,路名
+新圍仔路,san1 wai4 zai2 lou6,路名
+新圍街,san1 wai4 gaai1,路名
 新園路,san1 jyun4 lou6,路名
 新圳路,san1 zan3 lou6,路名
 新坡路,san1 bo1 lou6,路名
@@ -46313,27 +47337,46 @@ char,jyutping,category
 新基路,san1 gei1 lou6,路名
 新塘大道,san1 tong4 daai6 dou6,路名
 新填地街,san1 tin4 dei6 gaai1,路名
+新墟徑,san1 heoi1 ging3,路名
 新墾大道,san1 han2 daai6 dou6,路名
 新大路,san1 daai6 lou6,路名
 新娘潭路,san1 noeng2 taam4 lou6,路名
 新娘潭路,san1 noeng4 taam4 lou6,路名
 新安一路,san1 on1 jat1 lou6,路名
 新安三路,san1 on1 saam1 lou6,路名
+新安街,san1 on1 gaai1,路名
 新安路,san1 on1 lou6,路名
 新容路,san1 jung4 lou6,路名
+新寧道,san1 ning4 dou6,路名
 新寶安上圍路,san1 bou2 on1 soeng6 wai4 lou6,路名
+新寶街,san1 bou2 gaai1,路名
 新寶路,san1 bou2 lou6,路名
+新山交匯處,san1 saan1 gaau1 wui6 cyu3,路名
+新山道,san1 saan1 dou6,路名
 新市新街,san1 si5 san1 gaai1,路名
+新市街,san1 si5 gaai1,路名
 新市路,san1 si5 lou6,路名
 新市頭路,san1 si5 tau4 lou6,路名
 新布新路,san1 bou3 san1 lou6,路名
 新布路,san1 bou3 lou6,路名
+新平街,san1 ping4 gaai1,路名
+新康街,san1 hong1 gaai1,路名
+新廈街,san1 haa6 gaai1,路名
 新廣公路,san1 gwong2 gung1 lou6,路名
 新彩通道,san1 coi2 tung1 dou6,路名
+新德街,san1 dak1 gaai1,路名
+新慶路,san1 hing3 lou6,路名
+新成街,san1 sing4 gaai1,路名
 新成路,san1 sing4 lou6,路名
 新會會城仁壽路,san1 wui6 wui6 sing4 jan4 sau6 lou6,路名
+新會道,san1 wui6 dou6,路名
+新村街,san1 cyun1 gaai1,路名
 新東路,san1 dung1 lou6,路名
+新柳街,san1 lau5 gaai1,路名
 新桂路,san1 gwai3 lou6,路名
+新業街,san1 jip6 gaai1,路名
+新榮街,san1 wing4 gaai1,路名
+新樂街,san1 lok6 gaai1,路名
 新民路,san1 man4 lou6,路名
 新沙大道,san1 saa1 daai6 dou6,路名
 新沙路,san1 saa1 lou6,路名
@@ -46353,58 +47396,99 @@ char,jyutping,category
 新滘中路,san1 gaau3 zung1 lou6,路名
 新滘東隧道,san1 gaau3 dung1 seoi6 dou6,路名
 新滘路,san1 gaau3 lou6,路名
+新潭路,san1 taam4 lou6,路名
+新灰街,san1 fui1 gaai1,路名
 新玉路,san1 juk6 lou6,路名
+新田交匯處,san1 tin4 gaau1 wui6 cyu3,路名
 新田公路,san1 tin4 gung1 lou6,路名
+新田村路,san1 tin4 cyun1 lou6,路名
+新發街,san1 faat3 gaai1,路名
+新益里,san1 jik1 lei5,路名
 新碼頭街,san1 maa5 tau4 gaai1,路名
+新祥街,san1 coeng4 gaai1,路名
+新福路,san1 fuk1 lou6,路名
+新秀街,san1 sau3 gaai1,路名
 新秀路,san1 sau3 lou6,路名
 新臺高速,san1 toi4 gou1 cuk1,路名
 新臺高速公路,san1 toi4 gou1 cuk1 gung1 lou6,路名
 新興路,san1 hing1 lou6,路名
 新莊路,san1 zong1 lou6,路名
+新華安里,san1 waa4 on1 lei5,路名
 新華路,san1 waa4 lou6,路名
+新華里,san1 waa4 lei5,路名
+新葵街,san1 kwai4 gaai1,路名
 新蒲崗八街,san1 pou4 gong1 baat3 gaai1,路名
 新蒼公路,san1 cong1 gung1 lou6,路名
+新街,san1 gaai1,路名
+新街市街,san1 gaai1 si5 gaai1,路名
+新西貢公路,san1 sai1 gung3 gung1 lou6,路名
 新西路,san1 sai1 lou6,路名
 新豐路,san1 fung1 lou6,路名
+新財街,san1 coi4 gaai1,路名
+新起村街,san1 hei2 cyun1 gaai1,路名
 新造隧道,san1 cou3 seoi6 dou6,路名
 新造隧道,san1 cou5 seoi6 dou6,路名
 新運路,san1 wan6 lou6,路名
+新運里,san1 wan6 lei5,路名
+新達里,san1 daat6 lei5,路名
+新錫路,san1 sek3 lou6,路名
 新雅馬路行車天橋,san1 ngaa5 maa5 lou6 haang4 ce1 tin1 kiu4,路名
+新青街,san1 cing1 gaai1,路名
+新順街,san1 seon6 gaai1,路名
 新風路,san1 fung1 lou6,路名
 新馬路,san1 maa5 lou6,路名
 新龍特大橋,san1 lung4 dak6 daai6 kiu4,路名
 施他佛道,si1 taa1 fat6 dou6,路名
 施勳道,si1 fan1 dou6,路名
+施弼街,si1 bat6 gaai1,路名
 旅遊大道,leoi5 jau4 daai6 dou6,路名
 旗山路,kei4 saan1 lou6,路名
 旗峰路,kei4 fung1 lou6,路名
 日出大道,jat6 ceot1 daai6 dou6,路名
+日善街,jat6 sin6 gaai1,路名
+日富里,jat6 fu3 lei5,路名
+日新街,jat6 san1 gaai1,路名
+日葵徑,jat6 kwai4 ging3,路名
 日街,jat6 gaai1,路名
+早禾路,zou2 wo2 lou6,路名
+旭日街,juk1 jat6 gaai1,路名
 旭龢道,juk1 wo4 dou6,路名
 旱塘路,hon5 tong4 lou6,路名
 旺城大道,wong6 sing4 daai6 dou6,路名
+旺堤街,wong6 tai4 gaai1,路名
 旺村路,wong6 cyun1 lou6,路名
 旺角道,wong6 gok3 dou6,路名
+旺賢街,wong6 jin4 gaai1,路名
 昂平路,ngong4 ping4 lou6,路名
+昂磡路,ngong4 ham3 lou6,路名
 昂船洲大橋,ngong4 syun4 zau1 daai6 kiu4,路名
+昂船路,ngong4 syun4 lou6,路名
+昂運路,ngong4 wan6 lou6,路名
 昃臣道,zak1 san4 dou6,路名
 昆崙大道,kwan1 leon4 daai6 dou6,路名
 昆明湖路,kwan1 ming4 wu4 lou6,路名
+昇平街,sing1 ping4 gaai1,路名
 昇平路,sing1 ping4 lou6,路名
 昌崗中路,coeng1 gong1 zung1 lou6,路名
 昌崗東路,coeng1 gong1 dung1 lou6,路名
 昌崗西路,coeng1 gong1 sai1 lou6,路名
 昌崗路,coeng1 gong1 lou6,路名
 昌平路,coeng1 ping4 lou6,路名
+昌新里,coeng1 san1 lei5,路名
+昌明街,coeng1 ming4 gaai1,路名
+昌榮路,coeng1 wing4 lou6,路名
 昌盛大橋,coeng1 sing6 daai6 kiu4,路名
 昌盛路,coeng1 sing6 lou6,路名
 昌華街,coeng1 waa4 gaai1,路名
 昌韶高速,coeng1 siu4 gou1 cuk1,路名
 昌韶高速公路,coeng1 siu4 gou1 cuk1 gung1 lou6,路名
+明倫街,ming4 leon4 gaai1,路名
 明園西街,ming4 jyun4 sai1 gaai1,路名
+明安街,ming4 on1 gaai1,路名
 明安路,ming4 on1 lou6,路名
 明德路,ming4 dak1 lou6,路名
 明心路,ming4 sam1 lou6,路名
+明智街,ming4 zi3 gaai1,路名
 明月路,ming4 jyut6 lou6,路名
 明朗路,ming4 long5 lou6,路名
 明珠大道,ming4 zyu1 daai6 dou6,路名
@@ -46412,6 +47496,7 @@ char,jyutping,category
 明珠灣隧道,ming4 zyu1 waan1 seoi6 dou6,路名
 明珠路,ming4 zyu1 lou6,路名
 明秀路,ming4 sau3 lou6,路名
+明趣街,ming4 ceoi3 gaai1,路名
 星島環路,sing1 dou2 waan4 lou6,路名
 星河路,sing1 ho4 lou6,路名
 星湖大道,sing1 wu4 daai6 dou6,路名
@@ -46421,7 +47506,10 @@ char,jyutping,category
 星辰天街,sing1 san4 tin1 gaai1,路名
 星際路,sing1 zai3 lou6,路名
 映日路,jing2 jat6 lou6,路名
+映河路,jing2 ho4 lou6,路名
+春勝街,ceon1 sing3 gaai1,路名
 春園街,ceon1 jyun4 gaai1,路名
+春暉道,ceon1 fai1 dou6,路名
 春田街,ceon1 tin4 gaai1,路名
 春秀路,ceon1 sau3 lou6,路名
 春秧街,ceon1 joeng1 gaai1,路名
@@ -46429,23 +47517,42 @@ char,jyutping,category
 春風隧道,ceon1 fung1 seoi6 dou6,路名
 春風高架橋,ceon1 fung1 gou1 gaa3 kiu4,路名
 春風高架路,ceon1 fung1 gou1 gaa3 lou6,路名
+昭信路,ciu1 seon3 lou6,路名
 昭隆街,ciu1 lung4 gaai1,路名
 時代路,si4 doi6 lou6,路名
 時敏橋,si4 man5 kiu4,路名
+晉源街,zeon3 jyun4 gaai1,路名
 晏架街,aan3 gaa3 gaai1,路名
 晏頓街,aan3 deon6 gaai1,路名
 晨文路,san4 man4 lou6,路名
 普仁街,pou2 jan4 gaai1,路名
 普君北路,pou2 gwan1 bak1 lou6,路名
+普善街,pou2 sin6 gaai1,路名
 普慶坊,pou2 hing3 fong1,路名
 普樂道,pou2 lok6 dou6,路名
+普樂里,pou2 lok6 lei5,路名
+普益街,pou2 jik1 gaai1,路名
+普益里,pou2 jik1 lei5,路名
+普義街,pou2 ji6 gaai1,路名
+普通道,pou2 tung1 dou6,路名
+普門路,pou2 mun4 lou6,路名
+景光街,ging2 gwong1 gaai1,路名
 景園路,ging2 jyun4 lou6,路名
 景山街,ging2 saan1 gaai1,路名
 景山路,ging2 saan1 lou6,路名
+景峰徑,ging2 fung1 ging3,路名
 景嶺路,ging2 ling5 lou6,路名
+景新徑,ging2 san1 ging3,路名
+景明道,ging2 ming4 dou6,路名
+景星街,ging2 sing1 gaai1,路名
 景樂路,ging2 lok6 lou6,路名
 景泰直街,ging2 taai3 zik6 gaai1,路名
+景泰街,ging2 taai3 gaai1,路名
+景泰路,ging2 taai3 lou6,路名
 景田路,ging2 tin4 lou6,路名
+景福街,ging2 fuk1 gaai1,路名
+景秀里,ging2 sau3 lei5,路名
+景荔徑,ging2 lai6 ging3,路名
 景華路,ging2 waa4 lou6,路名
 景隆街,ging2 lung4 gaai1,路名
 景雲街,ging2 wan4 gaai1,路名
@@ -46453,53 +47560,103 @@ char,jyutping,category
 晴瀾路,cing4 laan4 lou6,路名
 智字巷,zi3 zi6 hong6,路名
 智字裏,zi3 zi6 leoi5,路名
+智昌路,zi3 coeng1 lou6,路名
+智明街,zi3 ming4 gaai1,路名
+智賢里,zi3 jin4 lei5,路名
+智順里,zi3 seon6 lei5,路名
+暉明路,fai1 ming4 lou6,路名
 暗圍,am3 wai4,路名
+暢景路,coeng3 ging2 lou6,路名
+暢業路,coeng3 jip6 lou6,路名
+暢興路,coeng3 hing1 lou6,路名
+暢航路,coeng3 hong4 lou6,路名
+暢行道,coeng3 hang4 dou6,路名
+暢行里,coeng3 hang4 lei5,路名
 暢通道,coeng3 tung1 dou6,路名
+暢通道南,coeng3 tung1 dou6 naam4,路名
+暢連路,coeng3 lin4 lou6,路名
+暢運道,coeng3 wan6 dou6,路名
+暢達路,coeng3 daat6 lou6,路名
+暢順路,coeng3 seon6 lou6,路名
 曉光街,hiu2 gwong1 gaai1,路名
 曉市街,hiu2 si5 gaai1,路名
 曉明街,hiu2 ming4 gaai1,路名
+曉翠街,hiu2 ceoi3 gaai1,路名
+曉育徑,hiu2 juk6 ging3,路名
+曉運路,hiu2 wan6 lou6,路名
 曙光大道,cyu5 gwong1 daai6 dou6,路名
 曬布路,saai3 bou3 lou6,路名
 曲街,kuk1 gaai1,路名
 書坊街,syu1 fong1 gaai1,路名
 書局街,syu1 guk2 gaai1,路名
+書院道,syu1 jyun2 dou6,路名
+書館街,syu1 gun2 gaai1,路名
+曹公街,cou4 gung1 gaai1,路名
 會七公路,wui6 cat1 gung1 lou6,路名
 會展西路隧道,wui6 zin2 sai1 lou6 seoi6 dou6,路名
 會展路,wui6 zin2 lou6,路名
+會所街,wui6 so2 gaai1,路名
 會議道,wui6 ji5 dou6,路名
 月亮灣大道,jyut6 loeng6 waan1 daai6 dou6,路名
 月亮路,jyut6 loeng6 lou6,路名
+月園街,jyut6 jyun4 gaai1,路名
 月華街,jyut6 waa4 gaai1,路名
 月街,jyut6 gaai1,路名
+月輪街,jyut6 leon4 gaai1,路名
+有信街,jau5 seon3 gaai1,路名
+有康街,jau5 hong1 gaai1,路名
+朗和路,long5 wo4 lou6,路名
 朗天路,long5 tin1 lou6,路名
+朗屏路,long5 ping4 lou6,路名
 朗山路,long5 saan1 lou6,路名
+朗德道,long5 dak1 dou6,路名
+朗成路,long5 sing4 lou6,路名
+朗日路,long5 jat6 lou6,路名
+朗明街,long5 ming4 gaai1,路名
+朗暉路,long5 fai1 lou6,路名
+朗月街,long5 jyut6 gaai1,路名
+朗業街,long5 jip6 gaai1,路名
+朗樂路,long5 lok6 lou6,路名
+朗欣路,long5 jan1 lou6,路名
+朗河路,long5 ho4 lou6,路名
+朗漢路,long5 hon3 lou6,路名
 朗碧路,long5 bik1 lou6,路名
 朗藝徑,long5 ngai6 ging3,路名
 朗輝路,long5 fai1 lou6,路名
+朗風街,long5 fung1 gaai1,路名
 望善街,mong6 sin6 gaai1,路名
 望州路,mong6 zau1 lou6,路名
 望廈炮台斜坡,mong6 haa6 paau3 toi4 ce3 bo1,路名
 望德聖母灣大馬路,mong6 dak1 sing3 mou5 waan1 daai6 maa5 lou6,路名
+望榮街,mong6 wing4 gaai1,路名
 望海路,mong6 hoi2 lou6,路名
 望發街,mong6 faat3 gaai1,路名
+望達街,mong6 daat6 gaai1,路名
+望隆街,mong6 lung4 gaai1,路名
 望鳧路,mong6 fu4 lou6,路名
 朝亮路,ciu4 loeng6 lou6,路名
+朝光街,ziu1 gwong1 gaai1,路名
 朝光路,ziu1 gwong1 lou6,路名
 朝天街,ciu4 tin1 gaai1,路名
 朝天路,ciu4 tin1 lou6,路名
 朝陽大道,ciu4 joeng4 daai6 dou6,路名
 朝陽路,ciu4 joeng4 lou6,路名
 木廠街,muk6 cong2 gaai1,路名
+木星街,muk6 sing1 gaai1,路名
+木棉山路,muk6 min4 saan1 lou6,路名
 木橋橫街,muk6 kiu4 waang4 gaai1,路名
 木橋街,muk6 kiu4 gaai1,路名
 木龍橋,muk6 lung4 kiu4,路名
 朱貴路,zyu1 gwai3 lou6,路名
 杉木欄路,caam3 muk6 laan4 lou6,路名
 杉樹街,caam3 syu6 gaai1,路名
+李寶龍路,lei5 bou2 lung4 lou6,路名
 李節街,lei5 zit3 gaai1,路名
 李陞街,lei5 sing1 gaai1,路名
+杏林街,hang6 lam4 gaai1,路名
 村前路,cyun1 cin4 lou6,路名
 村南路,cyun1 naam4 lou6,路名
+村南道,cyun1 naam4 dou6,路名
 村貝路,cyun1 bui3 lou6,路名
 杜老誌道,dou6 lou5 zi3 dou6,路名
 杜鵑路,dou6 gyun1 lou6,路名
@@ -46509,10 +47666,15 @@ char,jyutping,category
 東京街,dung1 ging1 gaai1,路名
 東京街西,dung1 ging1 gaai1 sai1,路名
 東信路,dung1 seon3 lou6,路名
+東健道,dung1 gin6 dou6,路名
+東光道,dung1 gwong1 dou6,路名
+東利道,dung1 lei6 dou6,路名
 東勝道,dung1 sing3 dou6,路名
 東北大馬路空中走廊,dung1 bak1 daai6 maa5 lou6 hung1 zung1 zau2 long2,路名
+東匯路,dung1 wui6 lou6,路名
 東區海底隧道,dung1 keoi1 hoi2 dai2 seoi6 dou6,路名
 東區走廊,dung1 keoi1 zau2 long2,路名
+東喜道,dung1 hei2 dou6,路名
 東四大街,dung1 sei3 daai6 gaai1,路名
 東圃大橋,dung1 bou2 daai6 kiu4,路名
 東圃大橋,dung1 pou2 daai6 kiu4,路名
@@ -46527,7 +47689,9 @@ char,jyutping,category
 東城中路,dung1 sing4 zung1 lou6,路名
 東城路,dung1 sing4 lou6,路名
 東堤二馬路,dung1 tai4 ji6 maa5 lou6,路名
+東安街,dung1 on1 gaai1,路名
 東安路,dung1 on1 lou6,路名
+東寶庭道,dung1 bou2 ting4 dou6,路名
 東山大街,dung1 saan1 daai6 gaai1,路名
 東山臺,dung1 saan1 toi4,路名
 東山路,dung1 saan1 lou6,路名
@@ -46541,6 +47705,8 @@ char,jyutping,category
 東新橋,dung1 san1 kiu4,路名
 東新高速,dung1 san1 gou1 cuk1,路名
 東新高速公路,dung1 san1 gou1 cuk1 gung1 lou6,路名
+東方街,dung1 fong1 gaai1,路名
+東旺道,dung1 wong6 dou6,路名
 東昌大街,dung1 coeng1 daai6 gaai1,路名
 東昌街,dung1 coeng1 gaai1,路名
 東昌路,dung1 coeng1 lou6,路名
@@ -46548,10 +47714,13 @@ char,jyutping,category
 東曉南高架橋,dung1 hiu2 naam4 gou1 gaa3 kiu4,路名
 東曉路,dung1 hiu2 lou6,路名
 東望洋跑道,dung1 mong6 joeng4 paau2 dou6,路名
+東林台,dung1 lam4 toi4,路名
+東梅古道,dung1 mui4 gu2 dou6,路名
 東榮路,dung1 wing4 lou6,路名
 東樂路,dung1 lok6 lou6,路名
 東橋路,dung1 kiu4 lou6,路名
 東正道,dung1 zing3 dou6,路名
+東永安路,dung1 wing5 on1 lou6,路名
 東江大橋,dung1 gong1 daai6 kiu4,路名
 東江大道,dung1 gong1 daai6 dou6,路名
 東江隧道,dung1 gong1 seoi6 dou6,路名
@@ -46563,15 +47732,24 @@ char,jyutping,category
 東泰路,dung1 taai3 lou6,路名
 東海路,dung1 hoi2 lou6,路名
 東海道,dung1 hoi2 dou6,路名
+東涌侯王橋,dung1 cung1 hau4 wong4 kiu4,路名
+東涌東交匯處,dung1 cung1 dung1 gaau1 wui6 cyu3,路名
+東涌海濱路,dung1 cung1 hoi2 ban1 lou6,路名
 東涌道,dung1 cung1 dou6,路名
+東涌道北,dung1 cung1 dou6 bak1,路名
 東深公路,dung1 sam1 gung1 lou6,路名
 東湖路,dung1 wu4 lou6,路名
+東源街,dung1 jyun4 gaai1,路名
 東漖路,dung1 gaau3 lou6,路名
+東澳古道,dung1 ou3 gu2 dou6,路名
 東濠涌高架橋,dung1 hou4 cung1 gou1 gaa3 kiu4,路名
 東濱路,dung1 ban1 lou6,路名
 東環路,dung1 waan4 lou6,路名
+東發道,dung1 faat3 dou6,路名
 東秀大道,dung1 sau3 daai6 dou6,路名
+東籬徑,dung1 lei4 ging3,路名
 東縱路,dung1 zung3 lou6,路名
+東耀路,dung1 jiu6 lou6,路名
 東聯路,dung1 lyun4 lou6,路名
 東興路,dung1 hing3 lou6,路名
 東莞大道,dung1 gun1 daai6 dou6,路名
@@ -46586,7 +47764,10 @@ char,jyutping,category
 東葛路,dung1 got3 lou6,路名
 東西幹道,dung1 sai1 gon3 dou6,路名
 東角道,dung1 gok3 dou6,路名
+東輝路,dung1 fai1 lou6,路名
 東進大道,dung1 zeon3 daai6 dou6,路名
+東邊街,dung1 bin1 gaai1,路名
+東邊街北,dung1 bin1 gaai1 bak1,路名
 東部快速路,dung1 bou6 faai3 cuk1 lou6,路名
 東部沿海高速,dung1 bou6 jyun4 hoi2 gou1 cuk1,路名
 東部沿海高速公路,dung1 bou6 jyun4 hoi2 gou1 cuk1 gung1 lou6,路名
@@ -46597,6 +47778,7 @@ char,jyutping,category
 東門北路,dung1 mun4 bak1 lou6,路名
 東門南路,dung1 mun4 naam4 lou6,路名
 東院道,dung1 jyun2 dou6,路名
+東隆道,dung1 lung4 dou6,路名
 東隧,dung1 seoi6,路名
 東雷高速,dung1 leoi4 gou1 cuk1,路名
 東雷高速公路,dung1 leoi4 gou1 cuk1 gung1 lou6,路名
@@ -46615,16 +47797,24 @@ char,jyutping,category
 松園路,cung4 jyun4 lou6,路名
 松山湖大道,cung4 saan1 wu4 daai6 dou6,路名
 松山湖隧道,cung4 saan1 wu4 seoi6 dou6,路名
+松山道,cung4 saan1 dou6,路名
 松崗大道,cung4 gong1 daai6 dou6,路名
 松崗東,cung4 gong1 dung1,路名
 松嶺路,cung4 ling5 lou6,路名
+松嶺里,cung4 ling5 lei5,路名
+松慧街,cung4 wai6 gaai1,路名
+松林炮台,cung4 lam4 paau3 toi4,路名
 松柏街,cung4 paak3 gaai1,路名
 松柏路,cung4 paak3 lou6,路名
+松樹街,cung4 syu6 gaai1,路名
 松湖路,cung4 wu4 lou6,路名
+松滿路,cung4 mun5 lou6,路名
 松白路,cung4 baak6 lou6,路名
 松福大道,cung4 fuk1 daai6 dou6,路名
+松逸街,cung4 jat6 gaai1,路名
 松鐵高速,cung4 tit3 gou1 cuk1,路名
 松鐵高速公路,cung4 tit3 gou1 cuk1 gung1 lou6,路名
+松頭下路,cung4 tau4 haa6 lou6,路名
 板樟堂前地,baan2 zoeng1 tong4 cin4 dei6,路名
 板樟山隧道,baan2 zoeng1 saan1 seoi6 dou6,路名
 林和中路,lam4 wo2 zung1 lou6,路名
@@ -46639,14 +47829,21 @@ char,jyutping,category
 林和路隧道,lam4 wo4 lou6 seoi6 dou6,路名
 林場隧道,lam4 coeng4 seoi6 dou6,路名
 林士街,lam4 si6 gaai1,路名
+林士街天橋,lam4 si6 gaai1 tin1 kiu4,路名
 林家一圍,lam4 gaa1 jat1 wai4,路名
+林村鄉公所路,lam4 cyun1 hoeng1 gung1 so2 lou6,路名
 林樂路,lam4 lok6 lou6,路名
 林田路,lam4 tin4 lou6,路名
+林盛路,lam4 sing6 lou6,路名
 林肯道,lam4 hang2 dou6,路名
 林蔭路,lam4 jam3 lou6,路名
 林錦公路,lam4 gam2 gung1 lou6,路名
+林錦公路交匯處,lam4 gam2 gung1 lou6 gaau1 wui6 cyu3,路名
+柏壽路,paak3 sau6 lou6,路名
 柏架山道,paak3 gaa3 saan1 dou6,路名
 柏樹街,paak3 syu6 gaai1,路名
+柏濤徑,paak3 tou4 ging3,路名
+柏蕙里,paak3 wai6 lei5,路名
 柏道,paak3 dou6,路名
 染布房街,jim5 bou3 fong4 gaai1,路名
 柯士甸山道,o1 si6 din1 saan1 dou6,路名
@@ -46666,11 +47863,13 @@ char,jyutping,category
 柳州北環高速公路,lau5 zau1 bak1 waan4 gou1 cuk1 gung1 lou6,路名
 柳州繞城高速,lau5 zau1 jiu2 sing4 gou1 cuk1,路名
 柳州繞城高速公路,lau5 zau1 jiu2 sing4 gou1 cuk1 gung1 lou6,路名
+柳樹街,lau5 syu6 gaai1,路名
 柳武高速,lau5 mou5 gou1 cuk1,路名
 柳武高速公路,lau5 mou5 gou1 cuk1 gung1 lou6,路名
 柳石路,lau5 sek6 lou6,路名
 柴灣角街,caai4 waan1 gok3 gaai1,路名
 柴灣道,caai4 waan1 dou6,路名
+校園徑,haau6 jyun4 ging3,路名
 栢麗購物大道,baak3 lai6 kau3 mat6 daai6 dou6,路名
 根德道,gan1 dak1 dou6,路名
 根玉路,gan1 juk6 lou6,路名
@@ -46680,11 +47879,14 @@ char,jyutping,category
 桂丹路,gwai3 daan1 lou6,路名
 桂來高速,gwai3 loi4 gou1 cuk1,路名
 桂來高速公路,gwai3 loi4 gou1 cuk1 gung1 lou6,路名
+桂地新村路,gwai3 dei6 san1 cyun1 lou6,路名
+桂地街,gwai3 dei6 gaai1,路名
 桂峰路,gwai3 fung1 lou6,路名
 桂平北延高速,gwai3 ping4 bak1 jin4 gou1 cuk1,路名
 桂平北延高速公路,gwai3 ping4 bak1 jin4 gou1 cuk1 gung1 lou6,路名
 桂廟路,gwai3 miu2 lou6,路名
 桂廟隧道,gwai3 miu2 seoi6 dou6,路名
+桂成里,gwai3 sing4 lei5,路名
 桂林二環路,gwai3 lam4 ji6 waan4 lou6,路名
 桂林外環高速,gwai3 lam4 ngoi6 waan4 gou1 cuk1,路名
 桂林外環高速公路,gwai3 lam4 ngoi6 waan4 gou1 cuk1 gung1 lou6,路名
@@ -46704,15 +47906,20 @@ char,jyutping,category
 桂福路,gwai3 fuk1 lou6,路名
 桂竹路,gwai3 zuk1 lou6,路名
 桂花路,gwai3 faa1 lou6,路名
+桂芳街,gwai3 fong1 gaai1,路名
 桂陽公路,gwai3 joeng4 gung1 lou6,路名
 桂陽高速,gwai3 joeng4 gou1 cuk1,路名
 桂陽高速公路,gwai3 joeng4 gou1 cuk1 gung1 lou6,路名
+桂香街,gwai3 hoeng1 gaai1,路名
+桃勵路,tou4 lai6 lou6,路名
 桃園路,tou4 jyun4 lou6,路名
 桃源大橋,tou4 jyun4 daai6 kiu4,路名
+桃源街,tou4 jyun4 gaai1,路名
 桃花江橋,tou4 faa1 gong1 kiu4,路名
 桐林路,tung4 lam4 lou6,路名
 桑梓路,song1 zi2 lou6,路名
 梅園路,mui4 jyun4 lou6,路名
+梅子林路,mui4 zi2 lam4 lou6,路名
 梅山大道,mui4 saan1 daai6 dou6,路名
 梅山街,mui4 saan1 gaai1,路名
 梅州環城高速,mui4 zau1 waan4 sing4 gou1 cuk1,路名
@@ -46720,12 +47927,14 @@ char,jyutping,category
 梅村路,mui4 cyun1 lou6,路名
 梅東路,mui4 dung1 lou6,路名
 梅林路,mui4 lam4 lou6,路名
+梅樹坑路,mui4 syu6 haang1 lou6,路名
 梅汕高速,mui4 saan3 gou1 cuk1,路名
 梅汕高速公路,mui4 saan3 gou1 cuk1 gung1 lou6,路名
 梅江橋,mui4 gong1 kiu4,路名
 梅河高速,mui4 ho4 gou1 cuk1,路名
 梅河高速公路,mui4 ho4 gou1 cuk1 gung1 lou6,路名
 梅花路,mui4 faa1 lou6,路名
+梅芳街,mui4 fong1 gaai1,路名
 梅華路,mui4 waa4 lou6,路名
 梅觀大道,mui4 gun1 daai6 dou6,路名
 梅觀路,mui4 gun1 lou6,路名
@@ -46734,6 +47943,7 @@ char,jyutping,category
 梅道,mui4 dou6,路名
 梅都路,mui4 dou1 lou6,路名
 梅關古道,mui4 gwaan1 gu2 dou6,路名
+梅馨街,mui4 hing1 gaai1,路名
 梅麗路,mui4 lai6 lou6,路名
 梅龍高速,mui4 lung4 gou1 cuk1,路名
 梅龍高速公路,mui4 lung4 gou1 cuk1 gung1 lou6,路名
@@ -46749,10 +47959,17 @@ char,jyutping,category
 梧貴高速公路,ng4 gwai3 gou1 cuk1 gung1 lou6,路名
 梨園路,lei4 jyun4 lou6,路名
 梨木道,lei4 muk6 dou6,路名
+梨樹路,lei4 syu6 lou6,路名
+梨貝街,lei4 bui3 gaai1,路名
+梭椏道,so1 aa1 dou6,路名
 梯雲東路,tai1 wan4 dung1 lou6,路名
 梳士巴利道,so1 si6 baa1 lei6 dou6,路名
 棉登徑,min4 dang1 ging3,路名
 棉花路,min4 faa1 lou6,路名
+棕樹街,zung1 syu6 gaai1,路名
+棗梨雅道,zou2 lei4 ngaa5 dou6,路名
+棟樑路,dung6 loeng4 lou6,路名
+棟樑里,dung6 loeng4 lei5,路名
 棠上路,tong4 soeng6 lou6,路名
 棠下涌路,tong4 haa6 cung1 lou6,路名
 棠下街,tong4 haa6 gaai1,路名
@@ -46774,56 +47991,107 @@ char,jyutping,category
 椹川大道,zam1 cyun1 daai6 dou6,路名
 楊屋道,joeng4 uk1 dou6,路名
 楊巷路,joeng4 hong6 lou6,路名
+楊景路,joeng4 ging2 lou6,路名
+楊青路,joeng4 cing1 lou6,路名
 楓中路,fung1 zung1 lou6,路名
 楓樹窩路,fung1 syu6 wo1 lou6,路名
 楓樹街,fung1 syu6 gaai1,路名
+業勤街,jip6 kan4 gaai1,路名
+業和街,jip6 wo4 gaai1,路名
+業成街,jip6 sing4 gaai1,路名
+業旺路,jip6 wong6 lou6,路名
+業暢街,jip6 coeng3 gaai1,路名
+業發街,jip6 faat3 gaai1,路名
+業興街,jip6 hing1 gaai1,路名
+業豐街,jip6 fung1 gaai1,路名
+榆樹街,jyu4 syu6 gaai1,路名
 榕景路,jung4 ging2 lou6,路名
 榕林路,jung4 lam4 lou6,路名
 榕茵路,jung4 jan1 lou6,路名
 榕華大道,jung4 waa4 daai6 dou6,路名
 榨粉街,zaa3 fan2 gaai1,路名
 榮光街,wing4 gwong1 gaai1,路名
+榮業街,wing4 jip6 gaai1,路名
+榮欣路,wing4 jan1 lou6,路名
+榮發里,wing4 faat3 lei5,路名
+榮祖街,wing4 zou2 gaai1,路名
 榮興路,wing4 hing1 lou6,路名
+榮芳路,wing4 fong1 lou6,路名
 榮華路,wing4 waa4 lou6,路名
+榮華里,wing4 waa4 lei5,路名
 榮蔭橋,wing4 jam3 kiu4,路名
 榴鄉路,lau2 hoeng1 lou6,路名
 槎溪南路,caa4 kai1 naam4 lou6,路名
 槎溪大道,caa4 kai1 daai6 dou6,路名
 槎潭路,caa4 taam4 lou6,路名
+槐樹街,waai4 syu6 gaai1,路名
 槳欄街,zoeng2 laan4 gaai1,路名
 槳欄路,zoeng2 laan4 lou6,路名
+樂信徑,lok6 seon3 ging3,路名
+樂古道,lok6 gu2 dou6,路名
+樂和街,lok6 wo4 gaai1,路名
 樂善美道,lok6 sin6 mei5 dou6,路名
 樂善道,lok6 sin6 dou6,路名
 樂嘉路,lok6 gaa1 lou6,路名
+樂園徑,lok6 jyun4 ging3,路名
 樂園路,lok6 jyun4 lou6,路名
+樂城街,lok6 sing4 gaai1,路名
 樂天街,lok6 tin1 gaai1,路名
 樂廣高速,lok6 gwong2 gou1 cuk1,路名
 樂廣高速公路,lok6 gwong2 gou1 cuk1 gung1 lou6,路名
+樂怡街,lok6 ji4 gaai1,路名
+樂景臺,lok6 ging2 toi4,路名
+樂景街,lok6 ging2 gaai1,路名
+樂東街,lok6 dung1 gaai1,路名
 樂林路,lok6 lam4 lou6,路名
+樂楓徑,lok6 fung1 ging3,路名
+樂業路,lok6 jip6 lou6,路名
+樂民道,lok6 man4 dou6,路名
 樂活道,lok6 wut6 dou6,路名
 樂清路,ngok6 cing1 lou6,路名
 樂百高速,lok6 baak3 gou1 cuk1,路名
 樂百高速公路,lok6 baak3 gou1 cuk1 gung1 lou6,路名
 樂禮街,lok6 lai5 gaai1,路名
 樂群街,lok6 kwan4 gaai1,路名
+樂翠街,lok6 ceoi3 gaai1,路名
+樂華街,lok6 waa4 gaai1,路名
+樂葵徑,lok6 kwai4 ging3,路名
+樂蓮徑,lok6 lin4 ging3,路名
+樂霞坊,lok6 haa4 fong1,路名
+樂鳴街,lok6 ming4 gaai1,路名
 樂龍路,lok6 lung4 lou6,路名
 樓崗大道,lau4 gong1 daai6 dou6,路名
 樓明路,lau4 ming4 lou6,路名
 樓梯街,lau4 tai1 gaai1,路名
+樟大路,zoeng1 daai6 lou6,路名
+樟樹灘路,zoeng1 syu6 taan1 lou6,路名
 模範里,mou4 faan6 lei5,路名
 樵丹路,ciu4 daan1 lou6,路名
+橋下路,kiu4 haa6 lou6,路名
 橋中路,kiu4 zung1 lou6,路名
 橋南路,kiu4 naam4 lou6,路名
+橋咀郊遊徑,kiu4 zeoi2 gaau1 jau4 ging3,路名
 橋和路,kiu4 wo4 lou6,路名
 橋塘路,kiu4 tong4 lou6,路名
+橋旺街,kiu4 wong6 gaai1,路名
+橋昌路,kiu4 coeng1 lou6,路名
 橋東路,kiu4 dung1 lou6,路名
+橋樂坊,kiu4 lok6 fong1,路名
+橋洪路,kiu4 hung4 lou6,路名
 橋湖路,kiu4 wu4 lou6,路名
+橋發街,kiu4 faat3 gaai1,路名
+橋盛街,kiu4 sing6 gaai1,路名
 橋興大道,kiu4 hing1 daai6 dou6,路名
 橋西路,kiu4 sai1 lou6,路名
+橋頭路,kiu4 tau4 lou6,路名
+機利士北路,gei1 lei6 si6 bak1 lou6,路名
+機利士南路,gei1 lei6 si6 naam4 lou6,路名
 機利士路,gei1 lei6 si6 lou6,路名
 機利文新街,gei1 lei6 man4 san1 gaai1,路名
 機利文街,gei1 lei6 man4 gaai1,路名
 機利臣街,gei1 lei6 san4 gaai1,路名
+機場北交匯處,gei1 coeng4 bak1 gaau1 wui6 cyu3,路名
+機場南交匯處,gei1 coeng4 naam4 gaau1 wui6 cyu3,路名
 機場南路,gei1 coeng4 naam4 lou6,路名
 機場路,gei1 coeng4 lou6,路名
 機場隧道,gei1 coeng4 seoi6 dou6,路名
@@ -46832,16 +48100,20 @@ char,jyutping,category
 機荷高速公路,gei1 ho4 gou1 cuk1 gung1 lou6,路名
 橡樹街,zoeng6 syu6 gaai1,路名
 橫一路,waang4 jat1 lou6,路名
+橫七古道,waang4 cat1 gu2 dou6,路名
 橫南公路,waang4 naam4 gung1 lou6,路名
 橫南高速,waang4 naam4 gou1 cuk1,路名
 橫南高速公路,waang4 naam4 gou1 cuk1 gung1 lou6,路名
+橫台山散村路,waang4 toi4 saan1 saan3 cyun1 lou6,路名
 橫坪公路,waang4 ping4 gung1 lou6,路名
 橫坪路,waang4 ping4 lou6,路名
 橫塘路,waang4 tong4 lou6,路名
+橫壆街,waang4 bok3 gaai1,路名
 橫嶺街,waang4 ling5 gaai1,路名
 橫嶺路,waang4 ling5 lou6,路名
 橫枝崗路,waang4 zi1 gong1 lou6,路名
 橫沙環村路,waang4 saa1 waan4 cyun1 lou6,路名
+橫洲路,waang4 zau1 lou6,路名
 橫滘大道,waang4 gaau3 daai6 dou6,路名
 橫滘貨場路,waang4 gaau3 fo3 coeng4 lou6,路名
 橫滘路,waang4 gaau3 lou6,路名
@@ -46849,16 +48121,34 @@ char,jyutping,category
 橫琴大橋,waang4 kam4 daai6 kiu4,路名
 橫琴杧洲隧道,waang4 kam4 mong1 zau1 seoi6 dou6,路名
 橫琴隧道,waang4 kam4 seoi6 dou6,路名
+橫窩仔街,waang4 wo1 zai2 gaai1,路名
+橫頭磡中道,waang4 tau4 ham3 zung1 dou6,路名
+橫頭磡南道,waang4 tau4 ham3 naam4 dou6,路名
+橫頭磡東道,waang4 tau4 ham3 dung1 dou6,路名
 橫鹽公路,waang4 jim4 gung1 lou6,路名
+橫龍街,waang4 lung4 gaai1,路名
 檔案館路,dong2 on3 gun2 lou6,路名
 檳威大橋,ban1 wai1 daai6 kiu4,路名
+檳榔灣路,ban1 long4 waan1 lou6,路名
 檸溪路,ning4 kai1 lou6,路名
 櫸樹街,geoi2 syu6 gaai1,路名
 櫻桃街,jing1 tou4 gaai1,路名
+欖口村路,laam5 hau2 cyun1 lou6,路名
+欖喜路,laam5 hei2 lou6,路名
+欖堤東路,laam5 tai4 dung1 lou6,路名
+欖堤西路,laam5 tai4 sai1 lou6,路名
 欖核大橋,laam2 wat6 daai6 kiu4,路名
 欖核河大橋,laam2 wat6 ho4 daai6 kiu4,路名
+欖裕路,laam5 jyu6 lou6,路名
 欖隧,laam6 seoi6,路名
+欣寶路,jan1 bou2 lou6,路名
+欣景路,jan1 ging2 lou6,路名
+欣業街,jan1 jip6 gaai1,路名
+欣榮街,jan1 wing4 gaai1,路名
 欣澳道,jan1 ou3 dou6,路名
+欣盛里,jan1 sing6 lei5,路名
+欣翔道,jan1 coeng4 dou6,路名
+欣華街,jan1 waa4 gaai1,路名
 欽北高速,jam1 bak1 gou1 cuk1,路名
 欽北高速公路,jam1 bak1 gou1 cuk1 gung1 lou6,路名
 欽州灣大道,jam1 zau1 waan1 daai6 dou6,路名
@@ -46866,17 +48156,23 @@ char,jyutping,category
 欽州繞城高速公路,jam1 zau1 jiu2 sing4 gou1 cuk1 gung1 lou6,路名
 欽州街,jam1 zau1 gaai1,路名
 欽州街西,jam1 zau1 gaai1 sai1,路名
+欽明路,jam1 ming4 lou6,路名
 欽東高速,jam1 dung1 gou1 cuk1,路名
 欽東高速公路,jam1 dung1 gou1 cuk1 gung1 lou6,路名
 欽防高速,jam1 fong4 gou1 cuk1,路名
 欽防高速公路,jam1 fong4 gou1 cuk1 gung1 lou6,路名
 歌和老街,go1 wo4 lou5 gaai1,路名
 歌賦山道,go1 fu3 saan1 dou6,路名
+歌賦山里,go1 fu3 saan1 lei5,路名
 歌賦街,go1 fu3 gaai1,路名
+歌連臣街,go1 lin4 san4 gaai1,路名
 歌連臣角道,go1 lin4 san4 gok3 dou6,路名
+歌頓道,go1 deon6 dou6,路名
 歡樂大道,fun1 lok6 daai6 dou6,路名
 正南路,zing3 naam4 lou6,路名
 正合街,zing3 hap6 gaai1,路名
+正德街,zing3 dak1 gaai1,路名
+正暉街,zing3 fai1 gaai1,路名
 正義路,zing3 ji6 lou6,路名
 正義道,zing3 ji6 dou6,路名
 正街,zing3 gaai1,路名
@@ -46892,7 +48188,13 @@ char,jyutping,category
 武珞路,mou5 lok3 lou6,路名
 殷皇子大馬路,jan2 wong4 zi2 daai6 maa5 lou6,路名
 每日放送,mui5 jat6 fong3 sung3,路名
+毓學里,juk1 hok6 lei5,路名
+毓秀街,juk1 sau3 gaai1,路名
+毓華街,juk1 waa4 gaai1,路名
+毓華里,juk1 waa4 lei5,路名
+毓雅里,juk1 ngaa5 lei5,路名
 比亞迪路,bei2 aa3 dik6 lou6,路名
+比雅道,bei2 ngaa5 dou6,路名
 民主大道,man4 zyu2 daai6 dou6,路名
 民主直街,man4 zyu2 zik6 gaai1,路名
 民主路,man4 zyu2 lou6,路名
@@ -46903,13 +48205,18 @@ char,jyutping,category
 民塘路,man4 tong4 lou6,路名
 民安路,man4 on1 lou6,路名
 民富路,man4 fu3 lou6,路名
+民寶街,man4 bou2 gaai1,路名
 民康街,man4 hong1 gaai1,路名
 民德路,man4 dak1 lou6,路名
+民新街,man4 san1 gaai1,路名
 民族園路,man4 zuk6 jyun4 lou6,路名
 民族大道,man4 zuk6 daai6 dou6,路名
 民族路,man4 zuk6 lou6,路名
 民旺路,man4 wong6 lou6,路名
+民樂街,man4 lok6 gaai1,路名
 民治大道,man4 zi6 daai6 dou6,路名
+民泰街,man4 taai3 gaai1,路名
+民照街,man4 ziu3 gaai1,路名
 民生大道,man4 sang1 daai6 dou6,路名
 民生路,man4 sang1 lou6,路名
 民田路,man4 tin4 lou6,路名
@@ -46917,61 +48224,97 @@ char,jyutping,category
 民祥街,man4 coeng4 gaai1,路名
 民祥路,man4 coeng4 lou6,路名
 民科西路,man4 fo1 sai1 lou6,路名
+民耀街,man4 jiu6 gaai1,路名
 民興路,man4 hing1 lou6,路名
+民裕街,man4 jyu6 gaai1,路名
+民豐徑,man4 fung1 ging3,路名
 民豐路,man4 fung1 lou6,路名
+民輝街,man4 fai1 gaai1,路名
+水仙徑,seoi2 sin1 ging3,路名
 水坑口街,seoi2 haang1 hau2 gaai1,路名
 水坑尾街,seoi2 haang1 mei5 gaai1,路名
 水官高速,seoi2 gun1 gou1 cuk1,路名
 水官高速公路,seoi2 gun1 gou1 cuk1 gung1 lou6,路名
+水尾路,seoi2 mei5 lou6,路名
+水庫路,seoi2 fu3 lou6,路名
+水廠街,seoi2 cong2 gaai1,路名
 水廠路,seoi2 cong2 lou6,路名
+水星街,seoi2 sing1 gaai1,路名
 水東路,seoi2 dung1 lou6,路名
 水榕樹巷,seoi2 jung4 syu6 hong6,路名
 水榕路,seoi2 jung4 lou6,路名
 水池巷,seoi2 ci4 hong6,路名
 水沙路,seoi2 saa1 lou6,路名
+水泉坳街,seoi2 cyun4 aau3 gaai1,路名
 水渠道,seoi2 keoi4 dou6,路名
 水灣路,seoi2 waan1 lou6,路名
 水蔭路,seoi2 jam3 lou6,路名
+水蕉新村路,seoi2 ziu1 san1 cyun1 lou6,路名
 水街,seoi2 gaai1,路名
 水西路,seoi2 sai1 lou6,路名
+水車館街,seoi2 ce1 gun2 gaai1,路名
+水邊圍交匯處,seoi2 bin1 wai4 gaau1 wui6 cyu3,路名
+水邊圍路,seoi2 bin1 wai4 lou6,路名
 水邊街,seoi2 bin1 gaai1,路名
 水頭路,seoi2 tau4 lou6,路名
 永九快速路,wing5 gau2 faai3 cuk1 lou6,路名
 永光路,wing5 gwong1 lou6,路名
 永利皇宮,wing5 lei6 wong4 gung1,路名
 永利街,wing5 lei6 gaai1,路名
+永創街,wing5 cong3 gaai1,路名
 永勝街,wing5 sing3 gaai1,路名
 永勝路,wing5 sing3 lou6,路名
 永吉街,wing5 gat1 gaai1,路名
 永和大橋,wing5 wo4 daai6 kiu4,路名
 永和大道,wing5 wo4 daai6 dou6,路名
 永和街,wing5 wo4 gaai1,路名
+永基路,wing5 gei1 lou6,路名
+永孝街,wing5 haau3 gaai1,路名
 永安大道,wing5 on1 daai6 dou6,路名
 永安街,wing5 on1 gaai1,路名
 永安路,wing5 on1 lou6,路名
+永定道,wing5 ding6 dou6,路名
 永定門街,wing5 ding6 mun4 gaai1,路名
 永平八一路,wing5 ping4 baat3 jat1 lou6,路名
 永平友誼路,wing5 ping4 jau2 ji4 lou6,路名
+永平街,wing5 ping4 gaai1,路名
 永平路,wing5 ping4 lou6,路名
 永平隧道,wing5 ping4 seoi6 dou6,路名
 永康街,wing5 hong1 gaai1,路名
+永建路,wing5 gin3 lou6,路名
+永德街,wing5 dak1 gaai1,路名
+永德路,wing5 dak1 lou6,路名
+永愛道,wing5 oi3 dou6,路名
 永明大道,wing5 ming4 daai6 dou6,路名
+永明街,wing5 ming4 gaai1,路名
 永星路,wing5 sing1 lou6,路名
+永星里,wing5 sing1 lei5,路名
+永業街,wing5 jip6 gaai1,路名
 永樂街,wing5 lok6 gaai1,路名
 永泰道,wing5 taai3 dou6,路名
 永泰集賢路,wing5 taai3 zaap6 jin4 lou6,路名
 永清路,wing5 cing1 lou6,路名
 永發大道,wing5 faat3 daai6 dou6,路名
+永祥街,wing5 coeng4 gaai1,路名
 永祥路,wing5 coeng4 lou6,路名
+永福街,wing5 fuk1 gaai1,路名
 永福西大街,wing5 fuk1 sai1 daai6 gaai1,路名
 永福路,wing5 fuk1 lou6,路名
+永立街,wing5 laap6 gaai1,路名
+永興街,wing5 hing1 gaai1,路名
 永興路,wing5 hing3 lou6,路名
 永豐街,wing5 fung1 gaai1,路名
+永豐西街,wing5 fung1 sai1 gaai1,路名
+永賢街,wing5 jin4 gaai1,路名
 永隆街,wing5 lung4 gaai1,路名
 永順大道,wing5 seon6 daai6 dou6,路名
+永順街,wing5 seon6 gaai1,路名
 汀九橋,ding1 gau2 kiu4,路名
 汀太路,ding1 taai3 lou6,路名
+汀慶路,ding1 hing3 lou6,路名
 汀角路,ding1 gok3 lou6,路名
+汀逸路,ding1 jat6 lou6,路名
+汀麗路,ding1 lai6 lou6,路名
 汕尾大道,saan3 mei5 daai6 dou6,路名
 汕揭高速,saan3 kit3 gou1 cuk1,路名
 汕揭高速公路,saan3 kit3 gou1 cuk1 gung1 lou6,路名
@@ -47000,6 +48343,8 @@ char,jyutping,category
 江南西路,gong1 naam4 sai1 lou6,路名
 江南路,gong1 naam4 lou6,路名
 江城路,gong1 sing4 lou6,路名
+江埔路,gong1 bou3 lou6,路名
+江大路,gong1 daai6 lou6,路名
 江景路,gong1 ging2 lou6,路名
 江會路,gong1 wui6 lou6,路名
 江月路,gong1 jyut6 lou6,路名
@@ -47017,6 +48362,7 @@ char,jyutping,category
 江美路,gong1 mei5 lou6,路名
 江肇高速,gong1 siu6 gou1 cuk1,路名
 江肇高速公路,gong1 siu6 gou1 cuk1 gung1 lou6,路名
+江蘇街,gong1 sou1 gaai1,路名
 江蘇路,gong1 sou1 lou6,路名
 江西街,gong1 sai1 gaai1,路名
 江門大道,gong1 mun4 daai6 dou6,路名
@@ -47030,7 +48376,19 @@ char,jyutping,category
 汾江中路,fan4 gong1 zung1 lou6,路名
 汾江南路,fan4 gong1 naam4 lou6,路名
 沁園路,sam3 jyun4 lou6,路名
+沃泰街,juk1 taai3 gaai1,路名
+沐元街,muk6 jyun4 gaai1,路名
+沐安街,muk6 on1 gaai1,路名
+沐寧街,muk6 ning4 gaai1,路名
+沐朗街,muk6 long5 gaai1,路名
+沐泰街,muk6 taai3 gaai1,路名
+沐禮街,muk6 lai5 gaai1,路名
+沐縉街,muk6 zeon3 gaai1,路名
+沐翠街,muk6 ceoi3 gaai1,路名
+沐虹街,muk6 hung4 gaai1,路名
 沐陂路,muk6 bei1 lou6,路名
+沙下徑,saa1 haa6 ging3,路名
+沙下路,saa1 haa6 lou6,路名
 沙井北環路,saa1 zeng2 bak1 waan4 lou6,路名
 沙井新安路,saa1 zeng2 san1 on1 lou6,路名
 沙井西環路,saa1 zeng2 sai1 waan4 lou6,路名
@@ -47042,11 +48400,15 @@ char,jyutping,category
 沙嘴路,saa1 zeoi2 lou6,路名
 沙園路,saa1 jyun2 lou6,路名
 沙園路,saa1 jyun4 lou6,路名
+沙埔村路,saa1 bou3 cyun1 lou6,路名
 沙太公路,saa1 taai3 gung1 lou6,路名
 沙太路,saa1 taai3 lou6,路名
+沙安街,saa1 on1 gaai1,路名
 沙宣道,saa1 syun1 dou6,路名
 沙尾路,saa1 mei5 lou6,路名
+沙嶺道,saa1 ling5 dou6,路名
 沙欄仔街,saa1 laan4 zai2 gaai1,路名
+沙欄路,saa1 laan4 lou6,路名
 沙江路,saa1 gong1 lou6,路名
 沙河東路,saa1 ho2 dung1 lou6,路名
 沙河東路,saa1 ho4 dung1 lou6,路名
@@ -47056,6 +48418,7 @@ char,jyutping,category
 沙河西路,saa1 ho4 sai1 lou6,路名
 沙河路,saa1 ho2 lou6,路名
 沙河路,saa1 ho4 lou6,路名
+沙洲里路,saa1 zau1 lei5 lou6,路名
 沙浦道,saa1 pou2 dou6,路名
 沙涌南環村路,saa1 cung1 naam4 waan4 cyun1 lou6,路名
 沙深路,saa1 sam1 lou6,路名
@@ -47066,19 +48429,33 @@ char,jyutping,category
 沙灣大橋,saa1 waan1 daai6 kiu4,路名
 沙灣徑,saa1 waan1 ging3,路名
 沙灣路,saa1 waan1 lou6,路名
+沙燕橋,saa1 jin3 kiu4,路名
 沙田㘭道,saa1 tin4 aau1 dou6,路名
 沙田圍路,saa1 tin4 wai4 lou6,路名
 沙田坳道,saa1 tin4 aau3 dou6,路名
+沙田嶺路,saa1 tin4 ling5 lou6,路名
+沙田正街,saa1 tin4 zing3 gaai1,路名
 沙田繞道,saa1 tin4 jiu2 dou6,路名
 沙田路,saa1 tin4 lou6,路名
 沙田鄉事會路,saa1 tin4 hoeng1 si6 wui6 lou6,路名
+沙田頭路,saa1 tin4 tau4 lou6,路名
 沙福道,saa1 fuk1 dou6,路名
 沙荷路,saa1 ho4 lou6,路名
+沙角尾路,saa1 gok3 mei5 lou6,路名
 沙角街,saa1 gok3 gaai1,路名
 沙頭角公路,saa1 tau4 gok3 gung1 lou6,路名
+沙頭角公路石涌凹段,saa1 tau4 gok3 gung1 lou6 sek6 cung1 nap1 dyun6,路名
+沙頭角公路禾坑段,saa1 tau4 gok3 gung1 lou6 wo4 haang1 dyun6,路名
+沙頭角公路馬尾下段,saa1 tau4 gok3 gung1 lou6 maa5 mei5 haa6 dyun6,路名
+沙頭角公路龍躍頭段,saa1 tau4 gok3 gung1 lou6 lung4 joek3 tau4 dyun6,路名
 沙鹽路,saa1 jim4 lou6,路名
+沛榮里,pui3 wing4 lei5,路名
+河上鄉排峰路,ho4 soeng6 hoeng1 paai4 fung1 lou6,路名
+河上鄉路,ho4 soeng6 hoeng1 lou6,路名
+河傍街,ho4 pong4 gaai1,路名
 河傍路,ho4 bong6 lou6,路名
 河內道,ho4 noi6 dou6,路名
+河旺街,ho4 wong6 gaai1,路名
 河東中心路,ho4 dung1 zung1 sam1 lou6,路名
 河東路,ho4 dung1 lou6,路名
 河桂高速,ho4 gwai3 gou1 cuk1,路名
@@ -47088,20 +48465,29 @@ char,jyutping,category
 河渡大橋,ho4 dou6 daai6 kiu4,路名
 河源大道,ho2 jyun4 daai6 dou6,路名
 河濱路,ho4 ban1 lou6,路名
+河瀝背街,ho4 lik1 bui3 gaai1,路名
+河田街,ho4 tin4 gaai1,路名
 河田西路,ho4 tin4 sai1 lou6,路名
 河畔路,ho4 bun6 lou6,路名
 河百高速,ho4 baak3 gou1 cuk1,路名
 河百高速公路,ho4 baak3 gou1 cuk1 gung1 lou6,路名
 河背街,ho4 bui3 gaai1,路名
+河興街,ho4 hing1 gaai1,路名
 河邊新街,ho4 bin1 san1 gaai1,路名
 河都高速,ho4 dou1 gou1 cuk1,路名
 河都高速公路,ho4 dou1 gou1 cuk1 gung1 lou6,路名
 河龍高速,ho4 lung4 gou1 cuk1,路名
 河龍高速公路,ho4 lung4 gou1 cuk1 gung1 lou6,路名
 油城路,jau4 sing4 lou6,路名
+油塘道,jau4 tong4 dou6,路名
+油塘里,jau4 tong4 lei5,路名
 油旺里,jau4 wong6 lei5,路名
 油街,jau4 gaai1,路名
+油麻地交匯處,jau4 maa4 dei2 gaau1 wui6 cyu3,路名
+油麻磡路,jau4 maa4 ham3 lou6,路名
+油麻莆街,jau4 maa4 pou4 gaai1,路名
 治民街,zi6 man4 gaai1,路名
+治河路,zi6 ho4 lou6,路名
 沿江中路,jyun4 gong1 zung1 lou6,路名
 沿江東路,jyun4 gong1 dung1 lou6,路名
 沿江西路,jyun4 gong1 sai1 lou6,路名
@@ -47119,7 +48505,9 @@ char,jyutping,category
 法院道,faat3 jyun2 dou6,路名
 泗黎路,si3 lai4 lou6,路名
 泗𠵼街,si3 mang1 gaai1,路名
+波地路,bo1 dei2 lou6,路名
 波斯富街,bo1 si1 fu3 gaai1,路名
+波樓路,bo1 lau2 lou6,路名
 波海湖隧道,bo1 hoi2 wu4 seoi6 dou6,路名
 波老道,bo1 lou5 dou6,路名
 波鞋街,bo1 haai4 gaai1,路名
@@ -47127,11 +48515,17 @@ char,jyutping,category
 泥崗西路,nai4 gong1 sai1 lou6,路名
 泥崗路,nai4 gong1 lou6,路名
 泮塘路,bun6 tong4 lou6,路名
+泮涌路,pun3 cung1 lou6,路名
+泰利街,taai3 lei6 gaai1,路名
 泰安路,taai3 on1 lou6,路名
 泰康路,taai3 hong1 lou6,路名
+泰民街,taai3 man4 gaai1,路名
 泰河路,taai3 ho4 lou6,路名
 泰興路,taai3 hing1 lou6,路名
+泰豐街,taai3 fung1 gaai1,路名
+洋松街,joeng4 cung4 gaai1,路名
 洋田路,joeng4 tin4 lou6,路名
+洋葵徑,joeng4 kwai4 ging3,路名
 洗衣街,sai2 ji1 gaai1,路名
 洛溪大橋,lok3 kai1 daai6 kiu4,路名
 洛溪大橋,lok6 kai1 daai6 kiu4,路名
@@ -47144,26 +48538,49 @@ char,jyutping,category
 洞企山隧道,dung6 kei5 saan1 seoi6 dou6,路名
 洞企石路,dung6 kei5 sek6 lou6,路名
 洞庭路,dung6 ting4 lou6,路名
+洞梓山路,dung6 zi2 saan1 lou6,路名
+洞梓路,dung6 zi2 lou6,路名
+洪亮路,hung4 loeng6 lou6,路名
+洪儒路,hung4 jyu4 lou6,路名
+洪元路,hung4 jyun4 lou6,路名
+洪基路,hung4 gei1 lou6,路名
+洪堤路,hung4 tai4 lou6,路名
 洪天路,hung4 tin1 lou6,路名
+洪安里,hung4 on1 lei5,路名
 洪山路,hung4 saan1 lou6,路名
+洪平路,hung4 ping4 lou6,路名
 洪德路,hung4 dak1 lou6,路名
 洪德路立交橋,hung4 dak1 lou6 laap6 gaau1 kiu4,路名
+洪志路,hung4 zi3 lou6,路名
 洪恩橋,hung4 jan1 kiu4,路名
+洪柏路,hung4 paak3 lou6,路名
+洪水橋大街,hung4 seoi2 kiu4 daai6 gaai1,路名
+洪水橋田心路,hung4 seoi2 kiu4 tin4 sam1 lou6,路名
 洪湖西路,hung4 wu4 sai1 lou6,路名
 洪湖路,hung4 wu4 lou6,路名
+洪祥路,hung4 coeng4 lou6,路名
+洪聖街,hung4 sing3 gaai1,路名
 洪運路,hung4 wan6 lou6,路名
 洪達路,hung4 daat6 lou6,路名
+洪雅路,hung4 ngaa5 lou6,路名
+洪順路,hung4 seon6 lou6,路名
 洪鶴大橋,hung4 hok6 daai6 kiu4,路名
 洲仔路,zau1 zai2 lou6,路名
 洲咀大街,zau1 zeoi2 daai6 gaai1,路名
 洲山路,zau1 saan1 lou6,路名
 洲石路,zau1 sek6 lou6,路名
 洲街大橋,zau1 gaai1 daai6 kiu4,路名
+洲頭南路,zau1 tau4 naam4 lou6,路名
 洲頭咀隧道,zau1 tau4 zeoi2 seoi6 dou6,路名
+洲頭西路,zau1 tau4 sai1 lou6,路名
 派潭大道,paai3 taam4 daai6 dou6,路名
 派街高速,paai3 gaai1 gou1 cuk1,路名
 派街高速公路,paai3 gaai1 gou1 cuk1 gung1 lou6,路名
 流塘路,lau4 tong4 lou6,路名
+流業街,lau4 jip6 gaai1,路名
+流水響道,lau4 seoi2 hoeng2 dou6,路名
+流水響郊遊徑,lau4 seoi2 hoeng2 gaau1 jau4 ging3,路名
+流浮山道,lau4 fau4 saan1 dou6,路名
 流溪河大橋,lau4 kai1 ho4 daai6 kiu4,路名
 流溪河隧道,lau4 kai1 ho4 seoi6 dou6,路名
 流花路,lau4 faa1 lou6,路名
@@ -47171,10 +48588,22 @@ char,jyutping,category
 浙江路,zit3 gong1 lou6,路名
 浣紗街,wun5 saa1 gaai1,路名
 浣花路,wun2 faa1 lou6,路名
+浩和街,hou6 wo4 gaai1,路名
+浩洋街,hou6 joeng4 gaai1,路名
+浩海街,hou6 hoi2 gaai1,路名
+浩發里,hou6 faat3 lei5,路名
+浩福街,hou6 fuk1 gaai1,路名
+浩船街,hou6 syun4 gaai1,路名
+浩財里,hou6 coi4 lei5,路名
+浩逸街,hou6 jat6 gaai1,路名
+浩運街,hou6 wan6 gaai1,路名
 浪白路,long6 baak6 lou6,路名
 海三路,hoi2 saam1 lou6,路名
+海下路,hoi2 haa6 lou6,路名
 海五路,hoi2 ng5 lou6,路名
+海光街,hoi2 gwong1 gaai1,路名
 海八路,hoi2 baat3 lou6,路名
+海利街,hoi2 lei6 gaai1,路名
 海南路,hoi2 naam4 lou6,路名
 海印大橋,hoi2 jan3 daai6 kiu4,路名
 海印橋,hoi2 jan3 kiu4,路名
@@ -47186,26 +48615,39 @@ char,jyutping,category
 海塱東路,hoi2 long5 dung1 lou6,路名
 海壇街,hoi2 taan4 gaai1,路名
 海壩街,hoi2 baa3 gaai1,路名
+海天徑,hoi2 tin1 ging3,路名
 海安路,hoi2 on1 lou6,路名
+海富街,hoi2 fu3 gaai1,路名
+海寧街,hoi2 ning4 gaai1,路名
+海寶路,hoi2 bou2 lou6,路名
 海居路,hoi2 geoi1 lou6,路名
 海帆道,hoi2 faan4 dou6,路名
 海庭道,hoi2 ting4 dou6,路名
 海德三道,hoi2 dak1 saam1 dou6,路名
+海德街,hoi2 dak1 gaai1,路名
 海怡路,hoi2 ji4 lou6,路名
 海文路,hoi2 man4 lou6,路名
 海昌街,hoi2 coeng1 gaai1,路名
 海明路,hoi2 ming4 lou6,路名
+海映路,hoi2 jing2 lou6,路名
+海晏街,hoi2 aan3 gaai1,路名
 海景大道,hoi2 ging2 daai6 dou6,路名
+海景街,hoi2 ging2 gaai1,路名
 海月路,hoi2 jyut6 lou6,路名
+海棠路,hoi2 tong4 lou6,路名
 海業路,hoi2 jip6 lou6,路名
+海榮路,hoi2 wing4 lou6,路名
 海樂路,hoi2 lok6 lou6,路名
 海泓道,hoi2 wang4 dou6,路名
 海洋公園道,hoi2 joeng4 gung1 jyun2 dou6,路名
 海洲路,hoi2 zau1 lou6,路名
+海浪徑,hoi2 long6 ging3,路名
 海涌路,hoi2 cung1 lou6,路名
 海清路,hoi2 cing1 lou6,路名
 海港大道,hoi2 gong2 daai6 dou6,路名
 海港路,hoi2 gong2 lou6,路名
+海澄湖畔路,hoi2 cing4 wu4 bun6 lou6,路名
+海澄街,hoi2 cing4 gaai1,路名
 海澤街,hoi2 zaak6 gaai1,路名
 海濱北路,hoi2 ban1 bak1 lou6,路名
 海濱南路,hoi2 ban1 naam4 lou6,路名
@@ -47213,6 +48655,7 @@ char,jyutping,category
 海濱路,hoi2 ban1 lou6,路名
 海濱道,hoi2 ban1 dou6,路名
 海灘道,hoi2 taan1 dou6,路名
+海灣街,hoi2 waan1 gaai1,路名
 海燕路,hoi2 jin3 lou6,路名
 海珠橋,hoi2 zyu1 kiu4,路名
 海珠涌大橋,hoi2 zyu1 cung1 daai6 kiu4,路名
@@ -47220,20 +48663,32 @@ char,jyutping,category
 海珠路,hoi2 zyu1 lou6,路名
 海田路,hoi2 tin4 lou6,路名
 海皇路,hoi2 wong4 lou6,路名
+海盛路,hoi2 sing6 lou6,路名
 海聯路,hoi2 lyun4 lou6,路名
+海興路,hoi2 hing1 lou6,路名
+海華路,hoi2 waa4 lou6,路名
 海虹路,hoi2 hung4 lou6,路名
+海裕街,hoi2 jyu6 gaai1,路名
+海角街,hoi2 gok3 gaai1,路名
 海角路,hoi2 gok3 lou6,路名
+海貴路,hoi2 gwai3 lou6,路名
+海輝道,hoi2 fai1 dou6,路名
 海逸路,hoi2 jat6 lou6,路名
+海逸道,hoi2 jat6 dou6,路名
 海邊新街,hoi2 bin1 san1 gaai1,路名
 海防大廈,hoi2 fong4 daai6 haa6,路名
 海防道,hoi2 fong4 dou6,路名
 海陵大堤,hoi2 ling4 daai6 tai4,路名
 海陽路,hoi2 joeng4 lou6,路名
 海霞路,hoi2 haa4 lou6,路名
+海風徑,hoi2 fung1 ging3,路名
 海風路,hoi2 fung1 lou6,路名
+海鳴路,hoi2 ming4 lou6,路名
 海鷗大橋,hoi2 au1 daai6 kiu4,路名
+海麗街,hoi2 lai6 gaai1,路名
 海龍路,hoi2 lung4 lou6,路名
 涌東路,cung1 dung1 lou6,路名
+涌業路,cung1 jip6 lou6,路名
 涌美路,cung1 mei5 lou6,路名
 淇澳大橋,kei4 ou3 daai6 kiu4,路名
 淘金路,tou4 gam1 lou6,路名
@@ -47242,6 +48697,7 @@ char,jyutping,category
 深中大橋,sam1 zung1 daai6 kiu4,路名
 深中通道,sam1 zung1 tung1 dou6,路名
 深中隧道,sam1 zung1 seoi6 dou6,路名
+深井村路,sam1 zeng2 cyun1 lou6,路名
 深南中路,sam1 naam4 zung1 lou6,路名
 深南大道,sam1 naam4 daai6 dou6,路名
 深南東路,sam1 naam4 dung1 lou6,路名
@@ -47256,32 +48712,44 @@ char,jyutping,category
 深圳灣大橋,sam1 zan3 waan1 daai6 kiu4,路名
 深圳繞城高速,sam1 zan3 jiu2 sing4 gou1 cuk1,路名
 深圳繞城高速公路,sam1 zan3 jiu2 sing4 gou1 cuk1 gung1 lou6,路名
+深圳街,sam1 zan3 gaai1,路名
 深屈道,sam1 wat1 dou6,路名
 深岑高速,sam1 sam4 gou1 cuk1,路名
 深岑高速公路,sam1 sam4 gou1 cuk1 gung1 lou6,路名
 深巷橫街,sam1 hong6 waang4 gaai1,路名
+深康路,sam1 hong1 lou6,路名
 深惠路,sam1 wai6 lou6,路名
+深慈街,sam1 ci4 gaai1,路名
 深旺道,sam1 wong6 dou6,路名
+深水灣徑,sam1 seoi2 waan1 ging3,路名
 深水灣道,sam1 seoi2 waan1 dou6,路名
+深水角徑,sam1 seoi2 gok3 ging3,路名
 深汕公路,sam1 saan3 gung1 lou6,路名
 深汕大道,sam1 saan3 daai6 dou6,路名
 深汕路,sam1 saan3 lou6,路名
 深汕高速,sam1 saan3 gou1 cuk1,路名
 深汕高速公路,sam1 saan3 gou1 cuk1 gung1 lou6,路名
+深涌村路,sam1 cung1 cyun1 lou6,路名
+深涌路,sam1 cung1 lou6,路名
 深港路,sam1 gong2 lou6,路名
 深灣一路,sam1 waan1 jat1 lou6,路名
 深灣二路,sam1 waan1 ji6 lou6,路名
 深灣四路,sam1 waan1 sei3 lou6,路名
+深灣路,sam1 waan1 lou6,路名
 深灣道,sam1 waan1 dou6,路名
+深盛路,sam1 sing6 lou6,路名
 深羅高速,sam1 lo4 gou1 cuk1,路名
 深羅高速公路,sam1 lo4 gou1 cuk1 gung1 lou6,路名
 深葵公路,sam1 kwai4 gung1 lou6,路名
+深豐路,sam1 fung1 lou6,路名
 深鹽路,sam1 jim4 lou6,路名
 淺水灣道,cin2 seoi2 waan1 dou6,路名
 淺海大橋,cin2 hoi2 daai6 kiu4,路名
 添福道,tim1 fuk1 dou6,路名
 添美道,tim1 mei5 dou6,路名
 添華道,tim1 waa4 dou6,路名
+添馬街,tim1 maa5 gaai1,路名
+清城路,cing1 sing4 lou6,路名
 清塘路,cing1 tong4 lou6,路名
 清平巷,cing1 ping4 hong6,路名
 清平新街,cing1 ping4 san1 gaai1,路名
@@ -47289,41 +48757,54 @@ char,jyutping,category
 清平路,cing1 ping4 lou6,路名
 清平高速,cing1 ping4 gou1 cuk1,路名
 清平高速公路,cing1 ping4 gou1 cuk1 gung1 lou6,路名
+清心街,cing1 sam1 gaai1,路名
 清憑高速,cing1 pang4 gou1 cuk1,路名
 清憑高速公路,cing1 pang4 gou1 cuk1 gung1 lou6,路名
+清曉路,cing1 hiu2 lou6,路名
 清林路,cing1 lam4 lou6,路名
+清梅街,cing1 mui4 gaai1,路名
 清水灣道,cing1 seoi2 waan1 dou6,路名
 清河路,cing1 ho4 lou6,路名
 清泉路,cing1 cyun4 lou6,路名
 清潭東路,cing1 taam4 dung1 lou6,路名
+清甜街,cing1 tim4 gaai1,路名
 清華街,cing1 waa4 gaai1,路名
 清蓮路,cing1 lin4 lou6,路名
 清西大橋,cing1 sai1 daai6 kiu4,路名
+清譽街,cing1 jyu6 gaai1,路名
 清連高速,cing1 lin4 gou1 cuk1,路名
 清連高速公路,cing1 lin4 gou1 cuk1 gung1 lou6,路名
 清遠大道,cing1 jyun5 daai6 dou6,路名
 清雲高速,cing1 wan4 gou1 cuk1,路名
 清雲高速公路,cing1 wan4 gou1 cuk1 gung1 lou6,路名
 清風街,cing1 fung1 gaai1,路名
+清風街天橋,cing1 fung1 gaai1 tin1 kiu4,路名
 清飛公路,cing1 fei1 gung1 lou6,路名
 清龍路,cing1 lung4 lou6,路名
 渝湛高速,jyu4 zaam3 gou1 cuk1,路名
 渝湛高速公路,jyu4 zaam3 gou1 cuk1 gung1 lou6,路名
 渡船街,dou6 syun4 gaai1,路名
+渡船街天橋,dou6 syun4 gaai1 tin1 kiu4,路名
 渡華路,dou6 waa4 lou6,路名
 渣甸坊,zaa1 din1 fong1,路名
 渣甸街,zaa1 din1 gaai1,路名
 渣華道,zaa1 waa4 dou6,路名
 渤海路,but6 hoi2 lou6,路名
+渭州道,wai6 zau1 dou6,路名
+港中里,gong2 zung1 lei5,路名
 港前大道,gong2 cin4 daai6 dou6,路名
 港前路,gong2 cin4 lou6,路名
 港口路,gong2 hau2 lou6,路名
+港威大道,gong2 wai1 daai6 dou6,路名
 港山大街,gong2 saan1 daai6 gaai1,路名
+港島徑,gong2 dou2 ging3,路名
 港島西雨水排放隧道,gong2 dou2 sai1 jyu5 seoi2 paai4 fong3 seoi6 dou6,路名
+港攸路,gong2 jau4 lou6,路名
 港昌路,gong2 coeng1 lou6,路名
 港景街,gong2 ging2 gaai1,路名
 港澳車北上,gong2 ou3 ce1 bak1 soeng6,路名
 港灣大道,gong2 waan1 daai6 dou6,路名
+港灣徑,gong2 waan1 ging3,路名
 港灣路,gong2 waan1 lou6,路名
 港灣道,gong2 waan1 dou6,路名
 港珠澳口岸環形馬路,gong2 zyu1 ou3 hau2 ngon6 waan4 jing4 maa5 lou6,路名
@@ -47341,36 +48822,62 @@ char,jyutping,category
 湖北街,wu4 bak1 gaai1,路名
 湖南街,wu4 naam4 gaai1,路名
 湖南路,wu4 naam4 lou6,路名
+湖安街,wu4 on1 gaai1,路名
+湖山路,wu4 saan1 lou6,路名
+湖康街,wu4 hong1 gaai1,路名
 湖景路,wu4 ging2 lou6,路名
+湖暉街,wu4 fai1 gaai1,路名
+湖月街,wu4 jyut6 gaai1,路名
 湖海路,wu4 hoi2 lou6,路名
 湖濱路,wu4 ban1 lou6,路名
+湖畔街,wu4 bun6 gaai1,路名
+湖秀街,wu4 sau3 gaai1,路名
+湖翠路,wu4 ceoi3 lou6,路名
 湛塘路,zaam3 tong4 lou6,路名
 湛徐高速,zaam3 ceoi4 gou1 cuk1,路名
 湛徐高速公路,zaam3 ceoi4 gou1 cuk1 gung1 lou6,路名
 湛江海灣大橋,zaam1 gong1 hoi2 waan1 daai6 kiu4,路名
 湛江海灣大橋,zaam3 gong1 hoi2 waan1 daai6 kiu4,路名
+湧浪路,jung2 long6 lou6,路名
 湯村路,tong1 cyun1 lou6,路名
+源安街,jyun4 on1 gaai1,路名
+源康街,jyun4 hong1 gaai1,路名
+源昌里,jyun4 coeng1 lei5,路名
 源禾路,jyun4 wo4 lou6,路名
+源遠街,jyun4 jyun5 gaai1,路名
+源順圍,jyun4 seon6 wai4,路名
 溪峽街,kai1 hap6 gaai1,路名
+溫思勞街,wan1 si1 lou4 gaai1,路名
 溫泉大道,wan1 cyun4 daai6 dou6,路名
 溫泉流溪河特大橋,wan1 cyun4 lau4 kai1 ho4 dak6 daai6 kiu4,路名
 溫涌路,wan1 cung1 lou6,路名
 溼地公園路,sap1 dei6 gung1 jyun2 lou6,路名
 滘心大道,gaau3 sam1 daai6 dou6,路名
+滘西新村路,gaau3 sai1 san1 cyun1 lou6,路名
 滿壽路,mun5 sau6 lou6,路名
 漁中路,jyu4 zung1 lou6,路名
 漁光道,jyu4 gwong1 dou6,路名
+漁利街,jyu4 lei6 gaai1,路名
 漁北路,jyu4 bak1 lou6,路名
 漁安苑道,jyu4 on1 jyun2 dou6,路名
+漁安街,jyu4 on1 gaai1,路名
 漁尾大橋,jyu4 mei5 daai6 kiu4,路名
+漁暉道,jyu4 fai1 dou6,路名
 漁東路,jyu4 dung1 lou6,路名
+漁歌街,jyu4 go1 gaai1,路名
+漁獲街,jyu4 wok6 gaai1,路名
 漁興路,jyu4 hing1 lou6,路名
+漁豐街,jyu4 fung1 gaai1,路名
+漆咸圍,cat1 haam4 wai4,路名
 漆咸道,cat1 haam4 dou6,路名
+漆咸道北,cat1 haam4 dou6 bak1,路名
+漆咸道南,cat1 haam4 dou6 naam4,路名
 演藝道,jin2 ngai6 dou6,路名
 演達大道,jin2 daat6 daai6 dou6,路名
 演達路,jin2 daat6 lou6,路名
 漠江路,mok6 gong1 lou6,路名
 漢口道,hon3 hau2 dou6,路名
+漢寧頓道,hon3 ning4 deon6 dou6,路名
 漢溪大道,hon3 kai1 daai6 dou6,路名
 漢溪隧道,hon3 kai1 seoi6 dou6,路名
 漱珠橋,sau3 zyu1 kiu4,路名
@@ -47393,8 +48900,13 @@ char,jyutping,category
 潮莞高速,ciu4 gun2 gou1 cuk1,路名
 潮莞高速公路,ciu4 gun2 gou1 cuk1 gung1 lou6,路名
 澄平街,cing4 ping4 gaai1,路名
+澄麗路,cing4 lai6 lou6,路名
 澤安道,zaak6 on1 dou6,路名
+澤安道南,zaak6 on1 dou6 naam4,路名
+澤欣路,zaak6 jan1 lou6,路名
 澤田路,zaak6 tin4 lou6,路名
+澤祥街,zaak6 coeng4 gaai1,路名
+澤豐街,zaak6 fung1 gaai1,路名
 澳景路,ou3 ging2 lou6,路名
 澳洲廣播公司,ou3 zau1 gwong2 bo3 gung1 si1,路名
 澳門商貿酒店,ou3 mun2 soeng1 mau6 zau2 dim3,路名
@@ -47428,12 +48940,16 @@ char,jyutping,category
 濱江路,ban1 gong1 lou6,路名
 濱河大道,ban1 ho4 daai6 dou6,路名
 濱海大道,ban1 hoi2 daai6 dou6,路名
+濱海街,ban1 hoi2 gaai1,路名
 濱海路,ban1 hoi2 lou6,路名
 濱湖路,ban1 wu4 lou6,路名
 瀋海高速,sam2 hoi2 gou1 cuk1,路名
 瀋海高速公路,sam2 hoi2 gou1 cuk1 gung1 lou6,路名
+瀑布灣道,buk6 bou3 waan1 dou6,路名
 瀛洲路,jing4 zau1 lou6,路名
 瀝心沙東路,lik1 sam1 saa1 dung1 lou6,路名
+瀝源橋,lik1 jyun4 kiu4,路名
+瀝源街,lik1 jyun4 gaai1,路名
 瀝苑路,lik1 jyun2 lou6,路名
 瀝西路,lik1 sai1 lou6,路名
 瀝雄路,lik1 hung4 lou6,路名
@@ -47445,14 +48961,21 @@ char,jyutping,category
 灌鳳高速公路,gun3 fung6 gou1 cuk1 gung1 lou6,路名
 灕江橋,lei4 gong1 kiu4,路名
 灕江路,lei4 gong1 lou6,路名
+灣仔交匯處,waan1 zai2 gaau1 wui6 cyu3,路名
 灣仔海鮮街,waan1 zai2 hoi2 sin1 gaai1,路名
+灣仔自然徑,waan1 zai2 zi6 jin4 ging3,路名
 灣仔道,waan1 zai2 dou6,路名
 灣廈路,waan1 haa6 lou6,路名
 灣景街,waan1 ging2 gaai1,路名
 火炭路,fo2 taan3 lou6,路名
+火石道,fo2 sek6 dou6,路名
 火船頭街,fo2 syun4 tau4 gaai1,路名
+灰沙圍里,fui1 saa1 wai4 lei5,路名
 灰爐斜巷,fui1 lou4 ce4 hong6,路名
 灰爐石級,fui1 lou4 sek6 kap1,路名
+灰窰角街,fui1 jiu4 gok3 gaai1,路名
+灰窰里,fui1 jiu4 lei5,路名
+炭山路,taan3 saan1 lou6,路名
 炮仗街,paau3 zoeng2 gaai1,路名
 炮台山道,paau3 toi4 saan1 dou6,路名
 炮台街,paau3 toi4 gaai1,路名
@@ -47460,17 +48983,23 @@ char,jyutping,category
 烏溪沙路,wu1 kai1 saa1 lou6,路名
 烏石港高速,wu1 sek6 gong2 gou1 cuk1,路名
 烏石港高速公路,wu1 sek6 gong2 gou1 cuk1 gung1 lou6,路名
+烏蛟騰路,wu1 gaau1 tang4 lou6,路名
+烏蛟騰郊遊徑,wu1 gaau1 tang4 gaau1 jau4 ging3,路名
 煙墩山隧道,jin1 deon1 saan1 seoi6 dou6,路名
 煙墩路,jin1 deon1 lou6,路名
 煙廠街,jin1 cong2 gaai1,路名
 煙雨路,jin1 jyu5 lou6,路名
+照潭徑,ziu3 taam4 ging3,路名
+熙和街,hei1 wo4 gaai1,路名
 熙龍里,hei1 lung4 lei5,路名
 燈湖路,dang1 wu4 lou6,路名
 燒灰爐口,siu1 fui1 lou4 hau2,路名
 燒灰爐街,siu1 fui1 lou4 gaai1,路名
 燕南路,jin3 naam4 lou6,路名
 燕子崗路,jin3 zi2 gong1 lou6,路名
+燕子里,jin3 zi2 lei5,路名
 燕安街,jin3 on1 gaai1,路名
+燕崗路,jin3 gong1 lou6,路名
 燕嶺路,jin3 leng5 lou6,路名
 燕翔路,jin3 coeng4 lou6,路名
 營地大街,jing4 dei6 daai6 gaai1,路名
@@ -47482,19 +49011,29 @@ char,jyutping,category
 爛鬼樓新街,laan6 gwai2 lau4 san1 gaai1,路名
 爲民路,wai4 man4 lou6,路名
 爵祿街,zoek3 luk6 gaai1,路名
+爹核士街,de1 wat6 si2 gaai1,路名
 爹核士街,de1 wat6 si6 gaai1,路名
 牌坊街,paai4 fong1 gaai1,路名
+牙鷹洲街,ngaa4 jing1 zau1 gaai1,路名
+牛池灣街,ngau4 ci4 waan1 gaai1,路名
 牛津道,ngau4 zeon1 dou6,路名
+牛湖托街,ngau4 wu4 tok3 gaai1,路名
+牛潭尾路,ngau4 taam4 mei5 lou6,路名
+牛皮沙街,ngau4 pei4 saa1 gaai1,路名
 牛角龍路,ngau4 gok3 lung4 lou6,路名
 牛頭山隧道,ngau4 tau4 saan1 seoi6 dou6,路名
 牛頭角下邨周邊街道,ngau4 tau4 gok3 haa6 cyun1 zau1 bin1 gaai1 dou6,路名
 牛頭角道,ngau4 tau4 gok3 dou6,路名
+牡丹街,maau5 daan1 gaai1,路名
 牡丹路,maau5 daan1 lou6,路名
+牧愛街,muk6 oi3 gaai1,路名
 物華街,mat6 waa4 gaai1,路名
 犀牛路,sai1 ngau4 lou6,路名
 狀元坊,zong6 jyun4 fong1,路名
 獅城路,si1 sing4 lou6,路名
 獅子山隧道,si1 zi2 saan1 seoi6 dou6,路名
+獅子山隧道公路,si1 zi2 saan1 seoi6 dou6 gung1 lou6,路名
+獅子橋,si1 zi2 kiu4,路名
 獅子洋大橋,si1 zi2 joeng4 daai6 kiu4,路名
 獅子洋通道,si1 zi2 joeng4 tung1 dou6,路名
 獅子洋隧道,si1 zi2 joeng4 seoi6 dou6,路名
@@ -47503,6 +49042,7 @@ char,jyutping,category
 獅山隧道,si1 saan1 seoi6 dou6,路名
 獅嶺大道,si1 ling5 daai6 dou6,路名
 獅隧,si1 seoi6,路名
+獲嘉道,wok6 gaa1 dou6,路名
 獵德大橋,lip6 dak1 daai6 kiu4,路名
 獵德大道,lip6 dak1 daai6 dou6,路名
 玉中路,juk6 zung1 lou6,路名
@@ -47512,6 +49052,7 @@ char,jyutping,category
 玉嶺路,juk6 ling5 lou6,路名
 玉帶濠,juk6 daai3 hou4,路名
 玉律路,juk6 leot6 lou6,路名
+玉成街,juk6 sing4 gaai1,路名
 玉昌東路,juk6 coeng1 dung1 lou6,路名
 玉昌西路,juk6 coeng1 sai1 lou6,路名
 玉東大道,juk6 dung1 daai6 dou6,路名
@@ -47523,9 +49064,16 @@ char,jyutping,category
 玉泉路,juk6 cyun4 lou6,路名
 玉溪路,juk6 kai1 lou6,路名
 玉菡路,juk6 haam5 lou6,路名
+玉蘭路,juk6 laan4 lou6,路名
 玉象路,juk6 zoeng6 lou6,路名
+王屋里,wong4 uk1 lei5,路名
 王海路,wong4 hoi2 lou6,路名
+玫瑰街,mui4 gwai3 gaai1,路名
 玫瑰路,mui4 gwai3 lou6,路名
+玻璃街,bo1 lei1 gaai1,路名
+珀林路,paak3 lam4 lou6,路名
+珀欣路,paak3 jan1 lou6,路名
+珀麗路,paak3 lai6 lou6,路名
 珊景路,saan1 ging2 lou6,路名
 珍豐路,zan1 fung1 lou6,路名
 珠光路,zyu1 gwong1 lou6,路名
@@ -47546,24 +49094,34 @@ char,jyutping,category
 珠璣路,zyu1 gei1 lou6,路名
 現代大道,jin6 doi6 daai6 dou6,路名
 琉璃街,lau4 lei4 gaai1,路名
+琳寶徑,lam4 bou2 ging3,路名
 琴行街,kam4 hong2 gaai1,路名
+琵琶山路,pei4 paa2 saan1 lou6,路名
 琶洲大橋,paa4 zau1 daai6 kiu4,路名
 琶洲大道,paa4 zau1 daai6 dou6,路名
+瑜翠街,jyu4 ceoi3 gaai1,路名
 瑞南路,seoi6 naam4 lou6,路名
 瑞和街,seoi6 wo4 gaai1,路名
+瑞安街,seoi6 on1 gaai1,路名
+瑞寧街,seoi6 ning4 gaai1,路名
 瑞寶路,seoi6 bou2 lou6,路名
+瑞泰路,seoi6 taai3 lou6,路名
 瑞海街西馬路,seoi6 hoi2 gaai1 sai1 maa5 lou6,路名
+瑞祥街,seoi6 coeng4 gaai1,路名
 瑞香路,seoi6 hoeng1 lou6,路名
 瑤平路,jiu4 ping4 lou6,路名
 瑤華街,jiu4 waa4 gaai1,路名
 瑪利二世皇后眺望台,maa5 lei6 ji6 sai3 wong4 hau6 tiu3 mong6 toi4,路名
 瑰麗路,gwai3 lai6 lou6,路名
+璧峰路,bik1 fung1 lou6,路名
 環保大道,waan4 bou2 daai6 dou6,路名
+環保教育徑,waan4 bou2 gaau3 juk6 ging3,路名
 環城東路,waan4 sing4 dung1 lou6,路名
 環城路,waan4 sing4 lou6,路名
 環城高速,waan4 sing4 gou1 cuk1,路名
 環城高速公路,waan4 sing4 gou1 cuk1 gung1 lou6,路名
 環場路,waan4 coeng4 lou6,路名
+環安街,waan4 on1 gaai1,路名
 環山大道,waan4 saan1 daai6 dou6,路名
 環山路,waan4 saan1 lou6,路名
 環島路,waan4 dou2 lou6,路名
@@ -47577,12 +49135,23 @@ char,jyutping,category
 環湖路,waan4 wu4 lou6,路名
 環澳路,waan4 ou3 lou6,路名
 環球里,waan4 kau4 lei5,路名
+環發街,waan4 faat3 gaai1,路名
+環翠道,waan4 ceoi3 dou6,路名
+環翠里,waan4 ceoi3 lei5,路名
 環觀南路,waan4 gun1 naam4 lou6,路名
+環角徑,waan4 gok3 ging3,路名
 環角道,waan4 gok3 dou6,路名
 環鎮南路,waan4 zan3 naam4 lou6,路名
+環鳳街,waan4 fung6 gaai1,路名
+瓊東街,king4 dung1 gaai1,路名
+瓊林街,king4 lam4 gaai1,路名
 瓦窯路,ngaa5 jiu4 lou6,路名
+甘泉街,gam1 cyun4 gaai1,路名
+甘澍路,gam1 syu6 lou6,路名
 甘肅街,gam1 suk1 gaai1,路名
+甘芳街,gam1 fong1 gaai1,路名
 甘道,gam1 dou6,路名
+甘霖街,gam1 lam4 gaai1,路名
 生態大道,sang1 taai3 daai6 dou6,路名
 生態路,sang1 taai3 lou6,路名
 甬莞高速,jung2 gun2 gou1 cuk1,路名
@@ -47593,19 +49162,27 @@ char,jyutping,category
 田心友誼路,tin4 sam1 jau2 ji4 lou6,路名
 田心街,tin4 sam1 gaai1,路名
 田心路,tin4 sam1 lou6,路名
+田景路,tin4 ging2 lou6,路名
+田洲路,tin4 zau1 lou6,路名
 田灣山道,tin4 waan1 saan1 dou6,路名
+田灣徑,tin4 waan1 ging3,路名
 田灣海旁道,tin4 waan1 hoi2 pong4 dou6,路名
 田灣街,tin4 waan1 gaai1,路名
 田貝四路,tin4 bui3 sei3 lou6,路名
 甲子路,gaap3 zi2 lou6,路名
 甲岸路,gaap3 ngon6 lou6,路名
+甲龍古道,gaap3 lung4 gu2 dou6,路名
 界限街,gaai3 haan6 gaai1,路名
 畔山路,bun6 saan1 lou6,路名
 留仙二路,lau4 sin1 ji6 lou6,路名
 留仙大道,lau4 sin1 daai6 dou6,路名
+留仙街,lau4 sin1 gaai1,路名
 畢打街,bat1 daa2 gaai1,路名
 畢打街隧道,bat1 daa2 gaai1 seoi6 dou6,路名
+畢拉山徑,bat1 laai1 saan1 ging3,路名
+畢拉山道,bat1 laai1 saan1 dou6,路名
 畢村路,bat1 cyun1 lou6,路名
+畢街,bat1 gaai1,路名
 番海大橋,pun1 hoi2 daai6 kiu4,路名
 番禺大橋,pun1 jyu4 daai6 kiu4,路名
 番禺大道,pun1 jyu4 daai6 dou6,路名
@@ -47617,9 +49194,12 @@ char,jyutping,category
 瘋堂新街,fung1 tong4 san1 gaai1,路名
 瘋堂里,fung1 tong4 lei5,路名
 瘦狗嶺路,sau3 gau2 ling5 lou6,路名
+登巴道,dang1 baa1 dou6,路名
 登打士街,dang1 daa2 si6 gaai1,路名
 登良路,dang1 loeng4 lou6,路名
+登豐街,dang1 fung1 gaai1,路名
 登龍街,dang1 lung4 gaai1,路名
+發業里,faat3 jip6 lei5,路名
 發祥街,faat3 coeng4 gaai1,路名
 發祥街西,faat3 coeng4 gaai1 sai1,路名
 發興街,faat3 hing1 gaai1,路名
@@ -47633,13 +49213,18 @@ char,jyutping,category
 白水帶隧道,baak6 seoi2 daai3 seoi6 dou6,路名
 白沙大橋,baak6 saa1 daai6 kiu4,路名
 白沙大道,baak6 saa1 daai6 dou6,路名
+白沙灣街,baak6 saa1 waan1 gaai1,路名
 白沙路,baak6 saa1 lou6,路名
 白沙道,baak6 saa1 dou6,路名
 白灰街,baak6 fui1 gaai1,路名
+白田壩街,baak6 tin4 baa3 gaai1,路名
 白田街,baak6 tin4 gaai1,路名
 白眼塘前地,baak6 ngaan5 tong4 cin4 dei6,路名
 白眼塘橫街,baak6 ngaan5 tong4 waang4 gaai1,路名
+白石窩新村路,baak6 sek6 wo1 san1 cyun1 lou6,路名
+白石臺路,baak6 sek6 toi4 lou6,路名
 白石路,baak6 sek6 lou6,路名
+白筆山道,baak6 bat1 saan1 dou6,路名
 白蓮路,baak6 lin4 lou6,路名
 白蘭軒道,baak6 laan2 hin1 dou6,路名
 白雲大道,baak6 wan4 daai6 dou6,路名
@@ -47653,19 +49238,26 @@ char,jyutping,category
 白馬行街,baak6 maa5 haang4 gaai1,路名
 白鴿巢前地,baak6 gaap2 caau4 cin4 dei6,路名
 白鵝潭風情酒吧街,baak6 ngo4 taam4 fung1 cing4 zau2 baa1 gaai1,路名
+白鶴汀街,baak6 hok6 ding1 gaai1,路名
+百利街,baak3 lei6 gaai1,路名
+百勝角路,baak3 sing3 gok3 lou6,路名
 百合三路,baak3 hap6 saam1 lou6,路名
 百合路,baak3 hap6 lou6,路名
 百和路,baak3 wo4 lou6,路名
 百壽路,baak3 sau6 lou6,路名
 百子橫路,baak3 zi2 waang4 lou6,路名
 百子里,baak3 zi2 lei5,路名
+百得街,baak3 dak1 gaai1,路名
 百德新街,baak3 dak1 san1 gaai1,路名
 百擔路,baak3 daam1 lou6,路名
+百樂徑,baak3 lok6 ging3,路名
 百樂路,baak3 lok6 lou6,路名
+百祿徑,baak3 luk6 ging3,路名
 百福道,baak3 fuk1 dou6,路名
 百羅高速,baak3 lo4 gou1 cuk1,路名
 百羅高速公路,baak3 lo4 gou1 cuk1 gung1 lou6,路名
 百老匯大道,baak3 lou5 wui6 daai6 dou6,路名
+百老匯街,baak3 lou5 wui6 gaai1,路名
 百色繞城高速,baak3 sik1 jiu2 sing4 gou1 cuk1,路名
 百色繞城高速公路,baak3 sik1 jiu2 sing4 gou1 cuk1 gung1 lou6,路名
 百花路,baak3 faa1 lou6,路名
@@ -47678,18 +49270,27 @@ char,jyutping,category
 皇后大道中,wong4 hau6 daai6 dou6 zung1,路名
 皇后大道東,wong4 hau6 daai6 dou6 dung1,路名
 皇后大道西,wong4 hau6 daai6 dou6 sai1,路名
+皇后山徑,wong4 hau6 saan1 ging3,路名
 皇后街,wong4 hau6 gaai1,路名
 皇崗公園街,wong4 gong1 gung1 jyun2 gaai1,路名
 皇崗路,wong4 gong1 lou6,路名
 皇朝路,wong4 ciu4 lou6,路名
 皇珠路,wong4 zyu1 lou6,路名
 皇龍道,wong4 lung4 dou6,路名
+盈福街,jing4 fuk1 gaai1,路名
 盈豐路,jing4 fung1 lou6,路名
+盈鳳里,jing4 fung6 lei5,路名
 益壽路,jik1 sau6 lou6,路名
 益田路,jik1 tin4 lou6,路名
 益田路隧道,jik1 tin4 lou6 seoi6 dou6,路名
+盛康里,sing6 hong1 lei5,路名
 盛德街,sing6 dak1 gaai1,路名
+盛民里,sing6 man4 lei5,路名
+盛泰道,sing6 taai3 dou6,路名
+盛田街,sing6 tin4 gaai1,路名
+盛福街,sing6 fuk1 gaai1,路名
 盛興路,sing6 hing1 lou6,路名
+盛芳街,sing6 fong1 gaai1,路名
 盤古大道,pun4 gu2 daai6 dou6,路名
 盤山路,pun4 saan1 lou6,路名
 盤福大街,pun4 fuk1 daai6 gaai1,路名
@@ -47697,7 +49298,14 @@ char,jyutping,category
 盧吉道,lou4 gat1 dou6,路名
 盧押道,lou4 aat3 dou6,路名
 相人山路,soeng1 jan4 saan1 lou6,路名
+相思灣路,soeng1 si1 waan1 lou6,路名
 省實路,saang2 sat6 lou6,路名
+真光里,zan1 gwong1 lei5,路名
+真善路,zan1 sin6 lou6,路名
+真義里,zan1 ji6 lei5,路名
+睦誠道,muk6 sing4 dou6,路名
+睦鄰街,muk6 leon4 gaai1,路名
+瞭望里,liu4 mong6 lei5,路名
 知行路,zi1 haang4 lou6,路名
 石井大道,sek6 zeng2 daai6 dou6,路名
 石井橋,sek6 zeng2 kiu4,路名
@@ -47707,56 +49315,92 @@ char,jyutping,category
 石北工業路,sek6 bak1 gung1 jip6 lou6,路名
 石圍塘路,sek6 wai4 tong4 lou6,路名
 石圍角路,sek6 wai4 gok3 lou6,路名
+石埗路,sek6 bou6 lou6,路名
+石塘街,sek6 tong4 gaai1,路名
+石壁水塘路,sek6 bek3 seoi2 tong4 lou6,路名
+石壁水塘路,sek6 bik1 seoi2 tong4 lou6,路名
 石壁道,sek6 bek3 dou6,路名
 石壁道,sek6 bik1 dou6,路名
+石壁郊遊徑,sek6 bek3 gaau1 jau4 ging3,路名
+石壁郊遊徑,sek6 bik1 gaau1 jau4 ging3,路名
 石夏路,sek6 haa6 lou6,路名
+石安街,sek6 on1 gaai1,路名
 石安路,sek6 on1 lou6,路名
+石宜路,sek6 ji4 lou6,路名
 石家渡大橋,sek6 gaa1 dou6 daai6 kiu4,路名
 石富路,sek6 fu3 lou6,路名
 石寺路,sek6 zi2 lou6,路名
 石山街,sek6 saan1 gaai1,路名
+石崗機場路,sek6 gong1 gei1 coeng4 lou6,路名
 石崗路,sek6 gong1 lou6,路名
 石廈北二街,sek6 haa6 bak1 ji6 gaai1,路名
 石廈路,sek6 haa6 lou6,路名
+石建街,sek6 gin3 gaai1,路名
 石慶路,sek6 hing3 lou6,路名
 石排灣圓形地,sek6 paai4 waan1 jyun4 jing4 dei6,路名
 石排灣道,sek6 paai4 waan1 dou6,路名
 石排街,sek6 paai4 gaai1,路名
+石排頭徑,sek6 paai4 tau4 ging3,路名
 石排頭路,sek6 paai4 tau4 lou6,路名
 石景山隧道,sek6 ging2 saan1 seoi6 dou6,路名
 石桂路,sek6 gwai3 lou6,路名
+石梨街,sek6 lei4 gaai1,路名
 石榴崗路,sek6 lau4 gong1 lou6,路名
 石榴橋路,sek6 lau2 kiu4 lou6,路名
+石榴洞街,sek6 lau2 dung6 gaai1,路名
 石槎路,sek6 caa4 lou6,路名
 石水渠街,sek6 seoi2 keoi4 gaai1,路名
 石沙路,sek6 saa1 lou6,路名
 石河路,sek6 ho4 lou6,路名
+石湖圍路,sek6 wu4 wai4 lou6,路名
 石湖新大路,sek6 wu4 san1 daai6 lou6,路名
 石潭路,sek6 taam4 lou6,路名
+石澳山仔路,sek6 ou3 saan1 zai2 lou6,路名
+石澳村路,sek6 ou3 cyun1 lou6,路名
 石澳道,sek6 ou3 dou6,路名
 石牌路,sek6 paai4 lou6,路名
+石田路,sek6 tin4 lou6,路名
 石硤尾街,sek6 gip3 mei5 gaai1,路名
 石竹路,sek6 zuk1 lou6,路名
 石花路,sek6 faa1 lou6,路名
 石蓮路,sek6 lin4 lou6,路名
+石蔭路,sek6 jam3 lou6,路名
 石觀路,sek6 gun1 lou6,路名
 石角路,sek6 gok3 lou6,路名
 石豐路,sek6 fung1 lou6,路名
+石貝街,sek6 bui3 gaai1,路名
+石門交匯處,sek6 mun4 gaau1 wui6 cyu3,路名
+石門甲道,sek6 mun4 gaap3 dou6,路名
 石陂隧道,sek6 bei1 seoi6 dou6,路名
+石頭街,sek6 tau4 gaai1,路名
 石馬路,sek6 maa5 lou6,路名
+石鼓壟道,sek6 gu2 lung5 dou6,路名
+石鼓街,sek6 gu2 gaai1,路名
+石龍街,sek6 lung4 gaai1,路名
 砵典乍街,but3 din2 zaa3 gaai1,路名
+砵甸乍山郊遊徑,but1 din1 zaa3 saan1 gaau1 jau4 ging3,路名
 砵蘭街,but3 laan4 gaai1,路名
 碗窰路,wun2 jiu4 lou6,路名
 碧仙桃路,bik1 sin1 tou4 lou6,路名
 碧山村路,bik1 saan1 cyun1 lou6,路名
 碧映路,bik1 jing2 lou6,路名
 碧水路,bik1 seoi2 lou6,路名
+碧沙路,bik1 saa1 lou6,路名
 碧海路,bik1 hoi2 lou6,路名
 碧溪路,bik1 kai1 lou6,路名
 碧瀾路,bik1 laan4 lou6,路名
+碧田街,bik1 tin4 gaai1,路名
+碧翠路,bik1 ceoi3 lou6,路名
 碧荔道,bik1 lai6 dou6,路名
 碧街,bik1 gaai1,路名
 碧街事變,bik1 gaai1 si6 bin3,路名
+碧豪苑第一街,bik1 hou4 jyun2 dai6 jat1 gaai1,路名
+碧豪苑第七街,bik1 hou4 jyun2 dai6 cat1 gaai1,路名
+碧豪苑第三街,bik1 hou4 jyun2 dai6 saam1 gaai1,路名
+碧豪苑第二街,bik1 hou4 jyun2 dai6 ji6 gaai1,路名
+碧豪苑第五街,bik1 hou4 jyun2 dai6 ng5 gaai1,路名
+碧豪苑第六街,bik1 hou4 jyun2 dai6 luk6 gaai1,路名
+碧豪苑第四街,bik1 hou4 jyun2 dai6 sei3 gaai1,路名
 碧雲道,bik1 wan4 dou6,路名
 碼頭路,maa5 tau4 lou6,路名
 磅巷,bong6 hong6,路名
@@ -47766,38 +49410,58 @@ char,jyutping,category
 社山路,se5 saan1 lou6,路名
 祈年大街,kei4 nin4 daai6 gaai1,路名
 祈福路,kei4 fuk1 lou6,路名
+祈禮士道,kei4 lai5 si6 dou6,路名
 祈豐路,kei4 fung1 lou6,路名
 祐民街,jau6 man4 gaai1,路名
+祐滿街,jau6 mun5 gaai1,路名
 祖廟路,zou2 miu6 lou6,路名
 祝壽路,zuk1 sau6 lou6,路名
+祝運街,zuk1 wan6 gaai1,路名
 祝願路,zuk1 jyun6 lou6,路名
 神利路,san4 lei6 lou6,路名
 神奇道,san4 kei4 dou6,路名
 神旗公路,san4 kei4 gung1 lou6,路名
 神舟路,san4 zau1 lou6,路名
 神飛路,san4 fei1 lou6,路名
+祠心路,ci4 sam1 lou6,路名
 祥元路,coeng4 jyun4 lou6,路名
+祥利街,coeng4 lei6 gaai1,路名
+祥和里,coeng4 wo4 lei5,路名
 祥崗外街,coeng4 gong1 ngoi6 gaai1,路名
 祥康路,coeng4 hong1 lou6,路名
+祥業街,coeng4 jip6 gaai1,路名
 祥樂路,coeng4 lok6 lou6,路名
+祥民道,coeng4 man4 dou6,路名
 祥興路,coeng4 hing1 lou6,路名
 祥豐路,coeng4 fung1 lou6,路名
 福中公路,fuk1 zung1 gung1 lou6,路名
 福中路,fuk1 zung1 lou6,路名
+福亨村路,fuk1 hang1 cyun1 lou6,路名
+福亨村里,fuk1 hang1 cyun1 lei5,路名
 福今路,fuk1 gam1 lou6,路名
 福佬村道,fuk1 lou2 cyun1 dou6,路名
+福來里,fuk1 loi4 lei5,路名
 福全街,fuk1 cyun4 gaai1,路名
+福利街,fuk1 lei6 gaai1,路名
 福前路,fuk1 cin4 lou6,路名
 福勝路,fuk1 sing3 lou6,路名
+福和路,fuk1 wo4 lou6,路名
+福喜街,fuk1 hei2 gaai1,路名
 福地巷,fuk1 dei6 hong6,路名
 福場路,fuk1 coeng4 lou6,路名
 福塘道,fuk1 tong4 dou6,路名
+福宏街,fuk1 wang4 gaai1,路名
+福寧道,fuk1 ning4 dou6,路名
+福康街,fuk1 hong1 gaai1,路名
 福強路,fuk1 koeng4 lou6,路名
+福德街,fuk1 dak1 gaai1,路名
+福恒街,fuk1 hang4 gaai1,路名
 福明路,fuk1 ming4 lou6,路名
 福星路,fuk1 sing1 lou6,路名
 福景路,fuk1 ging2 lou6,路名
 福榮街,fuk1 wing4 gaai1,路名
 福榮路,fuk1 wing4 lou6,路名
+福欣街,fuk1 jan1 gaai1,路名
 福民路,fuk1 man4 lou6,路名
 福永大道,fuk1 wing5 daai6 dou6,路名
 福泉街,fuk1 cyun4 gaai1,路名
@@ -47805,48 +49469,77 @@ char,jyutping,category
 福洲大道,fuk1 zau1 daai6 dou6,路名
 福海大道,fuk1 hoi2 daai6 dou6,路名
 福淘街,fuk1 tou4 gaai1,路名
+福澤街,fuk1 zaak6 gaai1,路名
 福田路,fuk1 tin4 lou6,路名
 福祥街,fuk1 coeng4 gaai1,路名
 福群道,fuk1 kwan4 dou6,路名
+福至街,fuk1 zi3 gaai1,路名
+福興里,fuk1 hing1 lei5,路名
 福華街,fuk1 waa4 gaai1,路名
 福華路,fuk1 waa4 lou6,路名
+福蔭道,fuk1 jam3 dou6,路名
 福隆下街,fuk1 lung4 haa6 gaai1,路名
 福隆新街,fuk1 lung4 san1 gaai1,路名
+福順街,fuk1 seon6 gaai1,路名
 福龍路,fuk1 lung4 lou6,路名
 禧利街,hei1 lei6 gaai1,路名
 禧福道,hei1 fuk1 dou6,路名
 禪西大道,sim4 sai1 daai6 dou6,路名
+禮仁里,lai5 jan4 lei5,路名
 禮字巷,lai5 zi6 hong6,路名
 禮字裏,lai5 zi6 leoi5,路名
 禮崗路,lai5 gong1 lou6,路名
+禮芳街,lai5 fong1 gaai1,路名
+禮賢街,lai5 jin4 gaai1,路名
+禮賢里,lai5 jin4 lei5,路名
 禮頓道,lai5 deon6 dou6,路名
+禮頓里,lai5 deon6 lei5,路名
 禺山大道,jyu4 saan1 daai6 dou6,路名
 禺東西路,jyu4 dung1 sai1 lou6,路名
+禾上墩街,wo4 soeng6 deon1 gaai1,路名
 禾塘咀街,wo4 tong4 zeoi2 gaai1,路名
+禾寮坑路,wo4 liu4 haang1 lou6,路名
+禾徑山路,wo4 ging3 saan1 lou6,路名
+禾盛街,wo4 sing6 gaai1,路名
+禾穗街,wo4 seoi6 gaai1,路名
 禾笛街,wo4 dek2 gaai1,路名
+禾葵里,wo4 kwai4 lei5,路名
 禾豐路,wo4 fung1 lou6,路名
+禾輋街,wo4 ce4 gaai1,路名
+禾香街,wo4 hoeng1 gaai1,路名
 秀全大道,sau3 cyun4 daai6 dou6,路名
 秀峰路,sau3 fung1 lou6,路名
 秀廂大道,sau3 soeng1 daai6 dou6,路名
+秀明道,sau3 ming4 dou6,路名
 秀竹園道,sau3 zuk1 jyun4 dou6,路名
 秀茂坪道,sau3 mau6 ping4 dou6,路名
+秀豐街,sau3 fung1 gaai1,路名
+秀雅道,sau3 ngaa5 dou6,路名
 秀靈路,sau3 ling4 lou6,路名
 秉政街,bing2 zing3 gaai1,路名
 秋鹿路,cau1 luk6 lou6,路名
 科創大道,fo1 cong3 daai6 dou6,路名
 科園大道,fo1 jyun4 daai6 dou6,路名
+科城路,fo1 sing4 lou6,路名
 科士街,fo1 si6 gaai1,路名
 科學園路,fo1 hok6 jyun4 lou6,路名
 科學大道,fo1 hok6 daai6 dou6,路名
+科學館廣場,fo1 hok6 gun2 gwong2 coeng4,路名
+科學館徑,fo1 hok6 gun2 ging3,路名
 科學館道,fo1 hok6 gun2 dou6,路名
 科技南路,fo1 gei6 naam4 lou6,路名
 科技大道,fo1 gei6 daai6 dou6,路名
+科技大道東,fo1 gei6 daai6 dou6 dung1,路名
+科技大道西,fo1 gei6 daai6 dou6 sai1,路名
 科技西路,fo1 gei6 sai1 lou6,路名
 科普中路,fo1 pou2 zung1 lou6,路名
 科普路,fo1 pou2 lou6,路名
+科業街,fo1 jip6 gaai1,路名
 科珠路,fo1 zyu1 lou6,路名
 科發路,fo1 faat3 lou6,路名
+科發道,fo1 faat3 dou6,路名
 科盛路,fo1 sing6 lou6,路名
+科研路,fo1 jin4 lou6,路名
 科翔路,fo1 coeng4 lou6,路名
 科苑北路,fo1 jyun2 bak1 lou6,路名
 科苑南路,fo1 jyun2 naam4 lou6,路名
@@ -47856,15 +49549,31 @@ char,jyutping,category
 科韻路,fo1 wan5 lou6,路名
 租庇利街,zou1 bei3 lei6 gaai1,路名
 秧塘路,joeng1 tong4 lou6,路名
+稔灣路,nam5 waan1 lou6,路名
 種植道,zung3 zik6 dou6,路名
+積信街,zik1 seon3 gaai1,路名
+積存街,zik1 cyun4 gaai1,路名
+積富街,zik1 fu3 gaai1,路名
+積德里,zik1 dak1 lei5,路名
+積泰里,zik1 taai3 lei5,路名
+積祿里,zik1 luk6 lei5,路名
+積福街,zik1 fuk1 gaai1,路名
+積輝街,zik1 fai1 gaai1,路名
+積運街,zik1 wan6 gaai1,路名
+穎禮路,wing6 lai5 lou6,路名
 穎竹街,wing6 zuk1 gaai1,路名
 穗珠路,seoi6 zyu1 lou6,路名
+穗禾路,seoi6 wo4 lou6,路名
+穗豐里,seoi6 fung1 lei5,路名
 穗鹽路,seoi6 jim4 lou6,路名
 空港大道,hung1 gong2 daai6 dou6,路名
 穿山橋,cyun1 saan1 kiu4,路名
 穿山路,cyun1 saan1 lou6,路名
 窩仔街,wo1 zai2 gaai1,路名
 窩打老道,wo1 daa2 lou5 dou6,路名
+窩美紅棉路,wo1 mei5 hung4 min4 lou6,路名
+窰圍街,jiu4 wai4 gaai1,路名
+立德里,laap6 dak1 lei5,路名
 立新路,laap6 san1 lou6,路名
 立法會道,laap6 faat3 wui2 dou6,路名
 立田路,laap6 tin4 lou6,路名
@@ -47873,20 +49582,29 @@ char,jyutping,category
 站南路,zaam6 naam4 lou6,路名
 站東路,zaam6 dung1 lou6,路名
 站西路,zaam6 sai1 lou6,路名
+童子街,tung4 zi2 gaai1,路名
 童心路,tung4 sam1 lou6,路名
+童軍徑,tung4 gwan1 ging3,路名
 端州路,dyun1 zau1 lou6,路名
 端州路隧道,dyun1 zau1 lou6 seoi6 dou6,路名
 竹園道,zuk1 jyun4 dou6,路名
+竹攸路,zuk1 jau4 lou6,路名
 竹料大道,zuk1 liu2 daai6 dou6,路名
 竹料大道,zuk1 liu6 daai6 dou6,路名
+竹洋路,zuk1 joeng4 lou6,路名
 竹源路,zuk1 jyun4 lou6,路名
 竹溪大道,zuk1 kai1 daai6 dou6,路名
 竹篙灣公路,zuk1 gou1 waan1 gung1 lou6,路名
 竹絲崗二馬路,zuk1 si1 gong1 ji6 maa5 lou6,路名
 竹絲崗馬路,zuk1 si1 gong1 maa5 lou6,路名
+竹角路,zuk1 gok3 lou6,路名
+符禮修路,fu4 lai5 sau1 lou6,路名
+符興街,fu4 hing1 gaai1,路名
 第一津,dai6 jat1 zeon1,路名
 第一津街,dai6 jat1 zeon1 gaai1,路名
 第一街,dai6 jat1 gaai1,路名
+第三街,dai6 saam1 gaai1,路名
+第二巷,dai6 ji6 hong6,路名
 第二街,dai6 ji6 gaai1,路名
 第十甫,dai6 sap6 pou2,路名
 第十甫路,dai6 sap6 pou2 lou6,路名
@@ -47900,11 +49618,18 @@ char,jyutping,category
 筍崗路,seon2 gong1 lou6,路名
 筲箕灣東大街,saau1 gei1 waan1 dung1 daai6 gaai1,路名
 筲箕灣道,saau1 gei1 waan1 dou6,路名
+箕璉坊,gei1 lin5 fong1,路名
+管翠路,gun2 ceoi3 lou6,路名
+管青路,gun2 cing1 lou6,路名
 築溪西街,zuk1 kai1 sai1 gaai1,路名
 簪花路,zaam1 faa1 lou6,路名
+米埔路,mai5 bou3 lou6,路名
+米埔隴路,mai5 bou3 lung5 lou6,路名
 米市路,mai5 si5 lou6,路名
 粉嶺公路,fan2 leng5 gung1 lou6,路名
 粉嶺公路交匯處,fan2 leng5 gung1 lou6 gaau1 wui6 cyu3,路名
+粉嶺樓路,fan2 leng5 lau4 lou6,路名
+粉嶺繞道,fan2 leng5 jiu2 dou6,路名
 粉錦公路,fan2 gam2 gung1 lou6,路名
 粵墾路,jyut6 han2 lou6,路名
 粵寶路,jyut6 bou2 lou6,路名
@@ -47922,6 +49647,7 @@ char,jyutping,category
 約翰四世大馬路,joek3 hon6 sei3 sai3 daai6 maa5 lou6,路名
 約道,joek3 dou6,路名
 紅光大橋,hung4 gwong1 daai6 kiu4,路名
+紅山道,hung4 saan1 dou6,路名
 紅崗路,hung4 gong1 lou6,路名
 紅嶺中路,hung4 ling5 zung1 lou6,路名
 紅嶺北路,hung4 ling5 bak1 lou6,路名
@@ -47933,13 +49659,17 @@ char,jyutping,category
 紅星工業路,hung4 sing1 gung1 jip6 lou6,路名
 紅星路,hung4 sing1 lou6,路名
 紅木街,hung4 muk6 gaai1,路名
+紅林路,hung4 lam4 lou6,路名
 紅桂路,hung4 gwai3 lou6,路名
+紅梅谷路,hung4 mui4 guk1 lou6,路名
 紅梅路,hung4 mui4 lou6,路名
+紅棉圍,hung4 min4 wai4,路名
 紅棉大道,hung4 min4 daai6 dou6,路名
 紅棉路,hung4 min4 lou6,路名
 紅樂道,hung4 lok6 dou6,路名
 紅樓路,hung4 lau4 lou6,路名
 紅橋路,hung4 kiu4 lou6,路名
+紅毛橋,hung4 mou4 kiu4,路名
 紅水河大橋,hung4 seoi2 ho4 daai6 kiu4,路名
 紅海灣大道,hung4 hoi2 waan1 daai6 dou6,路名
 紅珠路,hung4 zyu1 lou6,路名
@@ -47952,6 +49682,7 @@ char,jyutping,category
 紅荔西路,hung4 lai6 sai1 lou6,路名
 紅荔路,hung4 lai6 lou6,路名
 紅荔道,hung4 lai6 dou6,路名
+紅菱街,hung4 ling4 gaai1,路名
 紅蓮路,hung4 lin4 lou6,路名
 紅鋼路,hung4 gong3 lou6,路名
 紅隧,hung4 seoi6,路名
@@ -47960,28 +49691,45 @@ char,jyutping,category
 紙行路,zi2 hong2 lou6,路名
 紙行路,zi2 hong4 lou6,路名
 紡織路,fong2 zik1 lou6,路名
+紫來里,zi2 loi4 lei5,路名
 紫坭大橋,zi2 nai4 daai6 kiu4,路名
+紫田路,zi2 tin4 lou6,路名
 紫荊路,zi2 ging1 lou6,路名
+紫葳路,zi2 wai1 lou6,路名
 紫薇路,zi2 mei4 lou6,路名
+紫藤路,zi2 tang4 lou6,路名
 紫雲大道隧道,zi2 wan4 daai6 dou6 seoi6 dou6,路名
+細山路,sai3 saan1 lou6,路名
 細滘大橋,sai3 gaau3 daai6 kiu4,路名
 結志街,git3 zi3 gaai1,路名
 絲綢倉路,si1 cau4 cong1 lou6,路名
 綏江大橋,seoi1 gong1 daai6 kiu4,路名
+綠怡徑,luk6 ji4 ging3,路名
+綠柳路,luk6 lau5 lou6,路名
 綠梓大道,luk6 zi2 daai6 dou6,路名
 綠色路,luk6 sik1 lou6,路名
 綠蔭路,luk6 jam3 lou6,路名
 維園道,wai4 jyun2 dou6,路名
 維新橫路,wai4 san1 waang4 lou6,路名
+維翰路,wai4 hon6 lou6,路名
+綿發街,min4 faat3 gaai1,路名
 緬甸臺,min5 din6 toi4,路名
 緯五路,wai5 ng5 lou6,路名
 緯六路,wai5 luk6 lou6,路名
 緯四路,wai5 sei3 lou6,路名
 繁華路,faan4 waa4 lou6,路名
+繼園臺,gai3 jyun4 toi4,路名
 繼園街,gai3 jyun4 gaai1,路名
 纜廠巷,laam6 cong2 hong6,路名
+纜車里,laam6 ce1 lei5,路名
+缸瓦甫路,gong1 ngaa5 fu2 lou6,路名
 罅些喇提督大馬路,laa3 se1 laa3 tai4 duk1 daai6 maa5 lou6,路名
+置嘉里,zi3 gaa1 lei5,路名
+置富徑,zi3 fu3 ging3,路名
 置富道,zi3 fu3 dou6,路名
+置榮徑,zi3 wing4 ging3,路名
+置福圍,zi3 fuk1 wai4,路名
+置華里,zi3 waa4 lei5,路名
 署前路,cyu5 cin4 lou6,路名
 羅便臣道,lo4 bin6 san4 dou6,路名
 羅保博士街,lo4 bou2 bok3 si6 gaai1,路名
@@ -47995,6 +49743,7 @@ char,jyutping,category
 羅沙公路,lo4 saa1 gung1 lou6,路名
 羅沙路,lo4 saa1 lou6,路名
 羅沙達街,lo4 saa1 daat6 gaai1,路名
+羅湖道,lo4 wu4 dou6,路名
 羅理基博士大馬路,lo4 lei5 gei1 bok3 si6 daai6 maa5 lou6,路名
 羅田路,lo4 tin4 lou6,路名
 羅福道,lo4 fuk1 dou6,路名
@@ -48005,21 +49754,40 @@ char,jyutping,category
 羅陽高速公路,lo4 joeng4 gou1 cuk1 gung1 lou6,路名
 羅飛勒前地,lo4 fei1 lak6 cin4 dei6,路名
 羊城路,joeng4 sing4 lou6,路名
+美光街,mei5 gwong1 gaai1,路名
 美利道,mei5 lei6 dou6,路名
 美副將大馬路,mei5 fu3 zoeng1 daai6 maa5 lou6,路名
+美善同道,mei5 sin6 tung4 dou6,路名
+美善同里,mei5 sin6 tung4 lei5,路名
 美國小鎮大街,mei5 gwok3 siu2 zan3 daai6 gaai1,路名
+美安街,mei5 on1 gaai1,路名
+美德街,mei5 dak1 gaai1,路名
 美德路,mei5 dak1 lou6,路名
+美新里,mei5 san1 lei5,路名
 美晨路,mei5 san4 lou6,路名
+美景徑,mei5 ging2 ging3,路名
 美景街,mei5 ging2 gaai1,路名
+美東街,mei5 dung1 gaai1,路名
+美樂里,mei5 lok6 lei5,路名
+美湖路,mei5 wu4 lou6,路名
+美源街,mei5 jyun4 gaai1,路名
+美滿里,mei5 mun5 lei5,路名
 美獅美高梅,mei5 si1 mei5 gou1 mui4,路名
 美珊枝街,mei5 saan1 zi1 gaai1,路名
 美環街,mei5 waan4 gaai1,路名
 美田路,mei5 tin4 lou6,路名
 美的大道,mei5 dik1 daai6 dou6,路名
 美的路主教街,mei5 dik1 lou6 zyu2 gaau3 gaai1,路名
+美福街,mei5 fuk1 gaai1,路名
+美禾圍,mei5 wo4 wai4,路名
+美荔道,mei5 lai6 dou6,路名
 美華路,mei5 waa4 lou6,路名
 美術館街,mei5 seot6 gun2 gaai1,路名
+美裕街,mei5 jyu6 gaai1,路名
+美輝街,mei5 fai1 gaai1,路名
+美青路,mei5 cing1 lou6,路名
 羗山道,goeng1 saan1 dou6,路名
+羗山郊遊徑,goeng1 saan1 gaau1 jau4 ging3,路名
 羚山隧道,ling4 saan1 seoi6 dou6,路名
 群帶路里程碑,kwan4 daai3 lou6 lei5 cing4 bei1,路名
 群興新街,kwan4 hing1 san1 gaai1,路名
@@ -48029,28 +49797,60 @@ char,jyutping,category
 義字巷,ji6 zi6 hong6,路名
 義字裏,ji6 zi6 leoi5,路名
 義德道,ji6 dak1 dou6,路名
+義懷徑,ji6 waai4 ging3,路名
+義本道,ji6 bun2 dou6,路名
 翊武路,jik6 mou5 lou6,路名
+翔天中路,coeng4 tin1 zung1 lou6,路名
 翔東路,coeng4 dung1 lou6,路名
+翠和里,ceoi3 wo4 lei5,路名
+翠善街,ceoi3 sin6 gaai1,路名
+翠塘路,ceoi3 tong4 lou6,路名
 翠屏道,ceoi3 ping4 dou6,路名
 翠嶺路,ceoi3 ling5 lou6,路名
 翠嶺里,ceoi3 ling5 lei5,路名
 翠微路,ceoi3 mei4 lou6,路名
+翠怡街,ceoi3 ji4 gaai1,路名
+翠景街,ceoi3 ging2 gaai1,路名
+翠杏街,ceoi3 hang6 gaai1,路名
+翠桐里,ceoi3 tung4 lei5,路名
+翠榕橋,ceoi3 jung4 kiu4,路名
+翠樂街,ceoi3 lok6 gaai1,路名
+翠欣街,ceoi3 jan1 gaai1,路名
+翠灣街,ceoi3 waan1 gaai1,路名
 翠琳路,ceoi3 lam4 lou6,路名
+翠田街,ceoi3 tin4 gaai1,路名
+翠福路,ceoi3 fuk1 lou6,路名
+翠竹街,ceoi3 zuk1 gaai1,路名
 翠竹路,ceoi3 zuk1 lou6,路名
+翠群徑,ceoi3 kwan4 ging3,路名
+翠興街,ceoi3 hing1 gaai1,路名
 翠華街,ceoi3 waa4 gaai1,路名
 翠華路,ceoi3 waa4 lou6,路名
 翠蔭路,ceoi3 jam3 lou6,路名
 翠香路,ceoi3 hoeng1 lou6,路名
+翠鳳街,ceoi3 fung6 gaai1,路名
+翡翠道,fei2 ceoi3 dou6,路名
 翰景路,hon6 ging2 lou6,路名
+翺翔道,ngou4 coeng4 dou6,路名
 翻身大道,faan1 san1 daai6 dou6,路名
 翻身路,faan1 san1 lou6,路名
+耀星街,jiu6 sing1 gaai1,路名
+耀東街,jiu6 dung1 gaai1,路名
+耀榮街,jiu6 wing4 gaai1,路名
+耀沙路,jiu6 saa1 lou6,路名
 耀興道,jiu6 hing1 dou6,路名
 耀華大街,jiu6 waa4 daai6 gaai1,路名
+耀華街,jiu6 waa4 gaai1,路名
 老人圍,lou5 jan4 wai4,路名
+老圍路,lou5 wai4 lou6,路名
+老圍里,lou5 wai4 lei5,路名
 老沙路街,lou5 saa1 lou6 gaai1,路名
+老虎頭郊遊徑,lou5 fu2 tau4 gaau1 jau4 ging3,路名
+老龍坑街,lou5 lung4 haang1 gaai1,路名
 老龍頭路,lou5 lung4 tau4 lou6,路名
 耶穌會紀念廣場,je4 sou1 wui2 gei2 nim6 gwong2 coeng4,路名
 聖佛蘭士街,sing3 faat3 laan1 si6 gaai1,路名
+聖十字徑,sing3 sap6 zi6 ging3,路名
 聖安德烈堂,sing3 on1 dak1 lit6 tong4,路名
 聖母堂前地,sing3 mou5 tong4 cin4 dei6,路名
 聖祿杞街,sing3 luk6 gei2 gaai1,路名
@@ -48058,26 +49858,37 @@ char,jyutping,category
 聖美基街,sing3 mei5 gei1 gaai1,路名
 聚寶路,zeoi6 bou2 lou6,路名
 聚德路,zeoi6 dak1 lou6,路名
+聚文街,zeoi6 man4 gaai1,路名
 聚星路,zeoi6 sing1 lou6,路名
 聚魚道,zeoi6 jyu4 dou6,路名
 聯三路,lyun4 saam1 lou6,路名
+聯仁街,lyun4 jan4 gaai1,路名
 聯升路,lyun4 sing1 lou6,路名
 聯合道,lyun4 hap6 dou6,路名
+聯和道,lyun4 wo4 dou6,路名
 聯城路,lyun4 sing4 lou6,路名
+聯安街,lyun4 on1 gaai1,路名
 聯安路,lyun4 on1 lou6,路名
+聯富街,lyun4 fu3 gaai1,路名
 聯峰路,lyun4 fung1 lou6,路名
 聯平路,lyun4 ping4 lou6,路名
+聯康里,lyun4 hong1 lei5,路名
 聯捷街,lyun4 zit6 gaai1,路名
 聯接街,lyun4 zip3 gaai1,路名
 聯昇路,lyun4 sing1 lou6,路名
+聯昌街,lyun4 coeng1 gaai1,路名
 聯河路,lyun4 ho4 lou6,路名
 聯滘路,lyun4 gaau3 lou6,路名
 聯發街,lyun4 faat3 gaai1,路名
+聯益街,lyun4 jik1 gaai1,路名
+聯盛街,lyun4 sing6 gaai1,路名
 聯福道,lyun4 fuk1 dou6,路名
+聯興街,lyun4 hing1 gaai1,路名
 聯華路,lyun4 waa4 lou6,路名
 聯豐路,lyun4 fung1 lou6,路名
 聯運街,lyun4 wan6 gaai1,路名
 聯鶴新街,lyun4 hok6 san1 gaai1,路名
+聶歌信山道,nip6 go1 seon3 saan1 dou6,路名
 肇慶大橋,siu6 hing3 daai6 kiu4,路名
 肇慶西江大橋,siu6 hing3 sai1 gong1 daai6 kiu4,路名
 肇慶閱江大橋,siu6 hing3 jyut6 gong1 daai6 kiu4,路名
@@ -48087,32 +49898,51 @@ char,jyutping,category
 肇花高速公路,siu6 faa1 gou1 cuk1 gung1 lou6,路名
 肇輝臺,siu6 fai1 toi4,路名
 肥利喇亞美打大馬路,fei4 lei6 laa3 aa3 mei5 daa2 daai6 maa5 lou6,路名
+育康街,juk6 hong1 gaai1,路名
 育才路,juk6 coi4 lou6,路名
+育才道,juk6 coi4 dou6,路名
 育新路,juk6 san1 lou6,路名
+育群街,juk6 kwan4 gaai1,路名
 育賢路,juk6 jin4 lou6,路名
+育青里,juk6 cing1 lei5,路名
 胡社生行,wu4 se5 sang1 hang4,路名
 臘八街,laap6 baat3 gaai1,路名
+臨利街,lam4 lei6 gaai1,路名
+臨樂街,lam4 lok6 gaai1,路名
 臨江南路,lam4 gong1 naam4 lou6,路名
 臨江大道,lam4 gong1 daai6 dou6,路名
 臨江大道隧道,lam4 gong1 daai6 dou6 seoi6 dou6,路名
+臨澤街,lam4 zaak6 gaai1,路名
+臨福街,lam4 fuk1 gaai1,路名
+臨興街,lam4 hing1 gaai1,路名
+臨華街,lam4 waa4 gaai1,路名
 臨豐街,lam4 fung1 gaai1,路名
+自由道,zi6 jau4 dou6,路名
 至善街,zi3 sin6 gaai1,路名
 舂磡角道,zung1 ham3 gok3 dou6,路名
 興中道,hing1 zung1 dou6,路名
+興仁街,hing1 jan4 gaai1,路名
 興六高速,hing1 luk6 gou1 cuk1,路名
 興六高速公路,hing1 luk6 gou1 cuk1 gung1 lou6,路名
 興南大道,hing1 naam4 daai6 dou6,路名
+興和街,hing1 wo4 gaai1,路名
 興國路,hing1 gwok3 lou6,路名
 興國路,hing3 gwok3 lou6,路名
 興埔路,hing1 bou3 lou6,路名
 興安路,hing1 on1 lou6,路名
+興安里,hing1 on1 lei5,路名
+興富街,hing1 fu3 gaai1,路名
 興寧路,hing1 ning4 lou6,路名
+興才街,hing1 coi4 gaai1,路名
+興旺街,hing1 wong6 gaai1,路名
 興桂路,hing1 gwai3 lou6,路名
 興桂高速,hing1 gwai3 gou1 cuk1,路名
 興桂高速公路,hing1 gwai3 gou1 cuk1 gung1 lou6,路名
 興業大道,hing1 jip6 daai6 dou6,路名
 興業東路,hing1 jip6 dung1 lou6,路名
+興業街,hing1 jip6 gaai1,路名
 興業路,hing1 jip6 lou6,路名
+興民街,hing1 man4 gaai1,路名
 興民路,hing1 man4 lou6,路名
 興汕高速,hing1 saan3 gou1 cuk1,路名
 興汕高速公路,hing1 saan3 gou1 cuk1 gung1 lou6,路名
@@ -48125,6 +49955,7 @@ char,jyutping,category
 興畲高速公路,hing1 se4 gou1 cuk1 gung1 lou6,路名
 興發街,hing1 faat3 gaai1,路名
 興盛路,hing1 sing6 lou6,路名
+興翼橋,hing1 jik6 kiu4,路名
 興芳路,hing1 fong1 lou6,路名
 興華一路,hing1 waa4 jat1 lou6,路名
 興華街,hing1 waa4 gaai1,路名
@@ -48132,6 +49963,8 @@ char,jyutping,category
 興華路,hing1 waa4 lou6,路名
 興華高速,hing1 waa4 gou1 cuk1,路名
 興華高速公路,hing1 waa4 gou1 cuk1 gung1 lou6,路名
+興貴街,hing1 gwai3 gaai1,路名
+興賢街,hing1 jin4 gaai1,路名
 興隆北路,hing1 lung4 bak1 lou6,路名
 興隆街,hing1 lung4 gaai1,路名
 興隆路,hing1 lung4 lou6,路名
@@ -48140,30 +49973,58 @@ char,jyutping,category
 興雲路,hing1 wan4 lou6,路名
 興龍高速,hing1 lung4 gou1 cuk1,路名
 興龍高速公路,hing1 lung4 gou1 cuk1 gung1 lou6,路名
+舊墟直街,gau6 heoi1 zik6 gaai1,路名
 舊山頂道,gau6 saan1 deng2 dou6,路名
+舒梨道,syu1 lei4 dou6,路名
 航城大道,hong4 sing4 daai6 dou6,路名
 航城大道東,hong4 sing4 daai6 dou6 dung1,路名
+航天城交匯處,hong4 tin1 sing4 gaau1 wui6 cyu3,路名
+航天城東路,hong4 tin1 sing4 dung1 lou6,路名
+航天城第一街,hong4 tin1 sing4 dai6 jat1 gaai1,路名
+航天城第三街,hong4 tin1 sing4 dai6 saam1 gaai1,路名
+航天城第二街,hong4 tin1 sing4 dai6 ji6 gaai1,路名
+航天城路,hong4 tin1 sing4 lou6,路名
 航天路,hong4 tin1 lou6,路名
 航展道,hong4 zin2 dou6,路名
 航聯大道,hong4 lyun4 daai6 dou6,路名
+航膳東路,hong4 sin6 dung1 lou6,路名
+航膳西路,hong4 sin6 sai1 lou6,路名
 般咸道,bun1 haam4 dou6,路名
+般咸道天橋,bun1 haam4 dou6 tin1 kiu4,路名
+船塢里,syun4 ou3 lei5,路名
 船景街,syun4 ging2 gaai1,路名
 船步路,syun4 bou6 lou6,路名
 船澳街,syun4 ou3 gaai1,路名
+船灣淡水湖郊遊徑,syun4 waan1 taam5 seoi2 wu4 gaau1 jau4 ging3,路名
 船街,syun4 gaai1,路名
+艇街,teng5 gaai1,路名
+良信街,loeng4 seon3 gaai1,路名
 良園路,loeng4 jyun4 lou6,路名
 良城路,loeng4 sing4 lou6,路名
+良康里,loeng4 hong1 lei5,路名
+良德街,loeng4 dak1 gaai1,路名
 良慶大橋,loeng4 hing3 daai6 kiu4,路名
 良成路,loeng4 sing4 lou6,路名
+良才里,loeng4 coi4 lei5,路名
+良業街,loeng4 jip6 gaai1,路名
 良沙路,loeng4 saa1 lou6,路名
+良泰里,loeng4 taai3 lei5,路名
 良田東鳳路,loeng4 tin4 dung1 fung6 lou6,路名
 良田路,loeng4 tin4 lou6,路名
 良白路,loeng4 baak6 lou6,路名
 良豐路,loeng4 fung1 lou6,路名
+良運街,loeng4 wan6 gaai1,路名
+芙蓉山路,fu4 jung4 saan1 lou6,路名
+芙蓉街,fu4 jung4 gaai1,路名
 芙蓉路,fu4 jung4 lou6,路名
+芝蔴灣道,zi1 maa4 waan1 dou6,路名
+芝麻灣郊遊徑,zi1 maa4 waan1 gaau1 jau4 ging3,路名
+芬尼街,fan1 nei4 gaai1,路名
+芬梨徑,fan1 lei4 ging3,路名
 芬梨道,fan1 lei4 dou6,路名
 花北路,faa1 bak1 lou6,路名
 花博大道,faa1 bok3 daai6 dou6,路名
+花圃街,faa1 pou2 gaai1,路名
 花園街,faa1 jyun2 gaai1,路名
 花園道,faa1 jyun2 dou6,路名
 花地大道,faa1 dei2 daai6 dou6,路名
@@ -48190,10 +50051,13 @@ char,jyutping,category
 花蕾路,faa1 leoi4 lou6,路名
 花都大道,faa1 dou1 daai6 dou6,路名
 芳信路,fong1 seon3 lou6,路名
+芳園路,fong1 jyun4 lou6,路名
 芳坑路,fong1 haang1 lou6,路名
 芳村大道,fong1 cyun1 daai6 dou6,路名
 芳村萬象購物街,fong1 cyun1 maan6 zoeng6 kau3 mat6 gaai1,路名
 芳興路,fong1 hing1 lou6,路名
+苗鍾徑,miu4 zung1 ging3,路名
+英才徑,jing1 coi4 ging3,路名
 英東大道,jing1 dung1 daai6 dou6,路名
 英皇道,jing1 wong4 dou6,路名
 英華街,jing1 waa4 gaai1,路名
@@ -48201,6 +50065,7 @@ char,jyutping,category
 茂名大道,mau6 ming4 daai6 dou6,路名
 茂名港高速,mau6 ming4 gong2 gou1 cuk1,路名
 茂名港高速公路,mau6 ming4 gong2 gou1 cuk1 gung1 lou6,路名
+茂林街,mau6 lam4 gaai1,路名
 茂湛高速,mau6 zaam3 gou1 cuk1,路名
 茂湛高速公路,mau6 zaam3 gou1 cuk1 gung1 lou6,路名
 茂盛路,mau6 sing6 lou6,路名
@@ -48210,6 +50075,7 @@ char,jyutping,category
 茅向公路,maau4 hoeng3 gung1 lou6,路名
 茅崗路,maau4 gong1 lou6,路名
 茜發道,sai1 faat3 dou6,路名
+茵翠街,jan1 ceoi3 gaai1,路名
 茶亭路,caa4 ting4 lou6,路名
 茶光路,caa4 gwong1 lou6,路名
 茶園路,caa4 jyun4 lou6,路名
@@ -48218,16 +50084,28 @@ char,jyutping,category
 茶滘路,caa4 gaau3 lou6,路名
 茶漖路,caa4 gaau3 lou6,路名
 茶碑路,caa4 bei1 lou6,路名
+荃富街,cyun4 fu3 gaai1,路名
+荃業街,cyun4 jip6 gaai1,路名
+荃榮街,cyun4 wing4 gaai1,路名
+荃樂街,cyun4 lok6 gaai1,路名
 荃灣街市街,cyun4 waan1 gaai1 si5 gaai1,路名
 荃灣路,cyun4 waan1 lou6,路名
 荃灣雨水排放隧道,cyun4 waan1 jyu5 seoi2 paai4 fong3 seoi6 dou6,路名
+荃華街,cyun4 waa4 gaai1,路名
+荃貴街,cyun4 gwai3 gaai1,路名
 荃錦交匯處,cyun4 gam2 gaau1 wui6 cyu3,路名
 荃錦公路,cyun4 gam2 gung1 lou6,路名
 荃青交匯處,cyun4 cing1 gaau1 wui6 cyu3,路名
+草園街,cou2 jyun4 gaai1,路名
 荒字巷,fong1 zi6 hong6,路名
 荔園路,lai6 jyun4 lou6,路名
+荔寶路,lai6 bou2 lou6,路名
+荔峰街,lai6 fung1 gaai1,路名
+荔崗街,lai6 gong1 gaai1,路名
+荔康街,lai6 hong1 gaai1,路名
 荔德路,lai6 dak1 lou6,路名
 荔景山路,lai6 ging2 saan1 lou6,路名
+荔枝嶺路,lai6 zi1 ling5 lou6,路名
 荔枝角大橋,lai6 zi1 gok3 daai6 kiu4,路名
 荔枝角道,lai6 zi1 gok3 dou6,路名
 荔枝角雨水排放隧道,lai6 zi1 gok3 jyu5 seoi2 paai4 fong3 seoi6 dou6,路名
@@ -48236,17 +50114,22 @@ char,jyutping,category
 荔浦西環高速公路,lai6 pou2 sai1 waan4 gou1 cuk1 gung1 lou6,路名
 荔湖隧道,lai6 wu4 seoi6 dou6,路名
 荔灣路,lai6 waan1 lou6,路名
+荔灣道,lai6 waan1 dou6,路名
+荔發街,lai6 faat3 gaai1,路名
+荔盈街,lai6 jing4 gaai1,路名
 荔福路,lai6 fuk1 lou6,路名
 荔紅路,lai6 hung4 lou6,路名
 荔香路,lai6 hoeng1 lou6,路名
 荔鬱高速,lai6 wat1 gou1 cuk1,路名
 荔鬱高速公路,lai6 wat1 gou1 cuk1 gung1 lou6,路名
+荷塘道,ho4 tong4 dou6,路名
 荷李活道,ho4 lei5 wut6 dou6,路名
 荷棠下街,ho4 tong4 haa6 gaai1,路名
 荷蘭園二馬路,ho4 laan1 jyun2 ji6 maa5 lou6,路名
 荷蘭園二馬路,ho4 laan1 jyun4 ji6 maa5 lou6,路名
 荷蘭園正街,ho4 laan1 jyun2 zing3 gaai1,路名
 荷蘭園正街,ho4 laan1 jyun4 zing3 gaai1,路名
+荷蘭街,ho4 laan1 gaai1,路名
 莊埔路,zong1 bou3 lou6,路名
 莊士敦道,zong1 si6 deon1 dou6,路名
 莊村路,zong1 cyun1 lou6,路名
@@ -48262,86 +50145,160 @@ char,jyutping,category
 莞深高速公路,gun2 sam1 gou1 cuk1 gung1 lou6,路名
 莞長路,gun2 coeng4 lou6,路名
 莞龍路,gun2 lung4 lou6,路名
+莫遮輋路,mok6 ze1 ce4 lou6,路名
 菜園街,coi3 jyun4 gaai1,路名
+菠蘿輋徑,bo1 lo4 ce4 ging3,路名
+菠蘿輋路,bo1 lo4 ce4 lou6,路名
+菩提街,pou4 tai4 gaai1,路名
+華信街,waa4 seon3 gaai1,路名
+華倫街,waa4 leon4 gaai1,路名
 華利路,waa4 lei6 lou6,路名
 華南大橋,waa4 naam4 daai6 kiu4,路名
 華南快速幹線,waa4 naam4 faai3 cuk1 gon3 sin3,路名
 華南快速路,waa4 naam4 faai3 cuk1 lou6,路名
 華南新城路,waa4 naam4 san1 sing4 lou6,路名
 華南路,waa4 naam4 lou6,路名
+華員徑,waa4 jyun4 ging3,路名
 華園路,waa4 jyun4 lou6,路名
 華坑路,waa4 haang1 lou6,路名
 華夏路,waa4 haa6 lou6,路名
+華容路,waa4 jung4 lou6,路名
 華富路,waa4 fu3 lou6,路名
 華富道,waa4 fu3 dou6,路名
 華就路,waa4 zau6 lou6,路名
 華平路,waa4 ping4 lou6,路名
+華庭街,waa4 ting4 gaai1,路名
 華庭路,waa4 ting4 lou6,路名
+華康街,waa6 hong1 gaai1,路名
+華廈街,waa4 haa6 gaai1,路名
 華強北路,waa4 koeng4 bak1 lou6,路名
 華強南路,waa4 koeng4 naam4 lou6,路名
 華強路,waa4 koeng4 lou6,路名
 華成路,waa4 sing4 lou6,路名
+華昌街,waa4 coeng1 gaai1,路名
 華明路,waa4 ming4 lou6,路名
+華明里,waa4 ming4 lei5,路名
+華星街,waa4 sing1 gaai1,路名
+華景山路,waa4 ging2 saan1 lou6,路名
 華景街,waa4 ging2 gaai1,路名
 華景路,waa4 ging2 lou6,路名
+華林徑,waa4 lam4 ging3,路名
+華樂徑,waa4 lok6 ging3,路名
 華樂路,waa4 lok6 lou6,路名
+華歡街,waa4 fun1 gaai1,路名
 華泰路,waa4 taai3 lou6,路名
 華洲路,waa4 zau1 lou6,路名
 華海路,waa4 hoi2 lou6,路名
+華瑤路,waa4 jiu4 lou6,路名
+華發街,waa4 faat3 gaai1,路名
 華發路,waa4 faat3 lou6,路名
+華福街,waa4 fuk1 gaai1,路名
 華穗路,waa4 seoi6 lou6,路名
 華穗路隧道,waa4 seoi6 lou6 seoi6 dou6,路名
 華美路,waa4 mei5 lou6,路名
+華翠街,waa4 ceoi3 gaai1,路名
 華翠路,waa4 ceoi3 lou6,路名
 華英路,waa4 jing1 lou6,路名
 華蘭路,waa4 laan4 lou6,路名
 華觀路,waa4 gun1 lou6,路名
 華豐大廈,waa4 fung1 daai6 haa6,路名
+華豐街,waa4 fung1 gaai1,路名
 華貴路,waa4 gwai3 lou6,路名
+華貴道,waa4 gwai3 dou6,路名
+華隆徑,waa4 lung4 ging3,路名
 華麗路,waa4 lai6 lou6,路名
 菲林明道,fei1 lam2 ming4 dou6,路名
+萃文道,seoi6 man4 dou6,路名
+萃文里,seoi6 man4 lei5,路名
+萃雲路,seoi6 wan4 lou6,路名
 萌蘭西路,mang4 laan4 sai1 lou6,路名
 萌蘭路,mang4 laan4 lou6,路名
 萬壽路,maan6 sau6 lou6,路名
+萬安街,maan6 on1 gaai1,路名
 萬屋路,maan6 uk1 lou6,路名
 萬州大橋,maan6 zau1 daai6 kiu4,路名
 萬環路,maan6 waan4 lou6,路名
 萬福路,maan6 fuk1 lou6,路名
+萬茂臺,maan6 mau6 toi4,路名
+萬茂里,maan6 mau6 lei2,路名
 萬象商業街,maan6 zoeng6 soeng1 jip6 gaai1,路名
 落山道,lok6 saan1 dou6,路名
+落禾沙里,lok6 wo4 saa1 lei5,路名
+落馬州路,lok6 maa5 zau1 lou6,路名
 落馬洲大橋,lok6 maa5 zau1 daai6 kiu4,路名
+落馬洲徑,lok6 maa5 zau1 ging3,路名
+落馬洲路,lok6 maa5 zau1 lou6,路名
 葉挺大道,jip6 ting5 daai6 dou6,路名
 葡式碎石路,pou4 sik1 seoi3 sek6 lou6,路名
+葵仁路,kwai4 jan4 lou6,路名
 葵南路,kwai4 naam4 lou6,路名
+葵合街,kwai4 hap6 gaai1,路名
+葵和街,kwai4 wo4 gaai1,路名
+葵喜街,kwai4 hei2 gaai1,路名
+葵孝街,kwai4 haau3 gaai1,路名
 葵安道,kwai4 on1 dou6,路名
+葵定路,kwai4 ding6 lou6,路名
+葵富路,kwai4 fu3 lou6,路名
+葵康街,kwai4 hong1 gaai1,路名
+葵德街,kwai4 dak1 gaai1,路名
+葵昌路,kwai4 coeng1 lou6,路名
+葵景路,kwai4 ging2 lou6,路名
+葵榮路,kwai4 wing4 lou6,路名
+葵樂街,kwai4 lok6 gaai1,路名
+葵泰路,kwai4 taai3 lou6,路名
+葵涌交匯處,kwai4 cung1 gaau1 wui6 cyu3,路名
 葵涌環城西路,kwai4 cung1 waan4 sing4 sai1 lou6,路名
 葵涌道,kwai4 cung1 dou6,路名
+葵發路,kwai4 faat3 lou6,路名
+葵益道,kwai4 jik1 dou6,路名
 葵福路,kwai4 fuk1 lou6,路名
+葵秀路,kwai4 sau3 lou6,路名
+葵義路,kwai4 ji6 lou6,路名
+葵聯路,kwai4 lyun4 lou6,路名
 葵興路,kwai4 hing1 lou6,路名
+葵葉街,kwai4 jip6 gaai1,路名
 葵蓬路,kwai4 pung4 lou6,路名
+葵裕街,kwai4 jyu6 gaai1,路名
+葵裕里,kwai4 jyu6 lei5,路名
+葵豐街,kwai4 fung1 gaai1,路名
+葵青交匯處,kwai4 cing1 gaau1 wui6 cyu3,路名
 葵青路,kwai4 cing1 lou6,路名
+葵順街,kwai4 seon6 gaai1,路名
 葵鵬路,kwai4 paang4 lou6,路名
+蒲台,pou4 toi4,路名
 蒲崗村道,pou4 gong1 cyun1 dou6,路名
+蒲崗里,pou4 gong1 lei5,路名
 蒲州路,pou4 zau1 lou6,路名
 蒲廟大橋,pou4 miu2 daai6 kiu4,路名
 蒲澗路,pou4 gaan3 lou6,路名
 蒲飛路,pou6 fei1 lou6,路名
+蒲魯賢徑,pou4 lou5 jin4 ging3,路名
 蒲黃榆路,pou4 wong4 jyu4 lou6,路名
 蒼碩高速,cong1 sek6 gou1 cuk1,路名
 蒼碩高速公路,cong1 sek6 gou1 cuk1 gung1 lou6,路名
+蓬萊徑,fung4 loi4 ging3,路名
 蓬萊新巷,fung4 loi4 san1 hong6,路名
 蓬萊路,pung4 loi4 lou6,路名
+蓮坪路,lin4 ping4 lou6,路名
 蓮塘路,lin4 tong4 lou6,路名
 蓮山路,lin4 saan1 lou6,路名
 蓮港大橋,lin4 gong2 daai6 kiu4,路名
+蓮竹路,lin4 zuk1 lou6,路名
 蓮興路,lin4 hing1 lou6,路名
 蓮花井,lin4 faa1 zeng2,路名
 蓮花大橋,lin4 faa1 daai6 kiu4,路名
 蓮花大道,lin4 faa1 daai6 dou6,路名
+蓮花宮東街,lin4 faa1 gung1 dung1 gaai1,路名
+蓮花宮西街,lin4 faa1 gung1 sai1 gaai1,路名
 蓮花山跨江公路通道,lin4 faa1 saan1 kwaa1 gong1 gung1 lou6 tung1 dou6,路名
 蓮花路,lin4 faa1 lou6,路名
 蓮麻坑路,lin4 maa4 haang1 lou6,路名
+蓮麻坑路交匯處,lin4 maa4 haang1 lou6 gaau1 wui6 cyu3,路名
+蔡意橋路,coi3 ji3 kiu4 lou6,路名
 蔭蘭路,jam3 laan4 lou6,路名
+蔴埔坪道,maa4 bou3 ping4 dou6,路名
+蕉坑自然教育徑,ziu1 haang1 zi6 jin4 gaau3 juk6 ging3,路名
+蕉徑路,ziu1 ging3 lou6,路名
 蕉西路,ziu1 sai1 lou6,路名
 蕉門大橋,ziu1 mun4 daai6 kiu4,路名
 蕙荃路,wai6 cyun4 lou6,路名
@@ -48350,12 +50307,18 @@ char,jyutping,category
 蕭崗花園路,siu1 gong1 faa1 jyun2 lou6,路名
 薄扶林水塘道,bok3 fu6 lam4 seoi2 tong4 dou6,路名
 薄扶林道,bok3 fu6 lam4 dou6,路名
+薈然徑,wai3 jin4 ging3,路名
 薈賢路,wui6 jin4 lou6,路名
 薩拉沙博士大馬路,saat3 laai1 saa1 bok3 si6 daai6 maa5 lou6,路名
 藍地交匯處,laam4 dei2 gaau1 wui6 cyu3,路名
+藍地大街,laam4 dei2 daai6 gaai1,路名
 藍塘道,laam4 tong4 dou6,路名
+藍巴勒海峽橋,laam4 baa1 lak6 hoi2 haap6 kiu4,路名
+藍田交匯處,laam4 tin4 gaau1 wui6 cyu3,路名
+藍田街,laam4 tin4 gaai1,路名
 藍田路,laam4 tin4 lou6,路名
 藍花道,laam4 faa1 dou6,路名
+藍鐘路,laam4 zung1 lou6,路名
 藝景路,ngai6 ging2 lou6,路名
 藝洲路,ngai6 zau1 lou6,路名
 藝苑路,ngai6 jyun2 lou6,路名
@@ -48368,12 +50331,17 @@ char,jyutping,category
 蘭桂坊,laan4 gwai3 fong1,路名
 蘭海高速,laan4 hoi2 gou1 cuk1,路名
 蘭海高速公路,laan4 hoi2 gou1 cuk1 gung1 lou6,路名
+蘭秀道,laan4 sau3 dou6,路名
 蘭竹路,laan4 zuk1 lou6,路名
 蘭花路,laan4 faa1 lou6,路名
 蘭芳道,laan4 fong1 dou6,路名
 蘭開夏道,laan4 hoi1 haa6 dou6,路名
 蘿平路,lo4 ping4 lou6,路名
+虎地㘭道,fu2 dei6 aau1 dou6,路名
+虎地郊遊徑,fu2 dei2 gaau1 jau4 ging3,路名
+虎地郊遊徑,fu2 dei6 gaau1 jau4 ging3,路名
 虎坊路,fu2 fong1 lou6,路名
+虎坑路,fu2 haang1 lou6,路名
 虎崗高速,fu2 gong1 gou1 cuk1,路名
 虎崗高速公路,fu2 gong1 gou1 cuk1 gung1 lou6,路名
 虎榜大道,fu2 bong2 daai6 dou6,路名
@@ -48386,49 +50354,74 @@ char,jyutping,category
 虎門高速公路,fu2 mun4 gou1 cuk1 gung1 lou6,路名
 虹嶺路,hung4 ling5 lou6,路名
 蛇口新街,se4 hau2 san1 gaai1,路名
+蜆殼街,hin2 hok3 gaai1,路名
+蝦尾新村路,haa1 mei5 san1 cyun1 lou6,路名
+蝴蝶山路,wu4 dip2 saan1 lou6,路名
 蝴蝶谷道,wu4 dip2 guk1 dou6,路名
 蝴蝶谷道,wu4 dip6 guk1 dou6,路名
+蝶景路,dip6 ging2 lou6,路名
 螺旋大道,lo4 syun4 daai6 dou6,路名
 螺旋路,lo4 syun4 lou6,路名
 蟠桃路,pun4 tou4 lou6,路名
 蟠龍路,pun4 lung4 lou6,路名
+蟠龍道,pun4 lung4 dou6,路名
 蟬聯街,sim4 lyun4 gaai1,路名
 蟹莊公路,haai5 zong1 gung1 lou6,路名
 蟾龍路,sim4 lung4 lou6,路名
 蠏山路,haai5 saan1 lou6,路名
 蠏莊公路,haai5 zong1 gung1 lou6,路名
+蠔涌北路,hou4 cung1 bak1 lou6,路名
+蠔涌路,hou4 cung1 lou6,路名
 衆坊街,zung3 fong1 gaai1,路名
 衆安街,zung3 on1 gaai1,路名
 衆安路,zung3 on1 lou6,路名
 衆福路,zung3 fuk1 lou6,路名
 行人隧道,hang4 jan4 seoi6 dou6,路名
+行善里,hang4 sin6 lei5,路名
+衍慶街,hin2 hing3 gaai1,路名
 街北高速,gaai1 bak1 gou1 cuk1,路名
 街北高速公路,gaai1 bak1 gou1 cuk1 gung1 lou6,路名
 街口大橋,gaai1 hau2 daai6 kiu4,路名
 街市街,gaai1 si5 gaai1,路名
 衙前圍道,ngaa4 cin4 wai4 dou6,路名
 衙前塱道,ngaa4 cin4 long5 dou6,路名
+衛信道,wai6 seon3 dou6,路名
+衛和街,wai6 wo4 gaai1,路名
 衛國路,wai6 gwok3 lou6,路名
 衛城道,wai6 sing4 dou6,路名
+衛奕信徑,wai6 jik6 seon3 ging3,路名
+衛奕信徑第二段,wai6 jik6 seon3 ging3 dai6 ji6 dyun6,路名
+衛平坊,wai6 ping4 fong1,路名
+衛理徑,wai6 lei5 ging3,路名
 衛理道,wai6 lei5 dou6,路名
+衛環里,wai6 waan4 lei5,路名
 衡南高速,hang4 naam4 gou1 cuk1,路名
 衡南高速公路,hang4 naam4 gou1 cuk1 gung1 lou6,路名
+衡州道,hang4 zau1 dou6,路名
 裕安路,jyu6 on1 lou6,路名
+裕景坊,jyu6 ging2 fong1,路名
 裕東路,jyu6 dung1 lou6,路名
+裕泰路,jyu6 taai3 lou6,路名
 裕祥村路,jyu6 coeng4 cyun1 lou6,路名
 裕豐路,jyu6 fung1 lou6,路名
+裴樂士道,pui4 lok6 si6 dou6,路名
 西九龍公路,sai1 gau2 lung4 gung1 lou6,路名
+西九龍走廊,sai1 gau2 lung4 zau2 long2,路名
+西九龍走廊西,sai1 gau2 lung4 zau2 long2 sai1,路名
 西來正街,sai1 loi4 zing3 gaai1,路名
+西區沉管隧道,sai1 keoi1 cam4 gun2 seoi6 dou6,路名
 西區海底隧道,sai1 keoi1 hoi2 dai2 seoi6 dou6,路名
 西南大道,sai1 naam4 daai6 dou6,路名
 西城大道,sai1 sing4 daai6 dou6,路名
 西堤二馬路,sai1 tai4 ji6 maa5 lou6,路名
+西堤街,sai1 tai4 gaai1,路名
 西堤路,sai1 tai4 lou6,路名
 西增路,sai1 zang1 lou6,路名
 西墳馬路,sai1 fan4 maa5 lou6,路名
 西安街,sai1 on1 gaai1,路名
 西寧街,sai1 ning4 gaai1,路名
 西寧路,sai1 ning4 lou6,路名
+西市街,sai1 si5 gaai1,路名
 西摩道,sai1 mo1 dou6,路名
 西新街,sai1 san1 gaai1,路名
 西新路,sai1 san1 lou6,路名
@@ -48444,15 +50437,20 @@ char,jyutping,category
 西江大橋隧道,sai1 gong1 daai6 kiu4 seoi6 dou6,路名
 西江特大橋,sai1 gong1 dak6 daai6 kiu4,路名
 西沙路,sai1 saa1 lou6,路名
+西沙路支路,sai1 saa1 lou6 zi1 lou6,路名
 西洋菜北街,sai1 joeng4 coi3 bak1 gaai1,路名
 西洋菜南街,sai1 joeng4 coi3 naam4 gaai1,路名
 西洋菜街,sai1 joeng4 coi3 gaai1,路名
+西洋菜里,sai1 joeng4 coi3 lei5,路名
 西洲路,sai1 zau1 lou6,路名
 西消防街,sai1 siu1 fong4 gaai1,路名
 西港路,sai1 gong2 lou6,路名
 西湖路,sai1 wu4 lou6,路名
+西源里,sai1 jyun4 lei5,路名
 西濠二馬路,sai1 hou4 ji6 maa5 lou6,路名
 西灣河街,sai1 waan1 ho2 gaai1,路名
+西灣臺,sai1 waan1 toi4,路名
+西灣臺,sai1 waan4 toi4,路名
 西灣街,sai1 waan1 gaai1,路名
 西灣街,sai1 waan4 gaai1,路名
 西灣路,sai1 waan1 lou6,路名
@@ -48460,12 +50458,20 @@ char,jyutping,category
 西祥街,sai1 coeng4 gaai1,路名
 西祥街北,sai1 coeng4 gaai1 bak1,路名
 西粵南路,sai1 jyut6 naam4 lou6,路名
+西草灣路,sai1 cou2 waan1 lou6,路名
+西菁街,sai1 cing1 gaai1,路名
 西華路,sai1 waa4 lou6,路名
 西藏路,sai1 zong6 lou6,路名
+西裕街,sai1 jyu6 gaai1,路名
+西谷道,sai1 guk1 dou6,路名
 西貢海鮮街,sai1 gung3 hoi2 sin1 gaai1,路名
 西貢萬宜路,sai1 gung3 maan6 ji4 lou6,路名
 西貢街,sai1 gung3 gaai1,路名
+西貢西灣路,sai1 gung3 sai1 waan1 lou6,路名
+西貢西灣路,sai1 gung3 sai1 waan4 lou6,路名
+西貢鄉事會里,sai1 gung3 hoeng1 si6 wui6 lei5,路名
 西邊街,sai1 bin1 gaai1,路名
+西邨路,sai1 cyun1 lou6,路名
 西部沿海高速,sai1 bou6 jyun4 hoi2 gou1 cuk1,路名
 西部沿海高速公路,sai1 bou6 jyun4 hoi2 gou1 cuk1 gung1 lou6,路名
 西鄉大道,sai1 hoeng1 daai6 dou6,路名
@@ -48473,6 +50479,7 @@ char,jyutping,category
 西青大道,sai1 ceng1 daai6 dou6,路名
 西麗大橋,sai1 lai6 daai6 kiu4,路名
 西麗路,sai1 lai6 lou6,路名
+親仁街,can1 jan4 gaai1,路名
 親仁路,can1 jan4 lou6,路名
 親民街,can1 man4 gaai1,路名
 覺士道,gok3 si6 dou6,路名
@@ -48484,12 +50491,16 @@ char,jyutping,category
 觀塘道下通道,gun1 tong4 dou6 haa6 tung1 dou6,路名
 觀平路,gun1 ping4 lou6,路名
 觀景山隧道,gun1 ging2 saan1 seoi6 dou6,路名
+觀景路,gun1 ging2 lou6,路名
+觀海徑,gun1 hoi2 ging3,路名
 觀漪橋,gun1 ji2 kiu4,路名
 觀瀾大道,gun1 laan4 daai6 dou6,路名
 觀硯大道隧道,gun1 jin2 daai6 dou6 seoi6 dou6,路名
 觀綠路,gun1 luk6 lou6,路名
 觀音沙大橋,gun1 jam1 saa1 daai6 kiu4,路名
+觀音街,gun1 jam1 gaai1,路名
 觀龍島大橋,gun1 lung4 dou2 daai6 kiu4,路名
+角祥街,gok3 coeng4 gaai1,路名
 解放中路,gaai2 fong3 zung1 lou6,路名
 解放北路,gaai2 fong3 bak1 lou6,路名
 解放南路,gaai2 fong3 naam4 lou6,路名
@@ -48505,33 +50516,52 @@ char,jyutping,category
 許廣高速公路,heoi2 gwong2 gou1 cuk1 gung1 lou6,路名
 詩書路,si1 syu1 lou6,路名
 詩歌舞街,si1 go1 mou5 gaai1,路名
+詹屋路,zim1 uk1 lou6,路名
 誼信路,ji4 seon3 lou6,路名
 諾士佛臺,nok6 si6 fat6 toi4,路名
 謝家南社路,ze6 gaa1 naam4 se5 lou6,路名
 謝斐道,ze6 fei2 dou6,路名
 譚公廟道,taam4 gung1 miu2 dou6,路名
+譚公道,taam4 gung1 dou6,路名
 譚臣道,taam4 san4 dou6,路名
 警安路,ging2 on1 lou6,路名
 警校道,ging2 haau6 dou6,路名
 護林路,wu6 lam4 lou6,路名
+谷亭街,guk1 ting4 gaai1,路名
+谷柏道,guk1 paak3 dou6,路名
 豉油街,si6 jau4 gaai1,路名
 豐太橫路,fung1 taai3 waang4 lou6,路名
+豐安街,fung1 on1 gaai1,路名
 豐年路,fung1 nin4 lou6,路名
+豐業街,fung1 jip6 gaai1,路名
 豐樂路,fung1 lok6 lou6,路名
+豐樂里,fung1 lok6 lei5,路名
 豐泰橫路,fung1 taai3 waang4 lou6,路名
 豐源路,fung1 jyun4 lou6,路名
 豐澤路,fung1 zaak6 lou6,路名
 豐物道,fung1 mat6 dou6,路名
 豐田路,fung1 tin4 lou6,路名
 豐盈路,fung1 jing4 lou6,路名
+豐盛街,fung1 sing6 gaai1,路名
 豐盛路,fung1 sing6 lou6,路名
+豐石街,fung1 sek6 gaai1,路名
+豐禾里,fung1 wo4 lei5,路名
+豐竹路,fung1 zuk1 lou6,路名
+豐華街,fung1 waa4 gaai1,路名
+豐裕路,fung1 jyu6 lou6,路名
+豐運路,fung1 wan6 lou6,路名
+豐順街,fung1 seon6 gaai1,路名
 豐順隧道,fung1 seon6 seoi6 dou6,路名
 豔馬道,jim6 maa5 dou6,路名
 象塘路,zoeng6 tong4 lou6,路名
 象山路,zoeng6 saan1 lou6,路名
+象山邨東路,zoeng6 saan1 cyun1 dung1 lou6,路名
+象山邨西路,zoeng6 saan1 cyun1 sai1 lou6,路名
 象山隧道,zoeng6 saan1 seoi6 dou6,路名
 象鼻山路,zoeng6 bei6 saan1 lou6,路名
 豪賢路,hou4 jin4 lou6,路名
+貝沙山道,bui3 saa1 saan1 dou6,路名
+貝沙灣道,bui3 saa1 waan1 dou6,路名
 貝爾路,bui3 ji5 lou6,路名
 貝璐道,bui3 lou6 dou6,路名
 貢士旦甸奴街,gung3 si6 daan3 din1 nou4 gaai1,路名
@@ -48543,6 +50573,8 @@ char,jyutping,category
 貴州街,gwai3 zau1 gaai1,路名
 貴州路,gwai3 zau1 lou6,路名
 貴廣線北嶺山隧道,gwai3 gwong2 sin3 bak1 ling5 saan1 seoi6 dou6,路名
+貿業路,mau6 jip6 lou6,路名
+貿泰路,mau6 taai3 lou6,路名
 賀州大道,ho6 zau1 daai6 dou6,路名
 賀州繞城高速,ho6 zau1 jiu2 sing4 gou1 cuk1,路名
 賀州繞城高速公路,ho6 zau1 jiu2 sing4 gou1 cuk1 gung1 lou6,路名
@@ -48559,16 +50591,22 @@ char,jyutping,category
 賓吉道,ban1 gat1 dou6,路名
 賓館路,ban1 gun2 lou6,路名
 賢邦路,jin4 bong1 lou6,路名
+贊善里,zaan3 sin6 lei5,路名
 赤坭大道,cek3 nai4 daai6 dou6,路名
 赤崗路,cek3 gong1 lou6,路名
 赤柱大街,cek3 cyu5 daai6 gaai1,路名
 赤柱峽道,cek3 cyu5 hap6 dou6,路名
+赤柱崗道,cek3 cyu5 gong1 dou6,路名
 赤柱市場道,cek3 cyu5 si5 coeng4 dou6,路名
 赤柱新街,cek3 cyu5 san1 gaai1,路名
 赤柱村道,cek3 cyu5 cyun1 dou6,路名
+赤柱灘道,cek3 cyu5 taan1 dou6,路名
+赤柱連合道,cek3 cyu5 lin4 hap6 dou6,路名
 赤米路,cek3 mai5 lou6,路名
+赤鱲角南路,cek3 laap6 gok3 naam4 lou6,路名
 赤鱲角路,cek3 laap6 gok3 lou6,路名
 赫德道,hak1 dak1 dou6,路名
+赫蘭道,hak1 laan4 dou6,路名
 走馬崗路,zau2 maa5 gong1 lou6,路名
 起灣道,hei2 waan1 dou6,路名
 起義路,hei2 ji6 lou6,路名
@@ -48580,17 +50618,24 @@ char,jyutping,category
 越秀路,jyut6 sau3 lou6,路名
 越華路,jyut6 waa4 lou6,路名
 趙家巷,ziu6 gaa1 hong6,路名
+跨灣連接路,kwaa1 waan1 lin4 zip3 lou6,路名
 路德圍,lou6 dak1 wai4,路名
 路氹連貫公路,lou6 tam5 lin4 gun3 gung1 lou6,路名
 路氹金光大道,lou6 tam5 gam1 gwong1 daai6 dou6,路名
+躉場路,dan2 coeng4 lou6,路名
 躍龍路,joek6 lung4 lou6,路名
 車公廟路,ce1 gung1 miu2 lou6,路名
+車坪街,ce1 ping4 gaai1,路名
 車陂南隧道,ce1 bei1 naam4 seoi6 dou6,路名
 車陂路,ce1 bei1 lou6,路名
 軍器廠街,gwan1 hei3 cong2 gaai1,路名
 軒尼詩道,hin1 nei4 si1 dou6,路名
+軒德蓀道,hin1 dak1 syun1 dou6,路名
 軟件路,jyun5 gin2 lou6,路名
 較場路,gaau3 coeng4 lou6,路名
+載德街,zoi3 dak1 gaai1,路名
+輋徑篤路,ce4 ging3 duk1 lou6,路名
+輔仁街,fu6 jan4 gaai1,路名
 農圃道,nung4 pou2 dou6,路名
 農園路,nung4 jyun4 lou6,路名
 農林上路,nung4 lam4 soeng6 lou6,路名
@@ -48600,27 +50645,38 @@ char,jyutping,category
 農軒路,nung4 hin1 lou6,路名
 迎客大橋,jing4 haak3 daai6 kiu4,路名
 迎尚酒店,jing4 soeng6 zau2 dim3,路名
+迎康街,jing4 hong1 gaai1,路名
+迎東路,jing4 dung1 lou6,路名
 迎福路,jing4 fuk1 lou6,路名
+迎禧路,jing4 hei1 lou6,路名
 迎賓北路,jing4 ban1 bak1 lou6,路名
 迎賓南路,jing4 ban1 naam4 lou6,路名
 迎賓大橋,jing4 ban1 daai6 kiu4,路名
 迎賓大道,jing4 ban1 daai6 dou6,路名
 迎賓路,jing4 ban1 lou6,路名
+迎運里,jing4 wan6 lei5,路名
 迎龍路,jing4 lung4 lou6,路名
+迦密村街,gaa1 mat6 cyun1 gaai1,路名
 迪安路,dik6 on1 lou6,路名
+迪欣路,dik6 jan1 lou6,路名
 迪龍里,dik6 lung4 lei5,路名
 迭福路,dit6 fuk1 lou6,路名
+述德街,seot6 dak1 gaai1,路名
 迴龍路,wui4 lung4 lou6,路名
 通商新街,tung1 soeng1 san1 gaai1,路名
 通寶路,tung1 bou2 lou6,路名
 通州街,tung1 zau1 gaai1,路名
 通州西街,tung1 zau1 sai1 gaai1,路名
+通明街,tung1 ming4 gaai1,路名
 通港路,tung1 gong2 lou6,路名
 通源路,tung1 jyun4 lou6,路名
 通菜街,tung1 coi3 gaai1,路名
+逢吉鄉路,fung4 gat1 hoeng1 lou6,路名
+逢源街,fung4 jyun4 gaai1,路名
 逢源路,fung4 jyun4 lou6,路名
 連勝馬路,lin4 sing3 maa5 lou6,路名
 連城道,lin4 sing4 dou6,路名
+連德道,lin4 dak1 dou6,路名
 連懷高速,lin4 waai4 gou1 cuk1,路名
 連懷高速公路,lin4 waai4 gou1 cuk1 gung1 lou6,路名
 連新路,lin4 san1 lou6,路名
@@ -48634,13 +50690,35 @@ char,jyutping,category
 進賢門大道,zeon3 jin4 mun4 daai6 dou6,路名
 逸仙路,jat6 sin1 lou6,路名
 逸景路,jat6 ging2 lou6,路名
+逸東街,jat6 dung1 gaai1,路名
+逸泰街,jat6 taai3 gaai1,路名
+逸祥街,jat6 coeng4 gaai1,路名
+逸遙路,jat6 jiu4 lou6,路名
+逸雅里,jat6 ngaa5 lei5,路名
+遊艇徑,jau4 teng5 ging3,路名
+運亨路,wan6 hang1 lou6,路名
 運動場道,wan6 dung6 coeng4 dou6,路名
+運盈街,wan6 jing4 gaai1,路名
+運盛街,wan6 sing6 gaai1,路名
+運隆路,wan6 lung4 lou6,路名
+運頭坊,wan6 tau4 fong1,路名
+運頭街,wan6 tau4 gaai1,路名
+運頭角里,wan6 tau4 gok3 lei5,路名
 過路灣路,gwo3 lou6 waan1 lou6,路名
 道德巷,dou6 dak1 hong6,路名
+道揚路,dou6 joeng4 lou6,路名
 道賀高速,dou6 ho6 gou1 cuk1,路名
 道賀高速公路,dou6 ho6 gou1 cuk1 gung1 lou6,路名
+道風山路,dou6 fung1 saan1 lou6,路名
 達之路,daat6 zi1 lou6,路名
 達令大道,daat6 ling6 daai6 dou6,路名
+達康路,daat6 hong1 lou6,路名
+達東路,daat6 dung1 lou6,路名
+達業里,daat6 jip6 lei5,路名
+達洋路,daat6 joeng4 lou6,路名
+達福路,daat6 fuk1 lou6,路名
+達美路,daat6 mei5 lou6,路名
+達運道,daat6 wan6 dou6,路名
 達道路,daat6 dou6 lou6,路名
 遠安路,jyun5 on1 lou6,路名
 遠景路,jyun5 ging2 lou6,路名
@@ -48654,7 +50732,11 @@ char,jyutping,category
 郝德傑道,kok3 dak1 git6 dou6,路名
 都南高速,dou1 naam4 gou1 cuk1,路名
 都南高速公路,dou1 naam4 gou1 cuk1 gung1 lou6,路名
+都會道,dou1 wui6 dou6,路名
 都爹利街,dou1 de1 lei2 gaai1,路名
+鄉事會坊,hoeng1 si6 wui6 fong1,路名
+鄉事會街,hoeng1 si6 wui6 gaai1,路名
+鄉梓路,hoeng1 zi2 lou6,路名
 鄧南路,dang6 naam4 lou6,路名
 鄱陽路,po4 joeng4 lou6,路名
 醫局街,ji1 guk2 gaai1,路名
@@ -48662,14 +50744,18 @@ char,jyutping,category
 醫院道,ji1 jyun2 dou6,路名
 里圍路,lei5 wai4 lou6,路名
 里廣路,lei5 gwong2 lou6,路名
+重士街,cung4 si6 gaai1,路名
 重慶大廈,cung4 hing3 daai6 haa6,路名
 重慶路,cung4 hing3 lou6,路名
+重華路,cung4 waa4 lou6,路名
 金三大道,gam1 saam1 daai6 dou6,路名
 金信路,gam1 seon3 lou6,路名
 金光隧道,gam1 gwong1 seoi6 dou6,路名
 金凱路,gam1 hoi2 lou6,路名
+金嘉街,gam1 gaa1 gaai1,路名
 金園路,gam1 jyun4 lou6,路名
 金地路,gam1 dei6 lou6,路名
+金坑路,gam1 haang1 lou6,路名
 金城中路,gam1 sing4 zung1 lou6,路名
 金城道,gam1 sing4 dou6,路名
 金域假日酒店,gam1 wik6 gaa3 jat6 zau2 dim3,路名
@@ -48688,7 +50774,11 @@ char,jyutping,category
 金巴利街,gam1 baa1 lei6 gaai1,路名
 金巴利道,gam1 baa1 lei6 dou6,路名
 金愷大道,gam1 hoi2 daai6 dou6,路名
+金文泰道,gam1 man4 taai3 dou6,路名
 金新大道,gam1 san1 daai6 dou6,路名
+金水北路,gam1 seoi2 bak1 lou6,路名
+金水南路,gam1 seoi2 naam4 lou6,路名
+金水路,gam1 seoi2 lou6,路名
 金沙洲大橋,gam1 saa1 zau1 daai6 kiu4,路名
 金沙洲珠江大橋,gam1 saa1 zau1 zyu1 gong1 daai6 kiu4,路名
 金沙洲路,gam1 saa1 zau1 lou6,路名
@@ -48702,6 +50792,7 @@ char,jyutping,category
 金港大道,gam1 gong2 daai6 dou6,路名
 金港路,gam1 gong2 lou6,路名
 金湖路,gam1 wu4 lou6,路名
+金源里,gam1 jyun4 lei5,路名
 金灣大道,gam1 waan1 daai6 dou6,路名
 金獅路,gam1 si1 lou6,路名
 金琥道,gam1 fu2 dou6,路名
@@ -48711,10 +50802,13 @@ char,jyutping,category
 金砂東路,gam1 saa1 dung1 lou6,路名
 金砂路,gam1 saa1 lou6,路名
 金碧路,gam1 bik1 lou6,路名
+金祥坊,gam1 coeng4 fong1,路名
 金稻田路,gam1 dou6 tin4 lou6,路名
 金穗路,gam1 seoi6 lou6,路名
 金穗路隧道,gam1 seoi6 lou6 seoi6 dou6,路名
+金竹里,gam1 zuk1 lei5,路名
 金粟街,gam1 suk1 gaai1,路名
+金翠路,gam1 ceoi3 lou6,路名
 金花茶大道,gam1 faa1 caa4 daai6 dou6,路名
 金菊路,gam1 guk1 lou6,路名
 金華街,gam1 waa4 gaai1,路名
@@ -48723,6 +50817,9 @@ char,jyutping,category
 金融街,gam1 jung4 gaai1,路名
 金谷路,gam1 guk1 lou6,路名
 金象大道,gam1 zoeng6 daai6 dou6,路名
+金錢南路,gam1 cin4 naam4 lou6,路名
+金錢徑,gam1 cin4 ging3,路名
+金錢路,gam1 cin4 lou6,路名
 金鐘橫路,gam1 zung1 waang4 lou6,路名
 金鐘路,gam1 zung1 lou6,路名
 金鐘道,gam1 zung1 dou6,路名
@@ -48730,44 +50827,88 @@ char,jyutping,category
 金陽路,gam1 joeng4 lou6,路名
 金雞路,gam1 gai1 lou6,路名
 金馬倫道,gam1 maa5 leon4 dou6,路名
+金馬倫里,gam1 maa5 leon4 lei5,路名
 金馬大橋,gam1 maa5 daai6 kiu4,路名
 金馬麟山道,gam1 maa5 leon4 saan1 dou6,路名
 金魚街,gam1 jyu4 gaai1,路名
 金鵬路,gam1 paang4 lou6,路名
 金龍大道,gam1 lung4 daai6 dou6,路名
+金龍臺,gam1 lung4 toi4,路名
+釣魚翁郊遊徑,diu3 jyu4 jung1 gaau1 jau4 ging3,路名
+鈞樂里,gwan1 lok6 lei5,路名
+鉛礦凹街,jyun4 kwong3 nap1 gaai1,路名
+銀城街,ngan4 sing4 gaai1,路名
 銀塘路,ngan4 tong4 lou6,路名
+銀岬路,ngan4 gaap3 lou6,路名
+銀巒路,ngan4 lyun4 lou6,路名
 銀幕街,ngan4 mok6 gaai1,路名
+銀影路,ngan4 jing2 lou6,路名
+銀星徑,ngan4 sing1 ging3,路名
+銀月里,ngan4 jyut6 lei5,路名
+銀杏路,ngan4 hang6 lou6,路名
+銀樹街,ngan4 syu6 gaai1,路名
 銀樺路,ngan4 waa4 lou6,路名
 銀河國際會議中心,ngan4 ho4 gwok3 zai3 wui6 ji5 zung1 sam1,路名
+銀河徑,ngan4 ho4 ging3,路名
 銀洲湖高速,ngan4 zau1 wu4 gou1 cuk1,路名
 銀洲湖高速公路,ngan4 zau1 wu4 gou1 cuk1 gung1 lou6,路名
 銀海大道,ngan4 hoi2 daai6 dou6,路名
+銀漢街,ngan4 hon3 gaai1,路名
 銀澳路,ngan4 ou3 lou6,路名
 銀灘大道,ngan4 taan1 daai6 dou6,路名
 銀灘路,ngan4 taan1 lou6,路名
 銀田路,ngan4 tin4 lou6,路名
 銀百高速,ngan4 baak3 gou1 cuk1,路名
 銀百高速公路,ngan4 baak3 gou1 cuk1 gung1 lou6,路名
+銀石街,ngan4 sek6 gaai1,路名
+銀竹里,ngan4 zuk1 lei5,路名
+銀綫灣道,ngan4 sin3 waan1 dou6,路名
 銀翔路,ngan4 coeng4 lou6,路名
 銀豐大道,ngan4 fung1 daai6 dou6,路名
+銀運路,ngan4 wan6 lou6,路名
 銀錠路,ngan4 ding3 lou6,路名
+銀鑛灣路,ngan4 gwong3 waan1 lou6,路名
 銀香路,ngan4 hoeng1 lou6,路名
+銀鳳街,ngan4 fung6 gaai1,路名
+銅鑼灣山路,tung4 lo4 waan1 saan1 lou6,路名
+銅鑼灣山路,tung4 lo4 waan4 saan1 lou6,路名
+銅鑼灣徑,tung4 lo4 waan1 ging3,路名
+銅鑼灣徑,tung4 lo4 waan4 ging3,路名
+銅鑼灣行車天橋,tung4 lo4 waan1 haang4 ce1 tin1 kiu4,路名
+銅鑼灣行車天橋,tung4 lo4 waan4 haang4 ce1 tin1 kiu4,路名
 銅鑼灣道,tung4 lo4 waan1 dou6,路名
 銅鑼灣道,tung4 lo4 waan4 dou6,路名
 銅鼓路,tung4 gu2 lou6,路名
+銘賢路,ming5 jin4 lou6,路名
+鋼綫灣道,gong3 sin3 waan1 dou6,路名
 鋼鐵世界大道,gong3 tit3 sai3 gaai3 daai6 dou6,路名
 鋼鐵世界路,gong3 tit3 sai3 gaai3 lou6,路名
+錦儒路,gam2 jyu4 lou6,路名
 錦利路,gam2 lei6 lou6,路名
+錦匯路,gam2 wui6 lou6,路名
 錦壆路,gam2 bok3 lou6,路名
+錦壆路東,gam2 bok3 lou6 dung1,路名
+錦壆路西,gam2 bok3 lou6 sai1,路名
 錦屏街,gam2 ping4 gaai1,路名
+錦山路,gam2 saan1 lou6,路名
+錦慶路,gam2 hing3 lou6,路名
+錦榮街,gam2 wing4 gaai1,路名
+錦河路,gam2 ho4 lou6,路名
+錦泰路,gam2 taai3 lou6,路名
 錦田公路,gam2 tin4 gung1 lou6,路名
+錦田市街,gam2 tin4 si5 gaai1,路名
+錦田繞道,gam2 tin4 jiu2 dou6,路名
+錦石路,gam2 sek6 lou6,路名
+錦綉大道南,gam2 sau3 daai6 dou6 naam4,路名
 錦綉花園大道,gam2 sau3 faa1 jyun2 daai6 dou6,路名
 錦繡中路,gam2 sau3 zung1 lou6,路名
 錦繡東路,gam2 sau3 dung1 lou6,路名
 錦繡西路,gam2 sau3 sai1 lou6,路名
 錦繡路,gam2 sau3 lou6,路名
 錦英路,gam2 jing1 lou6,路名
+錦莆路,gam2 pou4 lou6,路名
 錦龍橋,gam2 lung4 kiu4,路名
+錫降圍路,sek3 gong3 wai4 lou6,路名
 鍾家圍,zung1 gaa1 wai4,路名
 鍾家裏,zung1 gaa1 leoi5,路名
 鍾屏岔道,zung1 ping4 caa3 dou6,路名
@@ -48789,9 +50930,12 @@ char,jyutping,category
 鐘車路,zung1 ce1 lou6,路名
 鐵山河路,tit3 saan1 ho4 lou6,路名
 鐵崗路,tit3 gong1 lou6,路名
+鐵樹街,tit3 syu6 gaai1,路名
 鐵西路,tit3 sai1 lou6,路名
 鑫利路,jam1 lei6 lou6,路名
 長南路,coeng4 naam4 lou6,路名
+長坑路,coeng4 haang1 lou6,路名
+長城街,coeng4 sing4 gaai1,路名
 長堤,coeng4 tai4,路名
 長堤大馬路,coeng4 tai4 daai6 maa5 lou6,路名
 長堤路,coeng4 tai4 lou6,路名
@@ -48799,13 +50943,18 @@ char,jyutping,category
 長壽東路,coeng4 sau6 dung1 lou6,路名
 長壽西路,coeng4 sau6 sai1 lou6,路名
 長壽路,coeng4 sau6 lou6,路名
+長好街,coeng4 hou2 gaai1,路名
 長安建安路,coeng4 on1 gin3 on1 lou6,路名
 長安步行街,coeng4 on1 bou6 hang4 gaai1,路名
 長安街,coeng4 on1 gaai1,路名
 長安路,coeng4 on1 lou6,路名
+長富街,coeng4 fu3 gaai1,路名
+長寧街,coeng4 ning4 gaai1,路名
 長山隧道,coeng4 saan1 seoi6 dou6,路名
 長庚路,coeng4 gang1 lou6,路名
+長康街,coeng4 hong1 gaai1,路名
 長新路,coeng4 san1 lou6,路名
+長旺道,coeng4 wong6 dou6,路名
 長樂街,coeng4 lok6 gaai1,路名
 長樂路,coeng4 lok6 lou6,路名
 長江路,coeng4 gong1 lou6,路名
@@ -48817,17 +50966,28 @@ char,jyutping,category
 長深高速,coeng4 sam1 gou1 cuk1,路名
 長深高速公路,coeng4 sam1 gou1 cuk1 gung1 lou6,路名
 長湖路,coeng4 wu4 lou6,路名
+長瀝尾街,coeng4 lik1 mei5 gaai1,路名
+長環街,coeng4 waan4 gaai1,路名
 長發街,coeng4 faat3 gaai1,路名
 長福路,coeng4 fuk1 lou6,路名
+長義街,coeng4 ji6 gaai1,路名
 長興路,coeng4 hing1 lou6,路名
+長茂街,coeng4 mau6 gaai1,路名
+長荔街,coeng4 lai6 gaai1,路名
 長虹路,coeng4 hung4 lou6,路名
+長裕街,coeng4 jyu6 gaai1,路名
+長輝路,coeng4 fai1 lou6,路名
+長達路,coeng4 daat6 lou6,路名
 長鐘路,coeng4 zung1 lou6,路名
+長隆街,coeng4 lung4 gaai1,路名
 長青公路,coeng4 cing1 gung1 lou6,路名
 長青橋,coeng4 cing1 kiu4,路名
 長青路,coeng4 cing1 lou6,路名
 長青隧道,coeng4 cing1 seoi6 dou6,路名
+長順街,coeng4 seon6 gaai1,路名
 長鳳路,coeng4 fung6 lou6,路名
 開創大道,hoi1 cong3 daai6 dou6,路名
+開平道,hoi1 ping4 dou6,路名
 開泰路,hoi1 taai3 lou6,路名
 開源大道,hoi1 jyun4 daai6 dou6,路名
 開源大道東,hoi1 jyun4 daai6 dou6 dung1,路名
@@ -48839,13 +50999,16 @@ char,jyutping,category
 開陽高速公路,hoi1 joeng4 gou1 cuk1 gung1 lou6,路名
 閒逸路,haan4 jat6 lou6,路名
 閣麟街,gok3 leon4 gaai1,路名
+閩街,man5 gaai1,路名
 閱江路,jyut6 gong1 lou6,路名
 關前路,gwaan1 cin4 lou6,路名
 關城路,gwaan1 sing4 lou6,路名
 關門口街,gwaan1 mun4 hau2 gaai1,路名
+阜財街,fau6 coi4 gaai1,路名
 防東高速,fong4 dung1 gou1 cuk1,路名
 防東高速公路,fong4 dung1 gou1 cuk1 gung1 lou6,路名
 阿公岩村道,aa3 gung1 ngaam4 cyun1 dou6,路名
+阿公岩村里,aa3 gung1 ngaam4 cyun1 lei5,路名
 阿公岩道,aa3 gung1 ngaam4 dou6,路名
 阿群帶路圖,aa3 kwan4 daai3 lou6 tou4,路名
 陂坊,bei1 fong1,路名
@@ -48862,6 +51025,8 @@ char,jyutping,category
 陳沙公路,can4 saa1 gung1 lou6,路名
 陵園西路,ling4 jyun4 sai1 lou6,路名
 陶博路,tou4 bok3 lou6,路名
+陶域道,tou4 wik6 dou6,路名
+陶樂路,tou4 lok6 lou6,路名
 陶育路,tou4 juk6 lou6,路名
 陶街,tou4 gaai1,路名
 陸居路,luk6 geoi1 lou6,路名
@@ -48878,10 +51043,13 @@ char,jyutping,category
 陽鹿高速,joeng4 luk6 gou1 cuk1,路名
 陽鹿高速公路,joeng4 luk6 gou1 cuk1 gung1 lou6,路名
 隆安街,lung4 on1 gaai1,路名
+隆德街,lung4 dak1 gaai1,路名
 隆百高速,lung4 baak3 gou1 cuk1,路名
 隆百高速公路,lung4 baak3 gou1 cuk1 gung1 lou6,路名
+隔田街,gaak3 tin4 gaai1,路名
 隧道交通督導員,seoi6 dou6 gaau1 tung1 duk1 dou6 jyun4,路名
 雀仔街,zoek3 zai2 gaai1,路名
+雀橋街,zoek3 kiu4 gaai1,路名
 雁中路,ngaan6 zung1 lou6,路名
 雁南路,ngaan6 naam4 lou6,路名
 雁山街,ngaan6 saan1 gaai1,路名
@@ -48891,12 +51059,21 @@ char,jyutping,category
 雅廉訪大馬路,ngaa5 lim4 fong2 daai6 maa5 lou6,路名
 雅息士道,ngaa5 sik1 si6 dou6,路名
 雅源路,ngaa5 jyun4 lou6,路名
+雅竹街,ngaa5 zuk1 gaai1,路名
+雅翔道,ngaa5 coeng4 dou6,路名
 雅蘭里,ngaa5 laan4 lei5,路名
 雅賓利道,ngaa5 ban1 lei6 dou6,路名
+雅運路,ngaa5 wan6 lou6,路名
+雅麗道,ngaa5 lai6 dou6,路名
 雅麗道天橋,ngaa5 lai6 dou6 tin1 kiu4,路名
+集祥街,zaap6 coeng4 gaai1,路名
+集福路,zaap6 fuk1 lou6,路名
 集美路,zaap6 mei5 lou6,路名
+集輝街,zaap6 fai1 gaai1,路名
 雉山橋,zi6 saan1 kiu4,路名
 雉山路,zi6 saan1 lou6,路名
+雍坪徑,jung1 ping4 ging3,路名
+雍宜路,jung1 ji4 lou6,路名
 雙公公路,soeng1 gung1 gung1 lou6,路名
 雙喜街,soeng1 hei2 gaai1,路名
 雙塔路,soeng1 taap3 lou6,路名
@@ -48906,6 +51083,7 @@ char,jyutping,category
 雙橋路,soeng1 kiu4 lou6,路名
 雙美橋,soeng1 mei5 kiu4,路名
 雙錦路,soeng1 gam2 lou6,路名
+雙鳳街,soeng1 fung6 gaai1,路名
 雞市路,gai1 si5 lou6,路名
 雞谷山路,gai1 guk1 saan1 lou6,路名
 雪廠街,syut3 cong2 gaai1,路名
@@ -48932,60 +51110,142 @@ char,jyutping,category
 雲港路,wan4 gong2 lou6,路名
 雲湛高速,wan4 zaam3 gou1 cuk1,路名
 雲湛高速公路,wan4 zaam3 gou1 cuk1 gung1 lou6,路名
+雲漢街,wan4 hon3 gaai1,路名
 雲良路,wan4 loeng4 lou6,路名
 雲苑直街,wan4 jyun2 zik6 gaai1,路名
 雲茂高速,wan4 mau6 gou1 cuk1,路名
 雲茂高速公路,wan4 mau6 gou1 cuk1 gung1 lou6,路名
+雲華街,wan4 waa4 gaai1,路名
 雲貴路,wan4 gwai3 lou6,路名
 雲霄路,wan4 siu1 lou6,路名
 雲鶴北街,wan4 hok6 bak1 gaai1,路名
 雲龍路,wan4 lung4 lou6,路名
+雷丹彌徑,leoi4 daan1 nei4 ging3,路名
 雷州半島西線高速公路,leoi4 zau1 bun3 dou2 sai1 sin3 gou1 cuk1 gung1 lou6,路名
+雷鳴路,leoi4 ming4 lou6,路名
+電廠街,din6 cong2 gaai1,路名
+電氣街,din6 hei3 gaai1,路名
 電氣道,din6 hei3 dou6,路名
 電照街,din6 ziu3 gaai1,路名
+震寰路,zan3 waan4 lou6,路名
 霎東街,saap3 dung1 gaai1,路名
+霎西街,saap3 sai1 gaai1,路名
 霞山步行街,haa4 saan1 bou6 hang4 gaai1,路名
 霞徐路,haa4 ceoi4 lou6,路名
+露屏路,lou6 ping4 lou6,路名
+露明道,lou6 ming4 dou6,路名
+露輝路,lou6 fai1 lou6,路名
 靈實路,ling4 sat6 lou6,路名
+靈山路,ling4 saan1 lou6,路名
 靈川大道,ling4 cyun1 daai6 dou6,路名
+靈康路,ling4 hong1 lou6,路名
 靈新路,ling4 san1 lou6,路名
+青亦路,cing1 jik6 lou6,路名
 青函隧道,cing1 haam4 seoi6 dou6,路名
+青匯街,cing1 wui6 gaai1,路名
+青善街,cing1 sin6 gaai1,路名
+青尚路,cing1 soeng6 lou6,路名
+青尚里,cing1 soeng6 lei5,路名
 青山公路,cing1 saan1 gung1 lou6,路名
+青山公路元朗段,cing1 saan1 gung1 lou6 jyun4 long5 dyun6,路名
+青山公路古洞段,cing1 saan1 gung1 lou6 gu2 dung6 dyun6,路名
+青山公路大欖段,cing1 saan1 gung1 lou6 daai6 laam5 dyun6,路名
+青山公路屏山段,cing1 saan1 gung1 lou6 ping4 saan1 dyun6,路名
+青山公路嶺南段,cing1 saan1 gung1 lou6 ling5 naam4 dyun6,路名
+青山公路掃管笏段,cing1 saan1 gung1 lou6 sou3 gun2 fat1 dyun6,路名
+青山公路新墟段,cing1 saan1 gung1 lou6 san1 heoi1 dyun6,路名
+青山公路新大欖段,cing1 saan1 gung1 lou6 san1 daai6 laam5 dyun6,路名
+青山公路新汀九段,cing1 saan1 gung1 lou6 san1 ding1 gau2 dyun6,路名
+青山公路新田段,cing1 saan1 gung1 lou6 san1 tin4 dyun6,路名
+青山公路汀九段,cing1 saan1 gung1 lou6 ding1 gau2 dyun6,路名
+青山公路洪水橋段,cing1 saan1 gung1 lou6 hung4 seoi2 kiu4 dyun6,路名
+青山公路洲頭段,cing1 saan1 gung1 lou6 zau1 tau4 dyun6,路名
+青山公路深井段,cing1 saan1 gung1 lou6 sam1 zeng2 dyun6,路名
+青山公路潭尾段,cing1 saan1 gung1 lou6 taam4 mei5 dyun6,路名
+青山公路米埔段,cing1 saan1 gung1 lou6 mai5 bou3 dyun6,路名
+青山公路荃灣段,cing1 saan1 gung1 lou6 cyun4 waan1 dyun6,路名
+青山公路葵涌段,cing1 saan1 gung1 lou6 kwai4 cung1 dyun6,路名
+青山公路藍地段,cing1 saan1 gung1 lou6 laam4 dei2 dyun6,路名
+青山公路青山灣段,cing1 saan1 gung1 lou6 cing1 saan1 waan1 dyun6,路名
+青山公路青龍頭段,cing1 saan1 gung1 lou6 cing1 lung4 tau4 dyun6,路名
 青山大橋,cing1 saan1 daai6 kiu4,路名
+青山寺徑,cing1 saan1 zi2 ging3,路名
 青山道,cing1 saan1 dou6,路名
+青嶼幹線,cing1 zeoi6 gon3 sin3,路名
 青州街,cing1 zau1 gaai1,路名
 青年路,cing1 nin4 lou6,路名
 青康路,cing1 hong1 lou6,路名
+青強街,cing1 koeng4 gaai1,路名
 青敬路,cing1 ging3 lou6,路名
+青新徑,cing1 san1 ging3,路名
 青朗公路,cing1 long5 gung1 lou6,路名
+青松徑,cing1 cung4 ging3,路名
 青松觀路,cing1 cung4 gun1 lou6,路名
+青棉徑,cing1 min4 ging3,路名
+青楊街,cing1 joeng4 gaai1,路名
+青楊路,cing1 joeng4 lou6,路名
+青榕街,cing1 jung4 gaai1,路名
 青沙公路,cing1 saa1 gung1 lou6,路名
+青泰路,cing1 taai3 lou6,路名
 青洲大馬路,cing1 zau1 daai6 maa5 lou6,路名
 青洲新路,cing1 zau1 san1 lou6,路名
+青海圍,cing1 hoi2 wai4,路名
+青湖坊,cing1 wu4 fong1,路名
+青田交匯處,cing1 tin4 gaau1 wui6 cyu3,路名
 青田路,cing1 tin4 lou6,路名
+青發街,cing1 faat3 gaai1,路名
+青發里,cing1 faat3 lei5,路名
+青盈路,cing1 jing4 lou6,路名
+青碧街,cing1 bik1 gaai1,路名
+青磚圍路,ceng1 zyun1 wai4 lou6,路名
+青福里,cing1 fuk1 lei5,路名
 青秀路,cing1 sau3 lou6,路名
+青綠街,ceng1 luk6 gaai1,路名
+青翠徑,cing1 ceoi3 ging3,路名
+青芊街,cing1 cin1 gaai1,路名
 青茂口岸廣場,cing1 mau6 hau2 ngon6 gwong2 coeng4,路名
+青茵街,cing1 jan1 gaai1,路名
 青荃橋,cing1 cyun4 kiu4,路名
+青荃路,cing1 cyun4 lou6,路名
 青荔橋,cing1 lai6 kiu4,路名
+青葉街,cing1 jip6 gaai1,路名
 青葵公路,cing1 kwai4 gung1 lou6,路名
 青蓮湖隧道,cing1 lin4 wu4 seoi6 dou6,路名
+青衣交匯處,cing1 ji1 gaau1 wui6 cyu3,路名
 青衣北岸公路,cing1 ji1 bak1 ngon6 gung1 lou6,路名
 青衣南橋,cing1 ji1 naam4 kiu4,路名
+青衣航運路,cing1 ji1 hong4 wan6 lou6,路名
 青衣西北交匯處,cing1 ji1 sai1 bak1 gaau1 wui6 cyu3,路名
 青衣西路,cing1 ji1 sai1 lou6,路名
 青衣路,cing1 ji1 lou6,路名
 青衣鄉事會路,cing1 ji1 hoeng1 si6 wui6 lou6,路名
+青賢街,cing1 jin4 gaai1,路名
 青雲路,cing1 wan4 lou6,路名
+青霞里,cing1 haa4 lei5,路名
 青馬大橋,cing1 maa5 daai6 kiu4,路名
 青馬管制區,cing1 maa5 gun2 zai3 keoi1,路名
+青高路,cing1 gou1 lou6,路名
+青鴻路,cing1 hung4 lou6,路名
 青麟路,cing1 leon4 lou6,路名
 青龍大橋,cing1 lung4 daai6 kiu4,路名
+青龍路,cing1 lung4 lou6,路名
+靖山街,zing6 saan1 gaai1,路名
 靖海路,zing6 hoi2 lou6,路名
+靖遠街,zing6 jyun5 gaai1,路名
 靖遠路,zing6 jyun5 lou6,路名
 靖龍高速,zing6 lung4 gou1 cuk1,路名
 靖龍高速公路,zing6 lung4 gou1 cuk1 gung1 lou6,路名
+靜修里,zing6 sau1 lei5,路名
+靜安街,zing6 on1 gaai1,路名
 靠椅山隧道,kaau3 ji2 saan1 seoi6 dou6,路名
+靠背壟道,kaau3 bui3 lung5 dou6,路名
 革新路,gaak3 san1 lou6,路名
+鞍山里,on1 saan1 lei5,路名
+鞍源街,on1 jyun4 gaai1,路名
+鞍祿街,on1 luk6 gaai1,路名
+鞍誠街,on1 sing4 gaai1,路名
+鞍超街,on1 ciu1 gaai1,路名
+鞍駿街,on1 zeon3 gaai1,路名
 韓江大橋,hon4 gong1 daai6 kiu4,路名
 韶南大道,siu4 naam4 daai6 dou6,路名
 韶贛高速,siu4 gam3 gou1 cuk1,路名
@@ -48993,16 +51253,49 @@ char,jyutping,category
 韶關北環高速,siu4 gwaan1 bak1 waan4 gou1 cuk1,路名
 韶關北環高速公路,siu4 gwaan1 bak1 waan4 gou1 cuk1 gung1 lou6,路名
 響水路,hoeng2 seoi2 lou6,路名
+響鐘路,hoeng2 zung1 lou6,路名
+順利邨道,seon6 lei6 cyun1 dou6,路名
+順匯路,seon6 wui6 lou6,路名
 順安道,seon6 on1 dou6,路名
+順富街,seon6 fu3 gaai1,路名
 順寧路,seon6 ning4 lou6,路名
 順寧道,seon6 ning4 dou6,路名
+順平街,seon6 ping4 gaai1,路名
 順德大道,seon6 dak1 daai6 dou6,路名
 順意路,seon6 ji3 lou6,路名
+順捷路,seon6 zit6 lou6,路名
+順旅路,seon6 leoi5 lou6,路名
+順昌街,seon6 coeng1 gaai1,路名
+順明路,seon6 ming4 lou6,路名
+順景街,seon6 ging2 gaai1,路名
+順暉路,seon6 fai1 lou6,路名
+順朗路,seon6 long5 lou6,路名
 順東路,seon6 dung1 lou6,路名
+順業街,seon6 jip6 gaai1,路名
+順泰道,seon6 taai3 dou6,路名
+順清街,seon6 cing1 gaai1,路名
+順環路,seon6 waan4 lou6,路名
 順祥路,seon6 coeng4 lou6,路名
+順緻街,seon6 zi3 gaai1,路名
+順興街,seon6 hing1 gaai1,路名
 順興路,seon6 hing1 lou6,路名
+順行路,seon6 haang4 lou6,路名
+順連路,seon6 lin4 lou6,路名
+順達街,seon6 daat6 gaai1,路名
+順隆街,seon6 lung4 gaai1,路名
+順風街,seon6 fung1 gaai1,路名
+順風道,seon6 fung1 dou6,路名
+頌雅路,zung6 ngaa5 lou6,路名
 頤居,ji4 geoi1,路名
 顏峰大道,ngaan4 fung1 daai6 dou6,路名
+顯和里,hin2 wo4 lei5,路名
+顯康街,hin2 hong1 gaai1,路名
+顯徑街,hin2 ging3 gaai1,路名
+顯泰街,hin2 taai3 gaai1,路名
+顯田街,hin2 tin4 gaai1,路名
+顯發里,hin2 faat3 lei5,路名
+顯貴里,hin2 gwai3 lei5,路名
+顯達路,hin2 daat6 lou6,路名
 風信路,fung1 seon3 lou6,路名
 風光路,fung1 gwong1 lou6,路名
 風度中路,fung1 dou6 zung1 lou6,路名
@@ -49012,6 +51305,7 @@ char,jyutping,category
 風順大馬路,fung1 seon6 daai6 maa5 lou6,路名
 飛來峽大道,fei1 loi4 hap6 daai6 dou6,路名
 飛雲東街,fei1 wan4 dung1 gaai1,路名
+飛鳳街,fei1 fung6 gaai1,路名
 飛鵝山道,fei1 ngo4 saan1 dou6,路名
 飛鵝路,fei1 ngo4 lou6,路名
 飛鷹隧道,fei1 jing1 seoi6 dou6,路名
@@ -49031,59 +51325,117 @@ char,jyutping,category
 香港仔水塘道,hoeng1 gong2 zai2 seoi2 tong4 dou6,路名
 香港仔海傍道,hoeng1 gong2 zai2 hoi2 pong4 dou6,路名
 香港仔海峽大橋,hoeng1 gong2 zai2 hoi2 haap6 daai6 kiu4,路名
+香港仔畔塘徑,hoeng1 gong2 zai2 bun6 tong4 ging3,路名
 香港仔舊大街,hoeng1 gong2 zai2 gau6 daai6 gaai1,路名
 香港仔隧道,hoeng1 gong2 zai2 seoi6 dou6,路名
 香港凱悅酒店,hoeng1 gong2 hoi2 jyut6 zau2 dim3,路名
 香港喜來登酒店,hoeng1 gong2 hei2 loi4 dang1 zau2 dim3,路名
+香港快速公路,hoeng1 gong2 faai3 cuk1 gung1 lou6,路名
 香港道路,hoeng1 gong2 dou6 lou6,路名
+香粉寮街,hoeng1 fan2 liu4 gaai1,路名
 香葉道,hoeng1 jip6 dou6,路名
+香蓮路,hoeng1 lin4 lou6,路名
 香蜜湖路,hoeng1 mat6 wu4 lou6,路名
+香車街,hoeng1 ce1 gaai1,路名
 香雪大道,hoeng1 syut3 daai6 dou6,路名
 香雪大道東,hoeng1 syut3 daai6 dou6 dung1,路名
 香雪路,hoeng1 syut3 lou6,路名
+香雪道,hoeng1 syut3 dou6,路名
 馬仔坑道,maa5 zai2 haang1 dou6,路名
+馬來街,maa5 loi4 gaai1,路名
 馬可尼道,maa5 ho2 nei4 dou6,路名
+馬坑涌道,maa5 haang1 cung1 dou6,路名
 馬場路,maa5 coeng4 lou6,路名
 馬大臣街,maa5 daai6 san4 gaai1,路名
 馬寶道,maa5 bou2 dou6,路名
 馬巒山隧道,maa5 lyun4 saan1 seoi6 dou6,路名
 馬己仙峽道,maa5 gei2 sin1 hap6 dou6,路名
 馬師道,maa5 si1 dou6,路名
+馬影徑,maa5 jing2 ging3,路名
+馬得路,maa5 dak1 lou6,路名
 馬忌士街,maa5 gei6 si6 gaai1,路名
+馬成徑,maa5 sing4 ging3,路名
 馬會道,maa5 wui2 dou6,路名
 馬梧高速,maa5 ng4 gou1 cuk1,路名
 馬梧高速公路,maa5 ng4 gou1 cuk1 gung1 lou6,路名
+馬棠路,maa5 tong4 lou6,路名
+馬樂徑,maa5 lok6 ging3,路名
+馬游塘路,maa5 jau4 tong4 lou6,路名
 馬濟時總督大馬路,maa5 zai3 si4 zung2 duk1 daai6 maa5 lou6,路名
+馬灣路,maa5 waan1 lou6,路名
+馬灣鄉事會路,maa5 waan1 hoeng1 si6 wui6 lou6,路名
+馬灣高架道路,maa5 waan1 gou1 gaa3 dou6 lou6,路名
+馬田路,maa5 tin4 lou6,路名
+馬福路,maa5 fuk1 lou6,路名
+馬窩路,maa5 wo1 lou6,路名
 馬統領圍,maa5 tung2 ling5 wai4,路名
 馬統領巷,maa5 tung2 ling5 hong6,路名
 馬統領街,maa5 tung2 ling5 gaai1,路名
+馬聰路,maa5 cung1 lou6,路名
+馬草壟路,maa5 cou2 lung5 lou6,路名
 馬萬祺博士圓形地,maa5 maan6 kei4 bok3 si6 jyun4 jing4 dei6,路名
 馬萬祺博士大馬路,maa5 maan6 kei4 bok3 si6 daai6 maa5 lou6,路名
+馬角街,maa5 gok3 gaai1,路名
+馬角里,maa5 luk6 lei5,路名
+馬蹄徑,maa5 tai2 ging3,路名
 馬適路,maa5 sik1 lou6,路名
+馬鈴徑,maa5 ling4 ging3,路名
+馬錦街,maa5 gam2 gaai1,路名
+馬閃排路,maa5 sim2 paai4 lou6,路名
+馬鞅徑,maa5 joeng1 ging3,路名
+馬鞍山村路,maa5 on1 saan1 cyun1 lou6,路名
 馬鞍山繞道,maa5 on1 saan1 jiu2 dou6,路名
 馬鞍山路,maa5 on1 saan1 lou6,路名
+馬鞍山郊遊徑,maa5 on1 saan1 gaau1 jau4 ging3,路名
+馬鞍徑,maa5 on1 ging3,路名
 馬頭圍道,maa5 tau4 wai4 dou6,路名
+馬頭壩道,maa5 tau4 baa3 dou6,路名
 馬頭涌道,maa5 tau4 cung1 dou6,路名
 馬頭角道,maa5 tau4 gok3 dou6,路名
 駒榮北路,keoi1 wing4 bak1 lou6,路名
 駱克道,lok6 hak1 dou6,路名
+駿光街,zeon3 gwong1 gaai1,路名
+駿坪路,zeon3 ping4 lou6,路名
+駿宏街,zeon3 wang4 gaai1,路名
+駿才街,zeon3 coi4 gaai1,路名
+駿日街,zeon3 jat6 gaai1,路名
+駿昇街,zeon3 sing1 gaai1,路名
+駿昌街,zeon3 coeng1 gaai1,路名
+駿明路,zeon3 ming4 lou6,路名
+駿景路,zeon3 ging2 lou6,路名
 駿業街,zeon3 jip6 gaai1,路名
 駿業路,zeon3 jip6 lou6,路名
 駿業里,zeon3 jip6 lei5,路名
 駿發街,zeon3 faat3 gaai1,路名
+駿盈街,zeon3 jing4 gaai1,路名
+駿群路,zeon3 kwan4 lou6,路名
+駿裕路,zeon3 jyu6 lou6,路名
+駿運北路,zeon3 wan6 bak1 lou6,路名
+駿運南路,zeon3 wan6 naam4 lou6,路名
+駿運路,zeon3 wan6 lou6,路名
+駿運路交匯處,zeon3 wan6 lou6 gaau1 wui6 cyu3,路名
 騮崗大橋,lau4 gong1 daai6 kiu4,路名
 騰龍路,tang4 lung4 lou6,路名
 體育東路,tai2 juk6 dung1 lou6,路名
 體育西路,tai2 juk6 sai1 lou6,路名
 體育路,tai2 juk6 lou6,路名
+體育道,tai2 juk6 dou6,路名
+高上路,gou1 soeng6 lou6,路名
 高偉樂街,gou1 wai5 lok6 gaai1,路名
 高冠街,gou1 gun3 gaai1,路名
+高化利徑,gou1 faa3 lei6 ging3,路名
 高原路,gou1 jyun4 lou6,路名
 高唐路,gou1 tong4 lou6,路名
+高埔徑,gou1 bou3 ging3,路名
+高埔路,gou1 bou3 lou6,路名
 高士威道,gou1 si6 wai1 dou6,路名
 高士德大馬路,gou1 si6 dak1 daai6 maa5 lou6,路名
+高士美道,gou1 si6 mei5 dou6,路名
+高安里,gou1 on1 lei5,路名
+高山道,gou1 saan1 dou6,路名
 高新沙大橋,gou1 san1 saa1 daai6 kiu4,路名
 高普路,gou1 pou2 lou6,路名
+高槐路,gou1 waai4 lou6,路名
 高水路,gou1 seoi2 lou6,路名
 高湖公路,gou1 wu4 gung1 lou6,路名
 高爾夫大道,gou1 ji5 fu1 daai6 dou6,路名
@@ -49091,9 +51443,13 @@ char,jyutping,category
 高田路,gou1 tin4 lou6,路名
 高第街,gou1 dai6 gaai1,路名
 高美士街,gou1 mei5 si6 gaai1,路名
+高芳街,gou1 fong1 gaai1,路名
 高街,gou1 gaai1,路名
+高超徑,gou1 ciu1 ging3,路名
 高超道,gou1 ciu1 dou6,路名
+高輝道,gou1 fai1 dou6,路名
 高陞街,gou1 sing1 gaai1,路名
+高雅里,gou1 ngaa5 lei5,路名
 鬱林繞城高速,wat1 lam4 jiu2 sing4 gou1 cuk1,路名
 鬱林繞城高速公路,wat1 lam4 jiu2 sing4 gou1 cuk1 gung1 lou6,路名
 鬱鐵高速,wat1 tit3 gou1 cuk1,路名
@@ -49101,15 +51457,19 @@ char,jyutping,category
 魁南路,fui1 naam4 lou6,路名
 魁奇路,fui1 kei4 lou6,路名
 魚尾路,jyu4 mei5 lou6,路名
+魚市場道,jyu4 si5 coeng4 dou6,路名
 魚珠東路,jyu4 zyu1 dung1 lou6,路名
 魚珠隧道,jyu4 zyu1 seoi6 dou6,路名
 魚茅路,jyu4 maau4 lou6,路名
 魯子高街,lou5 zi2 gou1 gaai1,路名
 魯班路,lou5 baan1 lou6,路名
+魷魚灣村道,jau4 jyu4 waan1 cyun1 dou6,路名
 鮑公馬路,baau1 gung1 maa5 lou6,路名
 鮮明路,sin1 ming4 lou6,路名
 鯉景道,lei5 ging2 dou6,路名
+鯉魚門徑,lei5 jyu4 mun4 ging3,路名
 鯉魚門道,lei5 jyu4 mun4 dou6,路名
+鰂魚涌街,zak1 jyu4 cung1 gaai1,路名
 鱟地坊,hau6 dei6 fong1,路名
 鱷湖路,ngok6 wu4 lou6,路名
 鳧洲大橋,fu4 zau1 daai6 kiu4,路名
@@ -49120,21 +51480,41 @@ char,jyutping,category
 鳳凰南路,fung6 wong4 naam4 lou6,路名
 鳳凰大道,fung6 wong4 daai6 dou6,路名
 鳳凰山隧道,fung6 wong4 saan1 seoi6 dou6,路名
+鳳凰徑,fung6 wong4 ging3,路名
+鳳凰徑第三段,fung6 wong4 ging3 dai6 saam1 dyun6,路名
+鳳凰徑第二段,fung6 wong4 ging3 dai6 ji6 dyun6,路名
+鳳凰臺,fung6 wong4 toi4,路名
 鳳凰路,fung6 wong4 lou6,路名
+鳳南路,fung6 naam4 lou6,路名
+鳳南里,fung6 naam4 lei5,路名
+鳳園路,fung6 jyun4 lou6,路名
+鳳坪里,fung6 ping4 lei5,路名
 鳳塘大道,fung6 tong4 daai6 dou6,路名
 鳳安路,fung6 on1 lou6,路名
 鳳寧路,fung6 ning4 lou6,路名
 鳳尾路,fung6 mei5 lou6,路名
+鳳嶺路,fung6 ling5 lou6,路名
 鳳德道,fung6 dak1 dou6,路名
 鳳攸北街,fung6 jau4 bak1 gaai1,路名
+鳳攸南街,fung6 jau4 naam4 gaai1,路名
+鳳攸東街,fung6 jau4 dung1 gaai1,路名
+鳳林路,fung6 lam4 lou6,路名
+鳳池路,fung6 ci4 lou6,路名
 鳳浦路,fung6 pou2 lou6,路名
 鳳琴街,fung6 kam4 gaai1,路名
+鳳禮道,fung6 lai5 dou6,路名
+鳳群街,fung6 kwan4 gaai1,路名
 鳳翔路,fung6 coeng4 lou6,路名
 鳳舞街,fung6 mou5 gaai1,路名
 鳳華路,fung6 waa4 lou6,路名
+鳳降村路,fung6 gong3 cyun1 lou6,路名
+鳳香街,fung6 hoeng1 gaai1,路名
 鳳鳴路,fung6 ming4 lou6,路名
+鳳麒路,fung6 kei4 lou6,路名
 鳴琴路,ming4 kam4 lou6,路名
+鳴鳳街,ming4 fung6 gaai1,路名
 鴉崗大道,aa1 gong1 daai6 dou6,路名
+鴉打街,aa1 daa2 gaai1,路名
 鴉蘭街,aa1 laan4 gaai1,路名
 鴛江大橋,jyun1 gong1 daai6 kiu4,路名
 鴨寮街,aap3 liu2 gaai1,路名
@@ -49152,6 +51532,7 @@ char,jyutping,category
 鴻福西路,hung4 fuk1 sai1 lou6,路名
 鴻福路,hung4 fuk1 lou6,路名
 鴻興道,hung4 hing1 dou6,路名
+鴻興道天橋,hung4 hing1 dou6 tin1 kiu4,路名
 鴻運街,hung4 wan6 gaai1,路名
 鵝公山隧道,ngo4 gung1 saan1 seoi6 dou6,路名
 鵝頸橋,ngo4 geng2 kiu4,路名
@@ -49160,11 +51541,17 @@ char,jyutping,category
 鵬程路,paang4 cing4 lou6,路名
 鵬興路,paang4 hing1 lou6,路名
 鵬飛路,paang4 fei1 lou6,路名
+鶴咀道,hok6 zeoi2 dou6,路名
+鶴園東街,hok6 jyun4 dung1 gaai1,路名
 鶴園街,hok6 jyun4 gaai1,路名
+鶴園里,hok6 jyun4 lei5,路名
 鶴洞大橋,hok6 dung2 daai6 kiu4,路名
 鶴洞大橋,hok6 dung6 daai6 kiu4,路名
 鶴洞路,hok6 dung2 lou6,路名
 鶴洞路,hok6 dung6 lou6,路名
+鶴翔街,hok6 coeng4 gaai1,路名
+鶴藪道,hok6 sau2 dou6,路名
+鶴藪郊遊徑,hok6 sau2 gaau1 jau4 ging3,路名
 鶴邊軍民路,hok6 bin1 gwan1 man4 lou6,路名
 鶴雲路,hok6 wan4 lou6,路名
 鶴齡街,hok6 ling4 gaai1,路名
@@ -49187,22 +51574,50 @@ char,jyutping,category
 鹽運西,jim4 wan6 sai1,路名
 鹽運西街,jim4 wan6 sai1 gaai1,路名
 鹽龍大道,jim4 lung4 daai6 dou6,路名
+鹿尾村路,luk6 mei5 cyun1 lou6,路名
+鹿湖郊遊徑,luk6 wu4 gaau1 jau4 ging3,路名
+鹿祥路,luk6 coeng4 lou6,路名
+鹿苑街,luk6 jyun2 gaai1,路名
+鹿頸戰地遺跡徑,luk6 geng2 zin3 dei6 wai4 zik1 ging3,路名
 鹿頸路,luk6 geng2 lou6,路名
 鹿鳴街,luk6 ming4 gaai1,路名
+麒青街,kei4 cing1 gaai1,路名
 麒麟路,kei4 leon2 lou6,路名
 麓景路,luk1 ging2 lou6,路名
 麓湖路,luk1 wu4 lou6,路名
 麓苑路,luk1 jyun2 lou6,路名
+麗坪路,lai6 ping4 lou6,路名
 麗山路,lai6 saan1 lou6,路名
+麗志路,lai6 zi3 lou6,路名
+麗景道,lai6 ging2 dou6,路名
+麗梨花街,lai6 lei4 faa1 gaai1,路名
 麗水路,lai6 seoi2 lou6,路名
 麗江花園大橋,lai6 gong1 faa1 jyun2 daai6 kiu4,路名
 麗海堤岸路,lai6 hoi2 tai4 ngon6 lou6,路名
+麗港東街,lai6 gong2 dung1 gaai1,路名
+麗港街,lai6 gong2 gaai1,路名
+麗濱徑,lai6 ban1 ging3,路名
+麗瑤街,lai6 jiu4 gaai1,路名
+麗祖路,lai6 zou2 lou6,路名
+麗禾里,lai6 wo4 lei5,路名
+麗翔道,lai6 coeng4 dou6,路名
+麗順路,lai6 seon6 lou6,路名
 麟祥街,leon4 coeng4 gaai1,路名
+麥加力歌街,mak6 gaa1 lik6 go1 gaai1,路名
+麥園圍路,mak6 jyun4 wai4 lou6,路名
 麥地路,mak6 dei6 lou6,路名
+麥理浩徑,mak6 lei5 hou6 ging3,路名
+麥理浩徑第一段,mak6 lei5 hou6 ging3 dai6 jat1 dyun6,路名
+麥理浩徑第四段,mak6 lei5 hou6 ging3 dai6 sei3 dyun6,路名
 麥當勞道,mak6 dong1 lou4 dou6,路名
+麥連街,mak6 lin4 gaai1,路名
+麪房街,min6 fong4 gaai1,路名
+麪房里,min6 fong4 lei5,路名
 麻涌大道,maa4 cung1 daai6 dou6,路名
 麻雀仔,maa4 zoek2 zai2,路名
+麼地廣場,mo1 dei6 gwong2 coeng4,路名
 麼地道,mo1 dei6 dou6,路名
+麼地里,mo1 dei6 lei5,路名
 黃埔大橋,wong4 bou3 daai6 kiu4,路名
 黃埔大道,wong4 bou3 daai6 dou6,路名
 黃埔大道中,wong4 bou3 daai6 dou6 zung1,路名
@@ -49210,10 +51625,13 @@ char,jyutping,category
 黃埔大道西,wong4 bou3 daai6 dou6 sai1,路名
 黃埔大道隧道,wong4 bou3 daai6 dou6 seoi6 dou6,路名
 黃埔東路,wong4 bou3 dung1 lou6,路名
+黃埔街,wong4 bou3 gaai1,路名
 黃埔路,wong4 bou3 lou6,路名
 黃大仙道,wong4 daai6 sin1 dou6,路名
+黃宜坳路,wong4 ji4 aau3 lou6,路名
 黃山路,wong4 saan1 lou6,路名
 黃岐鄉府路,wong4 kei4 hoeng1 fu2 lou6,路名
+黃崗圍路,wong4 gong1 wai4 lou6,路名
 黃木崗立交橋,wong4 muk6 gong1 laap6 gaau1 kiu4,路名
 黃村康體路,wong4 cyun1 hong1 tai2 lou6,路名
 黃村路,wong4 cyun1 lou6,路名
@@ -49222,21 +51640,31 @@ char,jyutping,category
 黃沙後道,wong2 saa1 hau6 dou6,路名
 黃沙後道,wong4 saa1 hau6 dou6,路名
 黃河路,wong4 ho4 lou6,路名
+黃泥墩村路,wong4 nai4 deon1 cyun1 lou6,路名
+黃泥涌峽天橋,wong4 nai4 cung1 hap6 tin1 kiu4,路名
+黃泥涌峽徑,wong4 nai4 cung1 hap6 ging3,路名
 黃泥涌峽道,wong4 nai4 cung1 hap6 dou6,路名
 黃泥涌道,wong4 nai4 cung1 dou6,路名
 黃海路,wong4 hoi2 lou6,路名
 黃石路,wong4 sek6 lou6,路名
+黃竹坑徑,wong4 zuk1 haang1 ging3,路名
 黃竹坑道,wong4 zuk1 haang1 dou6,路名
 黃竹坑道天橋,wong4 zuk1 haang1 dou6 tin1 kiu4,路名
+黃竹洋街,wong4 zuk1 joeng4 gaai1,路名
 黃竹街,wong4 zuk1 gaai1,路名
 黃茅海跨海通道,wong4 maau4 hoi2 kwaa1 hoi2 tung1 dou6,路名
 黃莊公路,wong4 zong1 gung1 lou6,路名
+黃菊路,wong4 guk1 lou6,路名
 黃華路,wong4 waa4 lou6,路名
 黃貝路,wong4 bui3 lou6,路名
 黃邊路,wong4 bin1 lou6,路名
+黃金泳灘徑,wong4 gam1 wing6 taan1 ging3,路名
 黃閣大道,wong4 gok3 daai6 dou6,路名
 黃閣路,wong4 gok3 lou6,路名
+黃麻角徑,wong4 maa4 gok3 ging3,路名
 黃麻角道,wong4 maa4 gok3 dou6,路名
+黃龍坑道,wong4 lung4 haang1 dou6,路名
+黃龍坑郊遊徑,wong4 lung4 haang1 gaau1 jau4 ging3,路名
 黎嬰彎,lai4 jing1 waan1,路名
 黎家塘黎佛路,lai4 gaa1 tong4 lai4 fat6 lou6,路名
 黑布街,hak1 bou3 gaai1,路名
@@ -49250,16 +51678,20 @@ char,jyutping,category
 齊富路,cai4 fu3 lou6,路名
 齊心路,cai4 sam1 lou6,路名
 龍井路,lung4 zeng2 lou6,路名
+龍匯道,lung4 wui6 dou6,路名
 龍口路,lung4 hau2 lou6,路名
+龍合街,lung4 hap6 gaai1,路名
 龍和道,lung4 wo4 dou6,路名
 龍園路,lung4 jyun4 lou6,路名
 龍圖街,lung4 tou4 gaai1,路名
+龍坪道,lung4 ping4 dou6,路名
 龍城中路,lung4 sing4 zung1 lou6,路名
 龍城大道,lung4 sing4 daai6 dou6,路名
 龍城路,lung4 sing4 lou6,路名
 龍塘路,lung4 tong4 lou6,路名
 龍大高速,lung4 daai6 gou1 cuk1,路名
 龍大高速公路,lung4 daai6 gou1 cuk1 gung1 lou6,路名
+龍如路,lung4 jyu4 lou6,路名
 龍富路,lung4 fu3 lou6,路名
 龍尋高速,lung4 cam4 gou1 cuk1,路名
 龍尋高速公路,lung4 cam4 gou1 cuk1 gung1 lou6,路名
@@ -49273,24 +51705,32 @@ char,jyutping,category
 龍平東路,lung4 ping4 dung1 lou6,路名
 龍平西路,lung4 ping4 sai1 lou6,路名
 龍平路,lung4 ping4 lou6,路名
+龍康街,lung4 hong1 gaai1,路名
+龍德街,lung4 dak1 gaai1,路名
 龍德路,lung4 dak1 lou6,路名
 龍怡路,lung4 ji4 lou6,路名
+龍悅道,lung4 jyut6 dou6,路名
 龍懷高速,lung4 waai4 gou1 cuk1,路名
 龍懷高速公路,lung4 waai4 gou1 cuk1 gung1 lou6,路名
 龍新大道,lung4 san1 daai6 dou6,路名
+龍景街,lung4 ging2 gaai1,路名
 龍林高速,lung4 lam4 gou1 cuk1,路名
 龍林高速公路,lung4 lam4 gou1 cuk1 gung1 lou6,路名
+龍柏街,lung4 paak3 gaai1,路名
 龍橋大道,lung4 kiu4 daai6 dou6,路名
 龍欣道,lung4 jan1 dou6,路名
+龍池徑,lung4 ci4 ging3,路名
 龍河路,lung4 ho4 lou6,路名
 龍河高速,lung4 ho4 gou1 cuk1,路名
 龍河高速公路,lung4 ho4 gou1 cuk1 gung1 lou6,路名
 龍洞路,lung4 dung6 lou6,路名
 龍津中路,lung4 zeon1 zung1 lou6,路名
 龍津東路,lung4 zeon1 dung1 lou6,路名
+龍津石橋,lung4 zeon1 sek6 kiu4,路名
 龍津西路,lung4 zeon1 sai1 lou6,路名
 龍津路,lung4 zeon1 lou6,路名
 龍海路,lung4 hoi2 lou6,路名
+龍涎道,lung4 jin4 dou6,路名
 龍湖路,lung4 wu4 lou6,路名
 龍溪大道,lung4 kai1 daai6 dou6,路名
 龍潭路,lung4 taam4 lou6,路名
@@ -49302,11 +51742,17 @@ char,jyutping,category
 龍珠六路,lung4 zyu1 luk6 lou6,路名
 龍珠四路,lung4 zyu1 sei3 lou6,路名
 龍珠大道,lung4 zyu1 daai6 dou6,路名
+龍珠街,lung4 zyu1 gaai1,路名
 龍珠路,lung4 zyu1 lou6,路名
 龍琛路,lung4 sam1 lou6,路名
+龍琛里,lung4 sam1 lei5,路名
+龍田街,lung4 tin4 gaai1,路名
+龍發街,lung4 faat3 gaai1,路名
+龍盛街,lung4 sing6 gaai1,路名
 龍盤路,lung4 pun4 lou6,路名
 龍翔大道,lung4 coeng4 daai6 dou6,路名
 龍翔道,lung4 coeng4 dou6,路名
+龍耀街,lung4 jiu6 gaai1,路名
 龍脊山隧道,lung4 zek3 saan1 seoi6 dou6,路名
 龍興街,lung4 hing1 gaai1,路名
 龍興路,lung4 hing3 lou6,路名
@@ -49314,12 +51760,24 @@ char,jyutping,category
 龍華人民路,lung4 waa4 jan4 man4 lou6,路名
 龍華和平路,lung4 waa4 wo4 ping4 lou6,路名
 龍華大道,lung4 waa4 daai6 dou6,路名
+龍華街,lung4 waa4 gaai1,路名
 龍藍路,lung4 laam4 lou6,路名
 龍藏街,lung4 cong4 gaai1,路名
+龍蝦灣路,lung4 haa1 waan1 lou6,路名
+龍蝦灣郊遊徑,lung4 haa1 waan1 gaau1 jau4 ging3,路名
+龍蟠街,lung4 pun4 gaai1,路名
 龍觀大道,lung4 gun1 daai6 dou6,路名
+龍躍頭文物徑,lung4 joek3 tau4 man4 mat6 ging3,路名
+龍輝街,lung4 fai1 gaai1,路名
+龍運街,lung4 wan6 gaai1,路名
+龍達徑,lung4 daat6 ging3,路名
 龍門大橋,lung4 mun4 daai6 kiu4,路名
 龍門路,lung4 mun4 lou6,路名
+龍門郊遊徑,lung4 mun4 gaau1 jau4 ging3,路名
+龍馬路,lung4 maa5 lou6,路名
+龍駒道,lung4 keoi1 dou6,路名
 龍騰路,lung4 tang4 lou6,路名
+龍鳳街,lung4 fung6 gaai1,路名
 龍鼓灘路,lung4 gu2 taan1 lou6,路名
 龜崗大馬路,gwai1 gong1 daai6 maa5 lou6,路名
 一德路站,jat1 dak1 lou6 zaam6,車站
@@ -51570,6 +54028,7 @@ char,jyutping,category
 西灣站,sai1 waan1 zaam6,車站
 西灣站,sai1 waan4 zaam6,車站
 西營盤站,sai1 jing4 pun4 zaam6,車站
+西站站,sai1 zaam6 zaam6,車站
 西約站,sai1 joek3 zaam6,車站
 西鄉公園站,sai1 hoeng1 gung1 jyun2 zaam6,車站
 西鄉北,sai1 hoeng1 bak1,車站

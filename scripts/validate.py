@@ -1,13 +1,26 @@
 import jyutping
+import re
 import sys
 from glob import iglob
 
 non_han = {*'，：'}
 multisyllable_allowlist = {*'兡瓸䇉竡尣兛瓩竏𥪕兝瓰竕嗧浬兞瓱竓呎吋啢𠺖兣糎甅竰卅𠯢兙瓧䇆竍卌'}
+lettered_char_allowlist = {*'%-0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyzé'}
+lettered_loan_re = re.compile(
+    r'^(?:gw|kw|ng|[bcdfghjklmnpstvwz]|[bfgkps]l|[bdfgkpt]r|s[ptk])?'
+    r'(?:aa?|ee?|ii?|oo?|uu?|oe|eo|yu|m|ng)'
+    r'(?:ng|ks|[iumnptks])?[1-6]$'
+)
+all_ignored_syllables = set()
 
 with open('scripts/ignore.csv', encoding='utf-8') as f:
     next(f)
-    ignoreroman_list = {tuple(line.rstrip('\n').split(',')) for line in f}
+    ignoreroman_list = set()
+    for line in f:
+        pair = tuple(line.rstrip('\n').split(','))
+        ignoreroman_list.add(pair)
+        if len(pair) == 2:
+            all_ignored_syllables.add(pair[1])
 
 def is_han(char):
     return char == '\u3007' or \
@@ -39,6 +52,25 @@ for filename in iglob('*.csv'):
                 i += 1
 
             romans_ = [roman for roman in romans_ if roman]
+
+            if filename == 'lettered.csv':
+                if not word_ or not romans_:
+                    print(f'[{i:04}] \033[91m  ERROR: [{filename}:{line_num}] Empty word or pronunciation: {word}, "{romans}"\033[0m', file=sys.stderr)
+                    has_error = True
+                    i += 1
+                if not any(char in lettered_char_allowlist for char in word_) or not all(is_han(char) or char in lettered_char_allowlist for char in word_):
+                    print(f'[{i:04}] \033[91m  ERROR: [{filename}:{line_num}] Invalid char in lettered entry: {word}, "{romans}"\033[0m', file=sys.stderr)
+                    has_error = True
+                    i += 1
+                for roman in romans_:
+                    if roman in all_ignored_syllables or lettered_loan_re.match(roman):
+                        continue
+                    status = jyutping.validate(roman, jyutping.TestSet.LOOSE)
+                    if status == jyutping.ValidationStatus.INVALID:
+                        print(f'[{i:04}] \033[91m  ERROR: [{filename}:{line_num}] Invalid jyutping "{roman}": {word}, "{romans}"\033[0m', file=sys.stderr)
+                        has_error = True
+                        i += 1
+                continue
 
             if len(word_) != len(romans_) and not any(char in multisyllable_allowlist for char in word_):
                 print(f'[{i:04}] \033[91m  ERROR: [{filename}:{line_num}] Length do not match: {word}, "{romans}"\033[0m', file=sys.stderr)

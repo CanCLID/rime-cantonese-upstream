@@ -281,6 +281,8 @@ def start_linter():
     headers = {}
     curr_messages = {}
     for filename in iglob("*.csv"):
+        if filename == "lettered.csv":
+            continue
         lint(filename)
 
 class EventHandler(FileSystemEventHandler):
