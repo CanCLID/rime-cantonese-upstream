@@ -65,8 +65,10 @@
 詞條主數據源
 
 - [粵語辭叢 (Jyutjyu)](https://github.com/jyutjyucom/jyutjyu)
+- [粵音朗讀測試字詞表 (CRAT Wordlist)](https://github.com/cala-hk/crat-wordlist)
 - [粵典](https://words.hk/faiman/analysis/wordslist/)
 - [冚唪唥粵文](https://hambaanglaang.hk/)
+- [維基詞典 (Wiktionary)](https://en.wiktionary.org/)、[維基數據 (Wikidata)](https://www.wikidata.org/) 及[粵文維基百科](https://zh-yue.wikipedia.org/)專名標音
 - [《實用廣州話分類詞典》](https://github.com/rime/rime-cantonese/blob/build/lexicons/%E3%80%8A%E5%AF%A6%E7%94%A8%E5%BB%A3%E5%B7%9E%E8%A9%B1%E5%88%86%E9%A1%9E%E8%A9%9E%E5%85%B8%E3%80%8B.tsv)
 - A Dictionary of Cantonese Slang
 - 《廣州話詞典》

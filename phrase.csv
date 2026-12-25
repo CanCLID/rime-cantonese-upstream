@@ -1377,6 +1377,7 @@ char,jyutping
 倔佢一眼,gwat6 keoi5 jat1 ngaan5
 借咗聾耳陳隻耳,ze3 zo2 lung4 ji5 can2 zek3 ji5
 借啲意,ze3 di1 ji2
+借啲意,ze3 di1 ji3
 借畀我,ze3 bei2 ngo5
 值情唔記得咗,zik6 cing4 m4 gei3 dak1 zo2
 假假地都係,gaa2 gaa2 dei2 dou1 hai6
@@ -1493,7 +1494,6 @@ char,jyutping
 入佢數,jap6 keoi5 sou3
 入咗來,jap6 zo2 loi4
 入咗波,jap6 zo2 bo1
-入境事務處,jap6 ging2 si6 mou6 cyu3
 入境問俗，入鄉隨俗,jap6 ging2 man6 zuk6 jap6 hoeng1 ceoi4 zuk6
 入實驗室撳緊急掣,jap6 sat6 jim6 sat1 gam6 gan2 gap1 zai3
 入屋叫人，入廟拜神,jap6 uk1 giu3 jan4 jap6 miu2 baai3 san4
@@ -2121,7 +2121,6 @@ char,jyutping
 十個煲九個蓋,sap6 go3 bou1 gau2 go3 goi3
 十個茶壺九個蓋,sap6 go3 caa4 wu4 gau2 go3 goi3
 十八無醜婦,sap6 baat3 mou4 cau2 fu5
-十八般武藝,sap6 baat3 bun1 mou5 ngai6
 十問九唔應,sap6 man6 gau2 m4 jing1
 十問九唔應,sap6 man6 gau2 m4 jing3
 十問九唔答,sap6 man6 gau2 m4 daap3
@@ -2164,7 +2163,6 @@ char,jyutping
 千里送鵝毛，禮輕人意重,cin1 lei5 sung3 ngo4 mou4 lai5 hing1 jan4 ji3 zung6
 千里送鵝毛，禮輕情意重,cin1 lei5 sung3 ngo4 mou4 lai5 hing1 cing4 ji3 zung6
 千里送鵝毛，禮輕情義重,cin1 lei5 sung3 ngo4 mou4 lai5 hing1 cing4 ji6 zung6
-千里達及多巴哥,cin1 lei5 daat6 kap6 do1 baa1 go1
 千里達及托巴哥,cin1 lei5 daat6 kap6 tok3 baa1 go1
 千金小姐當丫鬟賣,cin1 gam1 siu2 ze2 dong3 aa1 waan4 maai6
 千金難買少年窮,cin1 gam1 naan4 maai5 siu3 nin4 kung4
@@ -2187,7 +2185,6 @@ char,jyutping
 占着茅坑不拉屎,zim3 zoek6 maau4 haang1 bat1 laai1 si2
 卡啦蘇,kaa4 laa1 sou1
 卡拉卡爾帕克斯坦,kaa1 laai1 kaa1 ji5 paak3 hak1 si1 taan2
-印第安納波利斯,jan3 dai6 on1 naap6 bo1 lei6 si1
 即係咩,zik1 hai6 me1
 即係噉,zek1 hai6 gam2
 即係噉,zik1 hai6 gam2
@@ -2583,6 +2580,8 @@ char,jyutping
 咁鬼多人,gam3 gwai2 do1 jan4
 咁鬼慢,gam3 gwai2 maan6
 咁齊人啊,gam3 cai4 jan4 aa2
+咦咦哽哽,ji4 ji1 ang4 ang4
+咦咦哽哽,ji4 ji1 ngang4 ngang4
 咩事啊,me1 si6 aa3
 咩原因啊,me1 jyun4 jan1 aa2
 咩咩咩,me1 me1 me1
@@ -3313,11 +3312,13 @@ char,jyutping
 啲咁啄,dit1 gam3 doek1
 啲咁啄,dit1 gam3 doek3
 啲咁多,di1 gam3 do1
+啲咁多,dik1 gam3 do1
 啲咁多,dit1 gam3 do1
 啲咁多,dit1 gam3 doe1
 啲咁多嘢,di1 gam3 do1 je5
 啲咁大,dit1 gam3 daai1
 啲咁朵,dik1 gam3 doe1
+啲咁朵,dit1 gam3 doe1
 啲咑佬,di1 daa2 lou2
 啲啲䙞䙞,di1 di1 dang3 dang3
 啲啲吺吺,di1 di1 dau1 dau1
@@ -4114,7 +4115,6 @@ char,jyutping
 守株待兔，緣木求魚,sau2 zyu1 doi6 tou3 jyun4 muk6 kau4 jyu4
 安唔安排,on1 m4 on1 paai4
 安地卡及巴布達,on1 dei6 kaa1 kap6 baa1 bou3 daat6
-安提瓜及巴布達,on1 tai4 gwaa1 kap6 baa1 bou3 daat6
 安落返啲,on1 lok6 faan1 di1
 官字兩個口,gun1 zi6 loeng5 go3 hau2
 定係話,ding6 hai6 waa6
@@ -4146,7 +4146,6 @@ char,jyutping
 密食當三番,mak6 sik6 dong3 saam1 faan1
 密食當三番,mat6 sik6 dong3 saam1 faan1
 富不過三代,fu3 bat1 gwo3 saam1 doi6
-富川瑤族自治縣,fu3 cyun1 jiu4 zuk6 zi6 zi6 jyun6
 富貴不能淫,fu3 gwai3 bat1 nang4 jam4
 寒天飲冰水，點滴在心頭,hon4 tin1 jam2 bing1 seoi2 dim2 dik6 zoi6 sam1 tau4
 寒涼嘢,hon4 loeng4 je5
@@ -4371,9 +4370,7 @@ char,jyutping
 巴布亞新幾內亞,baa1 bou3 aa3 san1 gei1 noi6 aa3
 巴布亞紐幾內亞,baa1 bou3 aa3 nau2 gei1 noi6 aa3
 巴閉喇,baa1 bai3 laa3
-巴音郭楞蒙古自治州,baa1 jam1 gwok3 ling4 mung4 gu2 zi6 zi6 zau1
 市橋蠟燭，假細芯,si5 kiu4 laap6 zuk1 gaa2 sai3 sam1
-布宜諾斯艾利斯,bou3 ji4 nok6 si1 ngaai6 lei6 si1
 帖撒羅尼迦後書,tip3 saat3 lo4 nei4 gaa1 hau6 syu1
 師夷長技以制夷,si1 ji4 coeng4 gei6 ji5 zai3 ji4
 師父領進門，修行在個人,si1 fu6 ling5 zeon3 mun4 sau1 hang6 zoi6 go3 jan4
@@ -4450,7 +4447,6 @@ char,jyutping
 廢時啋你,fai3 si6 coi2 nei5
 廣州啊,gwong2 zau1 aa3
 廣州啦,gwong2 zau1 la1
-廣西壯族自治區,gwong2 sai1 zong3 zuk6 zi6 zi6 keoi1
 廿一日菢唔出雞，壞蛋,jaa6 jat1 jat6 bou6 m4 ceot1 gai1 waai6 daan2
 弊弊冇咁弊,bai2 bai6 mou5 gam3 bai6
 弊弊都冇咁弊,bai6 bai6 dou1 mou5 gam3 bai6
@@ -4673,7 +4669,6 @@ char,jyutping
 我乖仔,ngo5 gwaai1 zai2
 我以爲,ngo5 ji5 wai4
 我來廣州,ngo5 loi4 gwong2 zau1
-我來自潮州,ngo5 loi4 zi6 ciu4 zau1
 我依家,ngo5 ji1 gaa1
 我依家係,ngo5 ji1 gaa1 hai6
 我依家好,ngo5 ji1 gaa1 hou2
@@ -5576,7 +5571,6 @@ char,jyutping
 斬腳趾避沙蟲,zaam2 goek3 zi2 bei6 saa1 cung2
 斬雞頭換雞腳,zaam2 gai1 tau4 wun6 gai1 goek3
 斬雞頭燒黃紙,zaam2 gai1 tau4 siu1 wong4 zi2
-斯堪的納維亞半島,si1 ham1 dik1 naap6 wai4 aa3 bun3 dou2
 斯德哥爾摩症候群,si1 dak1 go1 ji5 mo1 zing3 hau6 kwan4
 斯德哥爾摩綜合症,si1 dak1 go1 ji5 mo1 zung1 hap6 zing3
 斯德哥爾摩綜合症,si1 dak1 go1 ji5 mo1 zung3 hap6 zing3
@@ -5643,7 +5637,6 @@ char,jyutping
 早餐啦,zou2 caan1 laa1
 旱天多雨色，聞雷灑幾滴,hon5 tin1 do1 jyu5 sik1 man4 leoi4 saa2 gei2 dik6
 旺丁唔旺財,wong6 ding1 m4 wong6 coi4
-昌吉回族自治州,coeng1 gat1 wui4 zuk6 zi6 zi6 zau1
 明㗎啦,ming4 ga3 laa1
 明人不做暗事,ming4 jan4 bat1 zou6 am3 si6
 明人不說暗話,ming4 jan4 bat1 syut3 am3 waa2
@@ -6003,7 +5996,6 @@ char,jyutping
 桂林山水甲天下,gwai3 lam4 saan1 seoi2 gaap3 tin1 haa6
 桐油埕裝桐油,tung4 jau4 cing4 zong1 tung4 jau4
 桐油罐裝桐油,tung4 jau4 gun3 zong1 tung4 jau4
-梁山伯與祝英台,loeng4 saan1 baak3 jyu5 zuk1 jing1 toi4
 梗係制啦,gang2 hai6 zai3 laa1
 梗係啦,gang2 hai6 laa1
 梗係得啦,gang2 hai6 dak1 laa1
@@ -6283,7 +6275,6 @@ char,jyutping
 滾下佢,gwan2 haa5 keoi5
 滾水淥豬腸,gwan2 seoi2 luk6 zyu1 coeng2
 滿口之乎者也,mun5 hau2 zi1 fu4 ze2 jaa5
-滿城盡帶黃金甲,mun5 sing4 zeon6 daai3 wong4 gam1 gaap3
 滿招損，謙受益,mun5 ziu1 syun2 him1 sau6 jik1
 漏咗乜,lau6 zo2 mat1
 漏氣橡皮波，吹唔漲，掹唔長,lau6 hei3 zoeng6 pei4 bo1 ceoi1 m4 zoeng3 mang1 m4 coeng4
@@ -6454,7 +6445,6 @@ char,jyutping
 爲乜嘢,wai6 mat1 je5
 爲人民服務,wai6 jan4 man4 fuk6 mou6
 爲他人作嫁衣裳,wai6 taa1 jan4 zok3 gaa3 ji1 soeng4
-爲你鍾情,wai6 nei5 zung1 cing4
 爲唔過,wai4 m4 gwo3
 爲善不欲人知,wai4 sin6 bat1 juk6 jan4 zi1
 爲富不仁，爲仁不富,wai4 fu3 bat1 jan4 wai4 jan4 bat1 fu3
@@ -6499,7 +6489,6 @@ char,jyutping
 物似主人形,mat6 ci5 zyu2 jan4 jing4
 物我兩忘,mat6 ngo5 loeng5 mong4
 物離鄉貴，人離鄉賤,mat6 lei4 hoeng1 gwai3 jan4 lei4 hoeng1 zin6
-特克斯和凱科斯群島,dak6 hak1 si1 wo4 hoi2 fo1 si1 kwan4 dou2
 特克斯與凱科斯群島,dak6 hak1 si1 jyu5 hoi2 fo1 si1 kwan4 dou2
 特立尼達和多巴哥,dak6 laap6 nei4 daat6 wo4 do1 baa1 go1
 牽一髮而動全身,hin1 jat1 faat3 ji4 dung6 cyun4 san1
@@ -6568,7 +6557,6 @@ char,jyutping
 瓦檐獅子，叻到舋,ngaa5 jam4 si1 zi2 lek1 dou3 man3
 瓦簷獅子，叻到舋,ngaa5 jam4 si1 zi2 lek1 dou3 man3
 瓦荷包，有幾個錢就當當響,ngaa5 ho4 baau1 jau5 gei2 go3 cin4 zau6 dong1 dong1 hoeng2
-甘南藏族自治州,gam1 naam4 cong4 zuk6 zi6 zi6 zau1
 甘蔗沒有兩頭甜,gam1 ze3 mut6 jau5 loeng5 tau4 tim4
 甜嘢,tim4 je5
 生不到官門，死不到地獄,saang1 bat1 dou3 gun1 mun4 sei2 bat1 dou3 dei6 juk6
@@ -7277,8 +7265,6 @@ char,jyutping
 紅藍鉛筆，兩頭都要批,hung4 laam4 jyun4 bat1 loeng5 tau4 dou1 jiu3 pai1
 紅透半邊天,hung4 tau3 bun3 bin1 tin1
 紅雲上頂，冇處灣艇,hung4 wan4 soeng5 deng2 mou5 cyu3 waan1 teng5
-紐芬蘭與拉布拉多,nau2 fan1 laan4 jyu5 laai1 bou3 laai1 do1
-紐芬蘭與拉布拉多,nau5 fan1 laan4 jyu5 laai1 bou3 laai1 do1
 紙包不住火,zi2 baau1 bat1 zyu6 fo2
 紙包唔住火,zi2 baau1 m4 zyu6 fo2
 紙扎老虎：有威冇勢,zi2 zaat3 lou5 fu2 jau5 wai1 mou5 sai3
@@ -7410,7 +7396,6 @@ char,jyutping
 耳聽爲虛，眼見爲實,ji5 ting3 wai4 heoi1 ngaan5 gin3 wai4 sat6
 耷唔切,dap1 m4 cit3
 聖克里斯多福與尼維斯,sing3 hak1 lei5 si1 do1 fuk1 jyu5 nei4 wai4 si1
-聖多美普林西比,sing3 do1 mei5 pou2 lam4 sai1 bei2
 聖文森及格瑞納丁,sing3 man4 sam1 kap6 gaak3 seoi6 naap6 ding1
 聖文森特及格林納丁斯,sing3 man4 sam1 dak6 kap6 gaak3 lam4 naap6 ding1 si1
 聖皮埃爾和密克隆,sing3 pei4 oi1 ji5 wo4 mat6 hak1 lung4
@@ -7575,7 +7560,6 @@ char,jyutping
 苦瓜乾噉樣,fu2 gwaa1 gon1 gam2 joeng2
 苦瓜噉嘅面,fu2 gwaa1 gam2 ge3 min6
 苦瓜噉面,fu2 gwaa1 gam2 min6
-英屬印度洋領地,jing1 suk6 jan3 dou6 joeng4 ling5 dei6
 英屬維爾京群島,jing1 suk6 wai4 ji5 ging1 kwan4 dou2
 英雄所見略同,jing1 hung4 so2 gin3 loek6 tung4
 英雄無用武之地,jing1 hung4 mou4 jung6 mou5 zi1 dei6
@@ -7585,7 +7569,6 @@ char,jyutping
 莢膜組織胞漿菌,gaap3 mok2 zou2 zik1 baau1 zoeng1 kwan2
 莫三比克口孵非鯽,mok6 saam1 bei2 hak1 hau2 fu1 fei1 zik1
 莫待無花空折枝,mok6 doi6 mou4 faa1 hung1 zit3 zi1
-華盛頓哥倫比亞特區,waa4 sing6 deon6 go1 leon4 bei2 aa3 dak6 keoi1
 萬一佢,maan6 jat1 keoi5
 萬一佢話,maan6 jat1 keoi5 waa6
 萬丈高樓平地起,maan6 zoeng6 gou1 lau4 ping4 dei6 hei2
@@ -7725,7 +7708,6 @@ char,jyutping
 行路上廣州,haang4 lou6 soeng5 gwong2 zau1
 行路唔帶眼,haang4 lou6 m4 daai3 ngaan5
 行路打倒褪,haang4 lou6 daa2 dou3 tan3
-行運一條龍,haang4 wan6 jat1 tiu4 lung4
 行運一條龍，失運一條蟲,hang4 wan6 jat1 tiu4 lung4 sat1 wan6 jat1 tiu4 cung4
 行運行到腳趾公,haang4 wan6 haang4 dou3 goek3 zi2 gung1
 行運醫生醫病尾,haang4 wan6 ji1 sang1 ji1 beng6 mei5
@@ -7847,7 +7829,6 @@ char,jyutping
 記錯咗啊,gei3 co3 zo2 aa2
 訛咗幾日,ngo4 zo2 gei2 jat6
 設定咗,cit3 ding6 zo2
-許仲琳,heoi2 zung6 lam4
 許勝不許敗,heoi2 sing3 bat1 heoi2 baai6
 詐唔知,zaa3 m4 zi1
 試下啦,si3 haa5 la1
@@ -8513,7 +8494,6 @@ char,jyutping
 鄉下佬一腳牛屎,hoeng1 haa2 lou2 jat1 goek3 ngau4 si2
 酒不醉人人自醉，色不迷人人自迷,zau2 bat1 zeoi3 jan4 jan4 zi6 zeoi3 sik1 bat1 mai4 jan4 jan4 zi6 mai4
 酒後吐真言,zau2 hau6 tou3 zan1 jin4
-酒是故鄉醇,zau2 si6 gu3 hoeng1 seon4
 酒樓例湯，整定,zau2 lau4 lai6 tong1 zing2 ding6
 酒逢知己千杯少,zau2 fung4 zi1 gei2 cin1 bui1 siu2
 酒醉三分醒,zau2 zeoi3 saam1 fan1 seng2
@@ -8804,7 +8784,6 @@ char,jyutping
 預埋我,jyu6 maai4 ngo5
 預埋我份,jyu6 maai4 ngo5 fan6
 預我,jyu6 ngo5
-頓河畔羅斯托夫,deon6 ho4 bun6 lo4 si1 tok3 fu1
 領過嘢,leng2 gwo3 je5
 頭大冇腦,tau4 daai6 mou5 nou5
 頭懸梁，錐刺股,tau4 jyun4 loeng4 zeoi1 ci3 gu2
