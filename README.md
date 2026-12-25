@@ -8,14 +8,13 @@
 
 ## 結構
 
-呢個上游詞表會將所有詞條分成以下幾類，每類對應一個文件：
+呢個上游詞表將所有條目分成以下五個核心文件：
 
-1. `char.csv`：單字音
-1. `variant.csv`：異體字分類
-1. `word.csv`：常用詞
-1. `fixed_expressions.csv`：成語、諺語、歇後語、文言短句
-1. `phrase_fragment.csv`：短句、文字碎片、常見輸入組合、ngram
-1. `trending.csv`未分類嘅流行詞
+1. `char.csv`：單字音（`char,jyutping,pron_rank,tone_var,literary_vernacular,comment`）
+1. `variant.csv`：異體字分類降權表（`char,class,normal_char,comment`）
+1. `word.csv`：通用詞彙（包括普通詞、四字成語及純漢字擬聲詞；`char,jyutping`）
+1. `phrase.csv`：跨詞短語、口語構式碎片、俗語、諺語、歇後語（`char,jyutping`）
+1. `proper_nouns.csv`：專有名詞（嶺南及各地地名、方位、車站、路名、交通、人名、機構品牌等；`char,jyutping,category`）
 
 ### 單字收錄 `char.csv` 格式説明
 
@@ -65,8 +64,11 @@
 
 詞條主數據源
 
+- [粵語辭叢 (Jyutjyu)](https://github.com/jyutjyucom/jyutjyu)
+- [粵音朗讀測試字詞表 (CRAT Wordlist)](https://github.com/cala-hk/crat-wordlist)
 - [粵典](https://words.hk/faiman/analysis/wordslist/)
 - [冚唪唥粵文](https://hambaanglaang.hk/)
+- [維基詞典 (Wiktionary)](https://en.wiktionary.org/)、[維基數據 (Wikidata)](https://www.wikidata.org/) 及[粵文維基百科](https://zh-yue.wikipedia.org/)專名標音
 - [《實用廣州話分類詞典》](https://github.com/rime/rime-cantonese/blob/build/lexicons/%E3%80%8A%E5%AF%A6%E7%94%A8%E5%BB%A3%E5%B7%9E%E8%A9%B1%E5%88%86%E9%A1%9E%E8%A9%9E%E5%85%B8%E3%80%8B.tsv)
 - A Dictionary of Cantonese Slang
 - 《廣州話詞典》

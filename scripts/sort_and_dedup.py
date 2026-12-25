@@ -5,7 +5,8 @@ def compose(f, g):
     return lambda arg: f(g(arg))
 
 sort_cols = {
-    'variant.csv': (1, 3, 0, 2)
+    'variant.csv': (1, 3, 0, 2),
+    'proper_nouns.csv': (2, 0, 1),
 }
 
 for filename in iglob('*.csv'):
