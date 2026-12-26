@@ -29,14 +29,24 @@ This repo serves as the upstream data storage for [rime-cantonese](https://githu
 
 ## Structure
 
-This repo contains six core CSV files:
+This repo contains seven core CSV files:
 
 1. `char.csv`: Single characters and their readings (`char,jyutping,pron_rank,tone_var,literary_vernacular,comment`)
 1. `variant.csv`: Character variant rankings (`char,class,normal_char,comment`)
 1. `word.csv`: General lexical words, four-character idioms, and Hanzi ideophones (`char,jyutping`)
-1. `phrase.csv`: Multi-word phrases, colloquial input fragments, proverbs, and sayings (`char,jyutping`)
+1. `phrase.csv`: Complete multi-word phrases, A-not-A / verb-complement constructions, proverbs, and sayings (`char,jyutping`)
+1. `fragment.csv`: High-frequency IME decoding fragments for 1-gram disambiguation only, kept separate from lexical entries (`char,jyutping`)
 1. `proper_nouns.csv`: Proper nouns including place names, directions, transit stations, streets, people, and organizations (`char,jyutping,category`)
 1. `lettered.csv`: Cantonese alphanumeric and Latin-script mixed vocabulary (`char,jyutping`)
+
+### Classification Standard (`word.csv` vs. `phrase.csv` vs. `fragment.csv`)
+
+To balance real-world IME fluency with clean lexical data for dictionary, TTS, and NLP downstream consumers, pure-Han multi-character entries follow four gates (deduplication priority: `proper_nouns.csv` → `word.csv` → `phrase.csv` → `lettered.csv` → `fragment.csv`):
+
+- **Gate 0 (Pre-admission)**: Fix single-character or base-word frequency imbalances in `essay-cantonese.txt` first; skip combinations that already decode Top-1 without user history; reject simplified or non-standard white characters.
+- **`word.csv`**: Standalone dictionary headwords, compounds, idioms, and ideophones (e.g., `句末助詞`, `廣播腔`, `最新版`, `常用字`, `粵語區`).
+- **`phrase.csv`**: Syntactically and semantically complete expressions, A-not-A questions, verb-complement/object collocations, and proverbs that can stand alone (e.g., `喺唔喺度`, `知唔知`, `啱唔啱`, `聽得明`, `分唔清`, `搭巴士`, `仲喺度`, `最緊要`).
+- **`fragment.csv`**: Non-lexical adjacent sequences retained solely to prevent 1-gram homophone hijacking or mis-segmentation in real typing — including left-dangling particles/classifiers (`嘅事`, `咗你`, `個名`), right-dangling incomplete chunks (`我都`, `我想`, `佢就`, `就冇`, `都未`, `我都想`), and high-frequency cross-boundary collocations (`話我`, `變咗`, `見過`, `講過`, `先係`, `我先`). Borderline cases default to `fragment.csv`, and non-IME downstream consumers may omit it safely.
 
 ## Data sources
 

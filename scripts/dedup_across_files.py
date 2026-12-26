@@ -3,8 +3,8 @@ from glob import iglob
 seen = set()
 seen_add = seen.add
 
-# Priority order: proper_nouns.csv -> word.csv -> phrase.csv -> lettered.csv
-priority = ['proper_nouns.csv', 'word.csv', 'phrase.csv', 'lettered.csv']
+# Priority order: proper_nouns.csv -> word.csv -> phrase.csv -> lettered.csv -> fragment.csv
+priority = ['proper_nouns.csv', 'word.csv', 'phrase.csv', 'lettered.csv', 'fragment.csv']
 all_csvs = sorted(iglob('*.csv'), key=lambda fn: (priority.index(fn) if fn in priority else 99, fn))
 
 for filename in all_csvs:

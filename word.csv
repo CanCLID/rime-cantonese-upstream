@@ -4874,6 +4874,7 @@ char,jyutping
 中文,zung1 man4
 中文中學,zung1 man4 zung1 hok6
 中文卡,zung1 man2 kaat1
+中文名,zung1 man4 meng2
 中文堂,zung1 man4 tong4
 中文字,zung1 man4 zi6
 中文房間,zung1 man4 fong4 gaan1
@@ -5007,6 +5008,7 @@ char,jyutping
 中臺,zung1 toi4
 中興,zung1 hing1
 中舉,zung3 geoi2
+中英,zung1 jing1
 中英數,zung1 jing1 sou2
 中英數,zung1 jing1 sou3
 中英數常,zung1 jing1 sou3 soeng4
@@ -24036,6 +24038,7 @@ char,jyutping
 句式,geoi3 sik1
 句數,geoi3 sou3
 句末,geoi3 mut6
+句末助詞,geoi3 mut6 zo6 ci4
 句法,geoi3 faat3
 句法分析,geoi3 faat3 fan1 sik1
 句法學,geoi3 faat3 hok6
@@ -40012,6 +40015,7 @@ char,jyutping
 字花,zi6 faa1
 字花師爺,zi6 faa1 si1 je4
 字號,zi6 hou6
+字表,zi6 biu2
 字裏行間,zi6 leoi5 hong4 gaan1
 字詞,zi6 ci4
 字詞表,zi6 ci4 biu2
@@ -40501,6 +40505,7 @@ char,jyutping
 學行車,hok6 haang4 ce1
 學術,hok6 seot6
 學術年會,hok6 seot6 nin4 wui2
+學術界,hok6 seot6 gaai3
 學術界人士,hok6 seot6 gaai3 jan4 si6
 學術自由,hok6 seot6 zi6 jau4
 學術觀點,hok6 seot6 gun1 dim2
@@ -41091,6 +41096,7 @@ char,jyutping
 官艙,gun1 cong1
 官衙,gun1 ngaa4
 官袍,gun1 pou4
+官話文,gun1 waa2 man4
 官謠,gun1 jiu4
 官費,gun1 fai3
 官軍,gun1 gwan1
@@ -42364,6 +42370,7 @@ char,jyutping
 實體,sat6 tai2
 實體層,sat6 tai2 cang4
 實體店,sat6 tai2 dim3
+實體書,sat6 tai2 syu1
 實鼓實鑿,sat6 gu2 sat6 zok6
 實𥕏𥕏,sat6 gwak6 gwak6
 寧化,ning4 faa3
@@ -46865,6 +46872,7 @@ char,jyutping
 常理,soeng4 lei5
 常用,soeng4 jung6
 常用品,soeng4 jung6 ban2
+常用字,soeng4 jung6 zi6
 常用對數,soeng4 jung6 deoi3 sou3
 常綠,soeng4 luk6
 常綠植物,soeng4 luk6 zik6 mat6
@@ -48233,6 +48241,7 @@ char,jyutping
 廣播員,gwong2 bo3 jyun4
 廣播地址,gwong2 bo3 dei6 zi2
 廣播室,gwong2 bo3 sat1
+廣播腔,gwong2 bo3 hong1
 廣播臺,gwong2 bo3 toi4
 廣播電臺,gwong2 bo3 din6 toi4
 廣昌,gwong2 coeng1
@@ -55912,6 +55921,7 @@ char,jyutping
 打銅佬,daa2 tung4 lou2
 打錢,daa2 cin2
 打錯,daa2 co3
+打錯字,daa2 co3 zi6
 打錯電話,daa2 co3 din6 waa2
 打錶,daa2 biu1
 打鐘,daa2 zung1
@@ -69168,6 +69178,7 @@ char,jyutping
 最憎,zeoi3 zang1
 最新,zeoi3 san1
 最新消息,zeoi3 san1 siu1 sik1
+最新版,zeoi3 san1 baan2
 最早,zeoi3 zou2
 最易話,zeoi3 ji6 waa6
 最有空,zeoi3 jau5 hung1
@@ -103663,6 +103674,7 @@ char,jyutping
 第二實驗,dai6 ji6 sat6 jim6
 第二審,dai6 ji6 sam2
 第二幕第三場,dai6 ji6 mok6 dai6 saam1 coeng4
+第二度,dai6 ji6 dou6
 第二性徵,dai6 ji6 sing3 zing1
 第二手,dai6 ji6 sau2
 第二日,dai6 ji6 jat6
@@ -105073,7 +105085,10 @@ char,jyutping
 粵菜,jyut6 coi3
 粵西,jyut6 sai1
 粵語入文,jyut6 jyu5 jap6 man4
+粵語區,jyut6 jyu5 keoi1
+粵語字,jyut6 jyu5 zi6
 粵語拼音,jyut6 jyu5 ping3 jam1
+粵語歌,jyut6 jyu5 go1
 粵語正音運動,jyut6 jyu5 zing3 jam1 wan6 dung6
 粵語殘片,jyut6 jyu5 caan4 pin2
 粵語流行曲,jyut6 jyu5 lau4 hang4 kuk1
@@ -117063,7 +117078,9 @@ char,jyutping
 英文,jing1 man2
 英文,jing1 man4
 英文中學,jing1 man4 zung1 hok6
+英文名,jing1 man4 meng2
 英文圈,jing1 man4 hyun1
+英文字,jing1 man4 zi6
 英文版,jing1 man2 baan2
 英文版,jing1 man4 baan2
 英明,jing1 ming4
@@ -127442,6 +127459,7 @@ char,jyutping
 讀枉書,duk6 wong2 syu1
 讀歪音,duk6 me2 jam1
 讀死書,duk6 sei2 syu1
+讀法,duk6 faat3
 讀熟,duk6 suk6
 讀物,duk6 mat6
 讀研,duk6 jin4
@@ -151773,6 +151791,7 @@ char,jyutping
 高雄式左轉,gou1 hung4 sik1 zo2 zyun3
 高雅,gou1 ngaa5
 高難,gou1 naan4
+高難度,gou1 naan4 dou6
 高音,gou1 jam1
 高音譜號,gou1 jam1 pou2 hou6
 高領,gou1 leng5
